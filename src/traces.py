@@ -21,6 +21,20 @@ EXCLUDED.update({code: "small model before the tool fixes of 2026-11-28" for cod
     "SD8nICbv6Jrz", "liXfHzey-jOj", "sJPQbPSAVFAj", "ZXq8EvCIwncN", "3hJwzBr-qYs_", "pvN2J7vUYO6D")})
 EXCLUDED.update({code: "the model API refused the first request (a wrong effort option)" for code in (
     "-p98yJyFSZw9", "iNiKITsujmAg", "EMeWLWmxxfHp", "W4td1KtTEn7R", "qrJOcKrfx9LI", "sbEYUF6oLXHq")})
+EXCLUDED.update({code: "the run was stopped from outside during a change of the order of the runs" for code in (
+    "Gy9sKGlXxN5o", "KB8uz-l9nNj4")})
+EXCLUDED["ubuAXCK3U2Dr"] = "the link was made, but the run did not start"
+# Two windows on one desktop can change the focus events of each other (see "Runs in parallel" in docs/agent.md).
+EXCLUDED.update({code: "the window of the run was open at the same time as the window of another run" for code in (
+    "G8WnhiqAdp80", "pkIA7uHnKGNa", "6vOoUNZKDN1c", "YwXwQn5Bto8D", "QPT8a0Ax0wGI", "yv4X4WUcksXx",
+    "S4CBDEiQxdBu", "Ql_MYtLF5MZG", "niIOrZbwyQEt")})
+EXCLUDED.update({code: "a test window of the setup was open at the same time" for code in ("QKYP2VQLylA7", "pj7A_bPGmsno")})
+# A window without the focus of the desktop gets window_blur at page.goto or at the close, for example when a person uses the laptop.
+EXCLUDED.update({code: "the window lost the focus of the desktop during the run (window_blur events)" for code in (
+    "cXAb30DzLpGt", "F6M3c1En4mWU", "gtfXNOEiudNv", "1SaEc1KSPXdE", "L4nNaADgh-Ti")})
+EXCLUDED.update({code: "the model API failed during the run (429 of the provider after 3 retries)" for code in (
+    "aEWQfgpLYmvW", "faBKi6E9MTTS", "RmaijK9vPpDG", "9ea8GMmhW-l_", "VjL2JqtiQgrh",
+    "53O0TMfc3SqS", "T6--bvqH-l30", "a3tBDNSNwBNI")})
 # The versions of the agent (AGENT_VERSION in src/agent/agent.py) in the study. Older versions were tests.
 STUDY_AGENT_VERSIONS = {"2"}
 # Notes of sessions that only tested the setup.
@@ -131,16 +145,36 @@ def check_events(events):
         "traps": ";".join(sorted({e["trap"] for e in by_type["trap"]} | {e["trap"] for e in by_type["canary"]})),
         "key_chars": sum(e["key"] == "char" for e in by_type["key_down"]),
         "pointer_moves": len(by_type["pointer_move"]),
+        "focus_events": len(by_type["window_focus"]) + len(by_type["window_blur"]),
     }
 
 
-def agent_summary(agent_dir, code):
+INPUT_EVENTS = {"pointer_down", "pointer_up", "click", "key_down", "key_up", "wheel", "input"}
+
+
+def outside_inputs(events, steps):
+    """Count the input events that came while the agent did not act, for example from a person at the laptop.
+
+    A tool call runs from the step time (after the answer of the model) or the end of the call before, to its own time.
+    """
+    spans = []
+    for step in steps:
+        start = step.get("ts", 0) - 300
+        for call in step.get("calls", []):
+            if "ts" in call:
+                spans.append((start, call["ts"] + 300))
+                start = call["ts"] - 300
+    return sum(e.get("type") in INPUT_EVENTS and not any(a <= e["ts"] <= b for a, b in spans) for e in events)
+
+
+def agent_summary(agent_dir, code, events=()):
     lines = read_jsonl(Path(agent_dir) / f"{code}.jsonl")
     summary = next((r for r in lines if r.get("type") == "summary"), None)
     if summary is None:
         return {"agent_end": "no step log" if not lines else "no summary"}
     return {"agent_end": summary["end"], "agent_steps": summary["steps"], "agent_cost": summary["cost"],
-            "agent_error": summary.get("error")}
+            "agent_error": summary.get("error"),
+            "outside_inputs": outside_inputs(events, [r for r in lines if r.get("type") == "step"])}
 
 
 def check(data_dir, agent_dir="data/agent", only_study=False):
@@ -150,9 +184,10 @@ def check(data_dir, agent_dir="data/agent", only_study=False):
         if only_study and not s["in_study"]:
             continue
         row = dict(s)
-        row.update(check_events(read_jsonl(Path(data_dir) / "events" / f"{s['session']}.jsonl")))
+        events = read_jsonl(Path(data_dir) / "events" / f"{s['session']}.jsonl")
+        row.update(check_events(events))
         if s["label"] == "agent":
-            row.update(agent_summary(agent_dir, s["session"]))
+            row.update(agent_summary(agent_dir, s["session"], events))
         row["problems"] = ";".join(problems(row))
         rows.append(row)
     return rows
@@ -170,6 +205,11 @@ def problems(row):
         found.append("unknown fields")
     if row["label"] == "agent" and row.get("agent_end") != "finish":
         found.append(f"agent end: {row.get('agent_end')}")
+    # An agent does not switch windows. A focus event or an input outside its actions comes from the desktop.
+    if row["label"] == "agent" and row.get("focus_events"):
+        found.append(f"focus events={row['focus_events']}")
+    if row["label"] == "agent" and row.get("outside_inputs"):
+        found.append(f"input outside the agent={row['outside_inputs']}")
     return found
 
 

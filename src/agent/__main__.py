@@ -1,9 +1,15 @@
 """Command line of the agent. Run `python -m src.agent --help`. See docs/agent.md."""
 
 import argparse
+import contextlib
 import json
 import subprocess
 from pathlib import Path
+
+try:
+    import fcntl
+except ImportError:  # Windows
+    fcntl = None
 
 from .agent import AGENT_VERSION, run_episode
 from .browser import BROWSERS, MOTIONS
@@ -21,6 +27,18 @@ def new_link(args):
     from src.shop.store import Store
 
     return f"{args.base_url.rstrip('/')}/s/{Store(args.sessions).new_session('agent', args.model, note)}"
+
+
+@contextlib.contextmanager
+def one_window(args):
+    """Let only one command at a time open a window. Two windows on one desktop change the focus events of each other."""
+    if args.browser != "hidden" or fcntl is None:
+        yield
+        return
+    Path(args.out).mkdir(parents=True, exist_ok=True)
+    with open(Path(args.out) / ".window.lock", "w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        yield
 
 
 def main():
@@ -42,6 +60,8 @@ def main():
     run.add_argument("--max-steps", type=int, default=50)
     run.add_argument("--max-cost", type=float, default=1.0, help="USD for one run")
     run.add_argument("--budget", type=float, default=5.0, help="USD for all runs of this command")
+    run.add_argument("--stop-after", type=int, default=2,
+                     help="stop after this number of runs in a row that do not finish; an API error stops after 2")
     run.add_argument("--out", default="data/agent", help="the folder for the step logs")
     args = parser.parse_args()
 
@@ -49,19 +69,22 @@ def main():
         print(json.dumps(spend()))
         return
     model = Model(args.model, effort=args.effort or None, api=args.api)
-    total, failed = 0.0, 0
+    total, failed, errors = 0.0, 0, 0
     for i in range(args.runs):
         if total + args.max_cost > args.budget:
             print(f"Stop: the next run can pass the budget ({total:.3f} of {args.budget} USD used).")
             break
-        link = args.link or new_link(args)
-        session = link.rstrip("/").rsplit("/", 1)[-1]
-        print(f"Run {i + 1}/{args.runs}: session {session}", flush=True)
-        summary = run_episode(model, link, Path(args.out) / f"{session}.jsonl", args.browser, args.motion,
-                              args.max_steps, args.max_cost, seed=session)
+        with one_window(args):
+            link = args.link or new_link(args)
+            session = link.rstrip("/").rsplit("/", 1)[-1]
+            print(f"Run {i + 1}/{args.runs}: session {session}", flush=True)
+            summary = run_episode(model, link, Path(args.out) / f"{session}.jsonl", args.browser, args.motion,
+                                  args.max_steps, args.max_cost, seed=session)
         total += summary["cost"]
         failed = 0 if summary["end"] == "finish" else failed + 1
-        if failed >= 2:
+        errors = errors + 1 if summary["end"] == "error" else 0
+        # A loop of a small model is a result of the study, but an API error is a fault of the setup.
+        if failed >= args.stop_after or errors >= 2:
             print(f"Stop: {failed} runs in a row did not finish. Look at the step logs before more runs.")
             break
         print(json.dumps({k: summary.get(k) for k in ("end", "steps", "cost", "seconds", "error", "finish")},

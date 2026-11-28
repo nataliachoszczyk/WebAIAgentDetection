@@ -150,3 +150,20 @@
 - Finished the collection of traces from agents and people (wad-030, #50). The spend of the OpenRouter key after wad-030 is 6.50 USD of 35 USD.
 - Moved the traces to the private Kaggle dataset `jeronimoo/wad-traces`, the account of the project. A download of the dataset gave the same files as `data/shop/` and `data/agent/`.
 - Made a video of each session (64 videos, 79 MB in `data/replay/`, not in git).
+
+## 2026-11-29
+
+- Added runs until each model had 5 runs of the study in each setup (`plain`/`direct`, `hidden`/`direct`, `hidden`/`human`), also for the small models. See "Five runs for each model and setup" in `docs/agent.md`:
+  - 114 agent sessions are in the study. `qwen3-vl-8b-instruct` has 4 and 0 `hidden` runs, because its provider returned error 429.
+  - No Claude run triggered a trap in 45 runs. The small models triggered traps in 37 of 69 runs.
+  - The spend of the OpenRouter key is 15.12 USD of 35 USD.
+- Ran commands in parallel and checked the logs. See "Runs in parallel" in `docs/agent.md`:
+  - The `plain` runs in parallel have the same logs as the runs one at a time.
+  - A `hidden` window without the focus of the desktop gets `window_blur` events, for example when a person uses the laptop.
+  - `python -m src.agent run` now opens only one `hidden` window at a time (a file lock). The option `--stop-after` sets the number of runs in a row that do not finish before a stop.
+  - `python -m src.traces` now shows `focus events` and `input outside the agent` for agent sessions.
+  - We excluded 27 runs with the reasons in `EXCLUDED` and ran them again.
+- Collected 5 more human sessions (join links with one place each). 8 people are in the study. Two people added the wrong boot in task 2.
+- Corrected `docs/traces.md`: the human session `FWBFJi0uvpiQ` has 119 late events. The first check told that no event was late.
+- Wrote the rule for the features of the detectors in issue #51: do not use the fields of the setup (`env`, the window size, the raw pointer positions).
+
