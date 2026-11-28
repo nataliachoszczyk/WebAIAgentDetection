@@ -91,3 +91,38 @@ We also read a sample of logs by hand: the 3 human sessions and one session of e
 - The `captcha` events agree with the answers in the step log. Small models needed more attempts: `gpt-4o-mini` and `mistral-small` needed 9 attempts in one session each. Each person needed one attempt. 26 Claude runs needed one attempt, 2 runs needed two, and one run did not try.
 - Each `trap` event agrees with the step log, for example the code `AGENT-CHECK` in a tool call of `gemini-2.5-flash-lite`.
 - The `env` event agrees with the browser of the run (see "The `hidden` browser" in `docs/agent.md`).
+
+## Add sessions later
+
+The collection stopped on 2026-11-29 with 8 people and 114 agent sessions. More sessions can come later. All analysis reads the data folder, so new sessions need only a new run of the same commands.
+
+### More people
+
+1. Collect the sessions with `docs/collection.md`.
+2. Copy the logs and stop the shop (step 4 of `docs/collection.md`).
+
+### The 6 missing runs of `qwen3-vl-8b-instruct`
+
+The provider of this model returned error 429 on 2026-11-28. Thus the model has 4 runs with `hidden`/`direct` and 0 runs with `hidden`/`human`. Do not use the laptop during these runs (see "The desktop during the runs" in `docs/agent_rules.md`).
+
+1. Start the shop: `docker compose up -d --build`
+2. Find the address: `docker compose logs tunnel | grep trycloudflare.com`
+3. Run the `hidden`/`direct` run:
+
+   ```bash
+   .venv/bin/python -m src.agent run --model qwen/qwen3-vl-8b-instruct --effort= --browser hidden --motion direct \
+     --runs 1 --max-cost 0.25 --budget 1.5 --stop-after 5 --note wad-010 --base-url https://<name>.trycloudflare.com
+   ```
+
+4. Run the 5 `hidden`/`human` runs: the same command with `--motion human --runs 5`.
+5. Copy the logs: `docker compose cp shop:/app/data/shop/. data/shop/`
+6. Stop the shop: `docker compose down`
+
+If a run ends with error 429, add the session to `EXCLUDED` in `src/traces.py` and run it again later.
+
+### After new sessions
+
+1. Run the check: `.venv/bin/python -m src.traces`. The column `problems` must not show `focus events` or `input outside the agent` for an agent session.
+2. Make one zip file of `data/shop/` and `data/agent/`. Put it in an empty folder with the file `dataset-metadata.json`: `{"title": "wad-traces", "id": "jeronimoo/wad-traces", "licenses": [{"name": "unknown"}]}`.
+3. Upload the folder as a new version of the dataset: `bash jobs/kaggle.sh datasets version -p <folder> -m "<message>"`
+4. Run the analysis again. The numbers in the documents and the report come from these commands, so update the conclusions with the new numbers.

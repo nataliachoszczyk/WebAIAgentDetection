@@ -167,3 +167,4 @@
 - Corrected `docs/traces.md`: the human session `FWBFJi0uvpiQ` has 119 late events. The first check told that no event was late.
 - Wrote the rule for the features of the detectors in issue #51: do not use the fields of the setup (`env`, the window size, the raw pointer positions).
 
+- Stopped the collection at 8 people for now. "Add sessions later" in `docs/traces.md` tells how to add people and the 6 missing runs of `qwen3-vl-8b-instruct`.
