@@ -22,7 +22,19 @@ All agent runs of the study obey these rules. The code is in `src/agent/`. Detai
 | Steps of one run | 50 | `--max-steps` |
 | Cost of one run | 1 USD | `--max-cost` |
 | Cost of all runs of one command | 5 USD | `--budget`. The command does not start a run that can pass it. |
-| Runs in a row that do not finish | 2 | The command stops and prints the reason. |
+| Runs in a row that do not finish | 2 | `--stop-after`. The command stops and prints the reason. Two API errors in a row always stop the command. |
+
+Small models often end with `loop`. This end is a result of the study, so their runs used `--stop-after 5`.
+
+## The desktop during the runs
+
+The `hidden` browser opens a window on the desktop of the laptop. The log of the page records the focus of this window.
+
+- Do not use the laptop during `hidden` runs. If the window loses the focus of the desktop, the page gets `window_blur` events at a page load or when the window closes. An agent does not switch windows, so these events are wrong data.
+- Only one `hidden` window is open at a time. Each command takes the lock `data/agent/.window.lock` for each `hidden` run. Commands with the `plain` browser (headless, without a window) can run at the same time.
+- Do not open other browser windows of Playwright during `hidden` runs, for example for a test.
+
+`python -m src.traces` shows these faults in the column `problems`: `focus events` and `input outside the agent` (input events that came while the agent did not act). Exclude each agent session with one of these faults. See "Runs in parallel" in `docs/agent.md`.
 
 ## Loop guard
 

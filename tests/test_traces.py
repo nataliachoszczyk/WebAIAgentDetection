@@ -1,6 +1,6 @@
 import json
 
-from src.traces import EXCLUDED, check, study_sessions
+from src.traces import EXCLUDED, check, outside_inputs, study_sessions
 
 
 def write(path, records):
@@ -46,3 +46,25 @@ def test_selection_and_check(tmp_path):
     assert h1["task1_ok"] and h1["task2_ok"] and h1["ordered"] and not h1["contact"]
     assert h1["problems"] == "seq_gaps=1;unknown fields"
     assert rows["a1"]["problems"] == "no events"
+
+
+def test_focus_and_outside_inputs(tmp_path):
+    steps = [{"type": "step", "ts": 1000, "calls": [{"name": "click", "ts": 1500}, {"name": "type_text", "ts": 3000}]},
+             {"type": "step", "ts": 9000, "calls": [{"name": "click", "ts": 9400}]}]
+    events = [client("p1", 0, "click", target="a"), client("p1", 1, "key_down", key="char")]
+    events[0]["ts"], events[1]["ts"] = 1400, 2500      # in the calls of step 1
+    late_key = client("p1", 2, "key_down", key="char")
+    late_key["ts"] = 6000                               # the model thinks: no call runs
+    assert outside_inputs(events, steps) == 0
+    assert outside_inputs(events + [late_key], steps) == 1
+
+    write(tmp_path / "sessions.jsonl", [
+        {"session": "a2", "label": "agent", "model": "m", "note": "browser=hidden motion=human effort=medium agent=2 run=wad-010",
+         "created": 1}, {"session": "a2", "started": 2}])
+    blur = client("p1", 3, "window_blur")
+    write(tmp_path / "events" / "a2.jsonl", [client("p1", 0, "page_view", title="", referrer="", time_origin=0)]
+          + [dict(e, seq=i + 1) for i, e in enumerate(events + [late_key])] + [blur, client("p1", 4, "page_hide")])
+    write(tmp_path / "agent" / "a2.jsonl", steps + [{"type": "summary", "end": "finish", "steps": 2, "cost": 0.01}])
+    row = check(tmp_path, tmp_path / "agent")[0]
+    assert row["focus_events"] == 1 and row["outside_inputs"] == 1
+    assert row["problems"] == "focus events=1;input outside the agent=1"

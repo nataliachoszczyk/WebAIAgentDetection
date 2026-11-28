@@ -58,7 +58,9 @@ The agent needs `OPENROUTER_API_KEY` in `.env`.
 3. Run the agent: `.venv/bin/python -m src.agent run --model anthropic/claude-haiku-5.5 --base-url https://<name>.trycloudflare.com --runs 3 --note wad-009`
 4. Copy the logs and stop the shop: `docker compose cp shop:/app/data/shop/. data/shop/`, then `docker compose down`.
 
-Options of the run: `--browser plain|hidden`, `--motion direct|human`, `--effort`, `--max-steps`, `--max-cost`, `--budget`. See [`docs/agent_rules.md`](docs/agent_rules.md).
+Options of the run: `--browser plain|hidden`, `--motion direct|human`, `--effort`, `--max-steps`, `--max-cost`, `--budget`, `--stop-after`. See [`docs/agent_rules.md`](docs/agent_rules.md).
+
+Do not use the laptop during runs with `--browser hidden`. The page records the focus of the window (see "The desktop during the runs" in [`docs/agent_rules.md`](docs/agent_rules.md)).
 
 ### Check the logs
 

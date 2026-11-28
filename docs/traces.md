@@ -25,6 +25,12 @@ Keep all exclusions in `EXCLUDED` in `src/traces.py`, each with its reason. Do n
 | `_1QnFCzrsUVW` (human) | Link preview bots opened the link first, and the tunnel failed during the session. |
 | 6 runs of small models | The runs came before the tools accepted the mistakes of small models (see `docs/agent.md`). |
 | 6 runs of small models | The model API refused the first request, because of a wrong effort option. The runs have no step. |
+| 2 runs | We stopped the run from outside, when we changed the order of the runs. |
+| 1 agent session | The link was made, but the run did not start. |
+| 9 `hidden` runs | The window of the run was open at the same time as the window of another run, before the lock of `src/agent/__main__.py`. A precaution: these logs have no fault. |
+| 2 `hidden` runs | A test window of the setup was open at the same time. |
+| 5 `hidden` runs | The window lost the focus of the desktop, and the page got `window_blur` events. |
+| 8 runs of `qwen3-vl-8b-instruct` | The provider returned error 429 during the run. |
 
 The rules also remove the agent sessions of version 1 (`STUDY_AGENT_VERSIONS`) and the runs with the note `run=dev`.
 
@@ -32,7 +38,7 @@ The study assumes that each human session comes from a different person.
 
 ### Human sessions
 
-State on 2026-11-28: 4 sessions of people, 3 in the study. All 3 did the four tasks. The data folder also has 42 agent sessions of the study (see `docs/agent.md`).
+State on 2026-11-29: 9 sessions of people, 8 in the study. All 8 sent the order and the contact message. Two people added the wrong boot in task 2. The data folder also has 114 agent sessions of the study (see "Five runs for each model and setup" in `docs/agent.md`).
 
 How many people we need: the false alarm rate (FPR) of a detector is a share of the human sessions. With n people and no false alarm, the upper limit of the 95% interval is about 3/n (the "rule of three"). Thus 10 people give an upper limit of 30%, and 20 people give 15%. The aim is at least 15 people. The collection continues with `docs/collection.md`.
 
@@ -63,15 +69,20 @@ Add `--all` to also show the sessions that are not in the study. The command wri
 | `captcha_ok` | The last attempt passed all three checks of the reverse CAPTCHA. |
 | `traps` | The traps that the session triggered. |
 | `agent_end` | How the agent run ended: `finish`, `max_steps`, `max_cost` or `error`. |
+| `focus_events` | The `window_focus` and `window_blur` events. An agent does not switch windows, so in an agent session they show a fault of the setup. |
+| `outside_inputs` | Agent sessions: the input events that came while the agent did not act, for example from a person at the laptop. |
 
-### Result of the check (2026-11-28)
+### Result of the check (2026-11-29)
 
-The check ran on 3 human and 42 agent sessions of the study:
+The check ran on 8 human and 114 agent sessions of the study:
 
 - No session has a gap in `seq`, a page without `page_view` at the start or an unknown field.
-- No session of the study has a page without `page_hide`. Only the excluded human session `_1QnFCzrsUVW` has 2 such pages.
-- No event arrived more than 5 s late.
-- The only problems are agent runs that the loop guard stopped (6 runs of small models, `agent end: loop`). Their logs are complete until the stop.
+- No agent session of the study has a focus event or an input outside the agent actions.
+- Two human sessions have pages without `page_hide`: tabs that the person did not close.
+- Late events: the human session `FWBFJi0uvpiQ` has 119 events that arrived 5 to 14 s late, and two agent sessions have 11 such events. The cause is probably the network. The analysis uses `ts`, the time of the browser, so late events do not change the times.
+- The other problems are agent runs of small models that did not finish: 17 runs with `loop` and 4 runs with `max_steps`. Their logs are complete until the stop.
+
+The first version of this section (2026-11-28) told that no event arrived more than 5 s late. This was not correct: `FWBFJi0uvpiQ` had the same 119 late events then.
 
 We also read a sample of logs by hand: the 3 human sessions and one session of each model. These points are correct:
 

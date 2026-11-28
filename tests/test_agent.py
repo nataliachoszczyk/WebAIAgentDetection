@@ -215,3 +215,55 @@ def test_small_model_mistakes(shop, tmp_path):
     run_episode(ScriptedModel(script), f"{shop['url']}/s/{code}", tmp_path / "steps.jsonl", max_steps=5)
     steps = [json.loads(line) for line in (tmp_path / "steps.jsonl").read_text().splitlines()]
     assert [s["calls"][0]["result"][:5] for s in steps[:3]] == ["Click", "Went ", "Press"], steps
+
+
+def test_batch_stops_after_runs_that_do_not_finish(monkeypatch, capsys):
+    import sys
+
+    from src.agent import __main__ as cli
+
+    def batch(ends, *options):
+        ends = iter(ends)
+        monkeypatch.setattr(cli, "Model", lambda *a, **k: None)
+        monkeypatch.setattr(cli, "new_link", lambda args: f"http://shop/s/run{len(started)}")
+        monkeypatch.setattr(cli, "run_episode", lambda *a, **k: started.append(1) or {"end": next(ends), "cost": 0.01})
+        monkeypatch.setattr(sys, "argv", ["x", "run", "--model", "m", "--runs", "5", *options])
+        started = []
+        cli.main()
+        return len(started)
+
+    assert batch(["loop", "loop", "finish", "finish", "finish"]) == 2
+    assert batch(["loop", "loop", "loop", "finish", "loop"], "--stop-after", "5") == 5
+    assert batch(["error", "error", "finish", "finish", "finish"], "--stop-after", "5") == 2
+    assert "Stop:" in capsys.readouterr().out
+
+
+def test_one_window_at_a_time(tmp_path):
+    import argparse
+    import threading
+    import time
+
+    import pytest
+
+    from src.agent import __main__ as cli
+
+    if cli.fcntl is None:
+        pytest.skip("no fcntl on this system")
+    args = argparse.Namespace(browser="hidden", out=str(tmp_path))
+    times = []
+
+    def run():
+        with cli.one_window(args):
+            start = time.monotonic()
+            time.sleep(0.3)
+            times.append((start, time.monotonic()))
+
+    threads = [threading.Thread(target=run) for _ in range(2)]
+    for t in threads:
+        t.start()
+    for t in threads:
+        t.join()
+    (a_start, a_end), (b_start, b_end) = sorted(times)
+    assert b_start >= a_end
+    with cli.one_window(argparse.Namespace(browser="plain", out=str(tmp_path))):
+        pass
