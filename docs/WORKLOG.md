@@ -148,3 +148,5 @@
   - A read by hand of one session of each model agreed with the step logs of the agent.
 - Uploaded the traces of 2026-11-28 to the private Kaggle dataset `jankombajn/wad-traces` (one zip file with `shop/` and `agent/`). See "Where the data is" in `docs/traces.md`.
 - Finished the collection of traces from agents and people (wad-030, #50). The spend of the OpenRouter key after wad-030 is 6.50 USD of 35 USD.
+- Moved the traces to the private Kaggle dataset `jeronimoo/wad-traces`, the account of the project. A download of the dataset gave the same files as `data/shop/` and `data/agent/`.
+- Made a video of each session (64 videos, 79 MB in `data/replay/`, not in git).

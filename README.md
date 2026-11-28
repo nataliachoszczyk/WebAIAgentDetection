@@ -62,6 +62,6 @@ Options of the run: `--browser plain|hidden`, `--motion direct|human`, `--effort
 
 ### Check the logs
 
-1. Extract the zip of the private Kaggle dataset `jankombajn/wad-traces` into `data/` (see [`docs/traces.md`](docs/traces.md)).
+1. Download the private Kaggle dataset into `data/`: `bash jobs/kaggle.sh datasets download jeronimoo/wad-traces -p data --unzip` (see [`docs/traces.md`](docs/traces.md)).
 2. Run `.venv/bin/python -m src.traces`. The command writes `results/log_check.csv` and `results/session_summary.csv`.
 3. Make the videos of the sessions: `.venv/bin/python -m src.replay data/shop --out data/replay`

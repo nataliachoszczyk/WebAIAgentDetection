@@ -4,8 +4,9 @@ This file tells which sessions the study uses and how we check their logs. The c
 
 ## Where the data is
 
-- The private Kaggle dataset `jankombajn/wad-traces` has one zip file for each upload, for example `wad-traces-2026-11-28.zip`. The zip has the folders `shop/` (`sessions.jsonl`, `joins.jsonl`, `events/`) and `agent/` (the step logs of the agent).
-- Extract the zip into `data/`. Then `data/shop/` and `data/agent/` have the layout that the commands expect.
+- The private Kaggle dataset `jeronimoo/wad-traces` has the folders `shop/` (`sessions.jsonl`, `joins.jsonl`, `events/`) and `agent/` (the step logs of the agent).
+- We upload the data as one zip file, for example `wad-traces-2026-11-28.zip`. Kaggle extracts the zip, so a notebook finds the folders in `/kaggle/input/wad-traces/`.
+- To get the data locally, run `bash jobs/kaggle.sh datasets download jeronimoo/wad-traces -p data --unzip`. Then `data/shop/` and `data/agent/` have the layout that the commands expect.
 - Git does not keep the data, because the human traces are personal data.
 
 ## The sessions of the study (wad-011)
