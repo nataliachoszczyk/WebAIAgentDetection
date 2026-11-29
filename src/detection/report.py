@@ -42,6 +42,13 @@ def _style(ax):
     ax.set_axisbelow(True)
 
 
+def _side_legend(ax, handles, labels):
+    """A legend in a frame at the right of the plot, outside the data."""
+    legend = ax.legend(handles, labels, loc="upper left", bbox_to_anchor=(1.02, 1.0), fontsize=8, frameon=True,
+                       borderpad=0.8, labelspacing=0.8)
+    legend.get_frame().set(edgecolor=MUTED, linewidth=0.8, facecolor="white")
+
+
 def _rate(table, method, scheme, who):
     row = table[(table.method == method) & (table.scheme == scheme) & (table.who == who)]
     return row.iloc[0] if len(row) else None
@@ -144,6 +151,10 @@ def caption_groups(table, labels):
             f" out of the fit). Traps: {traps}. Baseline: {baseline}. Behavior with the `human` motion: {behavior}.")
 
 
+def _who(setup):
+    return "people" if setup == "people" else ("bot" if setup.startswith("bot") else "agents")
+
+
 def fig_scores(pred, labels, method, path, xlabel):
     """The score of each session of one fitted method (scheme `all`) for each setup, with the threshold 0.5."""
     rows = pred[(pred.method == method) & (pred.scheme == "all") & pred.decided].copy()
@@ -153,7 +164,7 @@ def fig_scores(pred, labels, method, path, xlabel):
     fig, ax = plt.subplots(figsize=(7.0, 0.32 * len(order) + 1.0))
     for i, setup in enumerate(order):
         g = rows[rows.setup == setup]
-        who = "people" if setup == "people" else ("bot" if setup.startswith("bot") else "agents")
+        who = _who(setup)
         y = i + rng.uniform(-0.15, 0.15, len(g))
         ax.scatter(g.score, y, s=22, color=WHO[who][1], edgecolor="white", linewidth=0.8, zorder=3)
     ax.axvline(0.5, color=MUTED, linestyle="--", linewidth=1)
@@ -165,8 +176,12 @@ def fig_scores(pred, labels, method, path, xlabel):
     ax.set_xlim(-0.02, 1.02)
     ax.set_xlabel(xlabel)
     _style(ax)
+    shown = [w for w in ("agents", "bot", "people") if any(_who(s) == w for s in order)]
+    handles = [plt.Line2D([], [], marker="o", linestyle="", color=WHO[w][1], markeredgecolor="white", markersize=7)
+               for w in shown]
+    _side_legend(ax, handles, [WHO[w][0].split(" (")[0] for w in shown])
     fig.tight_layout()
-    fig.savefig(path, dpi=200)
+    fig.savefig(path, dpi=200, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -196,9 +211,9 @@ def fig_captcha(features, path):
     ax.set_ylabel("Time from the view of the check\nto the first answer (s, log scale)", fontsize=8)
     _style(ax)
     ax.grid(axis="y", color=GRID, linewidth=0.8)
-    ax.legend(frameon=False, fontsize=8, loc="center")
+    _side_legend(ax, *ax.get_legend_handles_labels())
     fig.tight_layout()
-    fig.savefig(path, dpi=200)
+    fig.savefig(path, dpi=200, bbox_inches="tight")
     plt.close(fig)
 
 
