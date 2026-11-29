@@ -8,7 +8,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from src.detection import detectors, evaluate, report, split
+from src.detection import detectors, evaluate, report, split, transfer
 
 
 def methods():
@@ -55,6 +55,7 @@ def main():
     missed = evaluate.missed_table(pred)
     missed.to_csv(out / "missed.csv", index=False)
     captions = report.write(out, labels, pred, rates, group_rates, hits, features, weights, people, missed)
+    captions.update(transfer.write(out, sessions, labels, pred))
 
     with pd.option_context("display.width", 250, "display.max_columns", 20):
         print(show(rates).to_string())

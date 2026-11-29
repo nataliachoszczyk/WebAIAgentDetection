@@ -10,7 +10,7 @@ from pathlib import Path
 
 from src.shop.logger.schema import CLIENT_EVENTS, COMMON_FIELDS, SERVER_EVENTS
 
-TASKS = json.loads((Path(__file__).parent / "shop" / "tasks.json").read_text())
+TASKS = json.loads((Path(__file__).parent / "shop" / "tasks.json").read_text(encoding="utf-8"))
 
 # Sessions that do not go into the analysis. Keep all exclusions here, with the reason.
 EXCLUDED = {

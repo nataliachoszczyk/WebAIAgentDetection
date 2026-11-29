@@ -52,7 +52,8 @@ class Session:
         deadline = time.time() + timeout
         found = []
         while time.time() < deadline:
-            found = [json.loads(line) for line in path.read_text().splitlines()] if path.exists() else []
+            text = path.read_text(encoding="utf-8") if path.exists() else ""
+            found = [json.loads(line) for line in text.splitlines()]
             if done(found):
                 return found
             time.sleep(0.2)

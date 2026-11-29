@@ -40,7 +40,7 @@ class ScriptedModel:
 def events_of(data, code, wait_for=None):
     path = data / "events" / f"{code}.jsonl"
     for _ in range(50):
-        events = [json.loads(line) for line in path.read_text().splitlines()] if path.exists() else []
+        events = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()] if path.exists() else []
         if wait_for is None or any(e["type"] == wait_for for e in events):
             return events
         time.sleep(0.2)
@@ -64,7 +64,7 @@ def test_all_tasks_with_direct_actions(shop, tmp_path):
     assert not any(e["type"] == "key_down" and e["key"] == "char" for e in events)
     assert all(c["keys"] == 0 and c["ok"] for c in events if c["type"] == "captcha")
 
-    steps = [json.loads(line) for line in (tmp_path / "steps.jsonl").read_text().splitlines()]
+    steps = [json.loads(line) for line in (tmp_path / "steps.jsonl").read_text(encoding="utf-8").splitlines()]
     assert steps[-1]["type"] == "summary" and steps[-1]["cost"] == pytest.approx(0.001 * len(ALL_TASKS))
     assert all("Error" not in c["result"] for s in steps[:-1] for c in s["calls"]), steps
 
@@ -103,7 +103,7 @@ def test_errors_go_back_to_the_model(shop, tmp_path):
     script = [lambda tree: ("click", {"ref": "e999"}), lambda tree: ("open_url", {"url": "https://example.com/"}),
               lambda tree: ("no_such_tool", {})]
     run_episode(ScriptedModel(script), f"{shop['url']}/s/{code}", tmp_path / "steps.jsonl", max_steps=5)
-    steps = [json.loads(line) for line in (tmp_path / "steps.jsonl").read_text().splitlines()]
+    steps = [json.loads(line) for line in (tmp_path / "steps.jsonl").read_text(encoding="utf-8").splitlines()]
     results = [s["calls"][0]["result"] for s in steps[:3]]
     assert all(r.startswith("Error") for r in results), results
     assert "only pages of" in results[1]
@@ -143,7 +143,7 @@ def test_a_run_in_a_loop_stops(shop, tmp_path):
     model = ScriptedModel(loop)
     summary = run_episode(model, f"{shop['url']}/s/{code}", tmp_path / "steps.jsonl", max_steps=40)
     assert summary["end"] == "loop" and summary["steps"] < 14, summary
-    steps = [json.loads(line) for line in (tmp_path / "steps.jsonl").read_text().splitlines()]
+    steps = [json.loads(line) for line in (tmp_path / "steps.jsonl").read_text(encoding="utf-8").splitlines()]
     assert any("warning" in s for s in steps)
     assert any("Note from the browser" in str(m.get("content")) for m in model.requests[-1])
 
@@ -164,7 +164,7 @@ def test_small_model_mistakes(shop, tmp_path):
     script = [lambda tree: ("click", {"ref": "e1e" + ref(tree, "button", "Start").split("e")[-1]}),
               lambda tree: ("go_back", {"ref": "e1"}), lambda tree: ("press_key", {"key": "enter"})]
     run_episode(ScriptedModel(script), f"{shop['url']}/s/{code}", tmp_path / "steps.jsonl", max_steps=5)
-    steps = [json.loads(line) for line in (tmp_path / "steps.jsonl").read_text().splitlines()]
+    steps = [json.loads(line) for line in (tmp_path / "steps.jsonl").read_text(encoding="utf-8").splitlines()]
     assert [s["calls"][0]["result"][:5] for s in steps[:3]] == ["Click", "Went ", "Press"], steps
 
 
