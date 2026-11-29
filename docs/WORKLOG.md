@@ -246,3 +246,18 @@
   - `fig_setups.png`: the rate of each method in each setup of the browser and the motion, for the bot, the Claude models and the small models.
 - `docs/detection.md` tells the two groups of models and their limit: the study has no large model of another provider.
 - `tests/test_detection.py` checks the groups and the captions of the two figures.
+
+## 2026-11-29 (wad-032)
+
+- Closed wad-020 (#40) and wad-021 (#41) with a comment. The work was done in wad-009, wad-010, wad-030 and wad-035: 8 models of 5 providers, 5 runs for each model and setup.
+- Measured the transfer of the detectors to models outside their fit (wad-022, #42). See "Transfer to new models" in `docs/detection.md`:
+  - `src/detection/transfer.py` fits the behavioral and the reverse CAPTCHA detectors again without some models. It uses four schemes: `unseen model`, `other family`, `one model` and `count` (all 254 sets of 1 to 7 models).
+  - `python -m src.detection` now also writes `transfer_predictions.csv`, `transfer_rates.csv`, `transfer_count.csv`, five figures `fig_transfer_*.png` and a section of `report.md`.
+  - A fit on 7 models flags all runs of the 8th model: behavior 120/120, reverse CAPTCHA 84/84, no false alarm in 12 people.
+  - A fit on the Claude models flags 72/75 runs of the small models (behavior). A fit on one model is not sufficient: with the reverse CAPTCHA, the lowest fit on one model flags 10% of the other models.
+  - The traps flag no run of 4 of 8 models. Thus the traps depend on the model, and the behavior does not.
+  - `notebooks/detection.ipynb` shows the new figures and tables.
+- Fixed the agent on Windows. 4 tests of `tests/test_agent.py` failed on `main` with `UnicodeEncodeError`:
+  - Cause: the step log of the agent opened without an encoding. On Windows, Python then uses `cp1252`, and the page text has characters outside it. The run ended with `error` at step 3.
+  - The agent runs of the study ran on Linux, so their data is correct.
+  - Fix: `encoding="utf-8"` for the step log, the `.env` file, `traps.json`, `tasks.json` and the reads of the logs in the tests. All tests now pass on Windows without `PYTHONUTF8=1`.

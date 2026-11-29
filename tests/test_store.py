@@ -40,7 +40,7 @@ def test_store_writes_and_loads_sessions(tmp_path):
     store.append(human, [{"type": "click", "seq": 0, "t": 1.0}])
     store.append(agent, [{"type": "click", "seq": 0, "t": 2.0}, {"type": "scroll", "seq": 1, "t": 3.0}])
 
-    line = json.loads((tmp_path / "events" / f"{human}.jsonl").read_text().splitlines()[0])
+    line = json.loads((tmp_path / "events" / f"{human}.jsonl").read_text(encoding="utf-8").splitlines()[0])
     assert line["v"] == 1 and line["session"] == human and line["src"] == "client"
 
     events = load_events(tmp_path)
@@ -60,7 +60,7 @@ def test_server_events_get_a_time(tmp_path):
     store = Store(tmp_path)
     code = store.new_session("human")
     store.append(code, [{"type": "order", "order": "PS-1"}], source="server")
-    line = json.loads((tmp_path / "events" / f"{code}.jsonl").read_text())
+    line = json.loads((tmp_path / "events" / f"{code}.jsonl").read_text(encoding="utf-8"))
     assert line["ts"] == line["recv"]
 
 
@@ -72,7 +72,7 @@ def test_store_ignores_an_event_that_arrives_again(tmp_path):
     store = Store(tmp_path)
     assert store.append(code, [event, {**event, "seq": 1}]) == 1
     assert store.append(code, [{**event, "page": "p2"}]) == 1
-    lines = (tmp_path / "events" / f"{code}.jsonl").read_text().splitlines()
+    lines = (tmp_path / "events" / f"{code}.jsonl").read_text(encoding="utf-8").splitlines()
     assert [(json.loads(x)["page"], json.loads(x)["seq"]) for x in lines] == [("p1", 0), ("p1", 1), ("p2", 0)]
 
 

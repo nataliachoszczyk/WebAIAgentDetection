@@ -13,7 +13,7 @@ def load_env(path=".env"):
     """Put the keys of the local .env file into os.environ. Values that are already set stay."""
     path = Path(path)
     if path.exists():
-        for line in path.read_text().splitlines():
+        for line in path.read_text(encoding="utf-8").splitlines():
             name, sep, value = line.partition("=")
             if sep and not line.lstrip().startswith("#"):
                 os.environ.setdefault(name.strip(), value.strip())
