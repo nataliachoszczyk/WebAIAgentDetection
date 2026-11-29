@@ -12,7 +12,7 @@ from src.detection import detectors, evaluate, split
 
 
 def methods():
-    return [detectors.Baseline(), detectors.Behavior(), detectors.Traps()]
+    return [detectors.Baseline(), detectors.Behavior(), detectors.Traps(), detectors.Captcha()]
 
 
 def show(table):

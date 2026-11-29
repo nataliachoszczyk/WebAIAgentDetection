@@ -107,3 +107,18 @@ Limits:
 `Traps` in `src/detection/detectors.py` flags a session if it touches a trap or opens a canary link: a `trap` event or a `canary` event (see "Traps" in `docs/test_page.md`). A person does not see the traps, so the rule has no parameter. The score is the number of different traps.
 
 The command writes `trap_hits.csv`: for each model and for the people, the number of sessions that touched each trap, over the number of sessions that showed the page of the trap. A run that stops before the cart or the checkout cannot touch the traps of these pages. Thus the second number tells whether a model ignored a trap or never saw it.
+
+## The reverse CAPTCHA detector (wad-017)
+
+`Captcha` in `src/detection/detectors.py` reads the `captcha` events of the checkout (see "Reverse CAPTCHA" in `docs/test_page.md`). It uses the same logistic regression as the behavioral detector, with 6 features:
+
+| Feature | What it measures | Why an agent can differ |
+|---|---|---|
+| `terms_scroll` | The largest part of the terms box that the user scrolled (0 to 1) | The code is in section 7, at the end of a small box. An agent reads the full text in the tree and does not scroll the box. |
+| `retype_keys_per_char` | Key presses in the field of the order reference, for each character of the answer | `fill` gives no key press. |
+| `pasted` | A paste into a field of the check | People copy the reference. |
+| `answer_log10_s` | The time from the first view of the check to the first attempt with an answer (log10 of seconds) | A model answers all three checks in one step. |
+| `empty_tries` | Attempts with no answer in the three fields | Some small models press "Place order" before they fill the check. |
+| `tries` | All attempts | |
+
+A session without a `captcha` event did not reach the checkout. The detector gives it no decision, so the session counts as "not an agent". `predictions.csv` marks these sessions with `decided` = `False`.
