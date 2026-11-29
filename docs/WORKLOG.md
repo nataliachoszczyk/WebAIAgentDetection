@@ -168,3 +168,11 @@
 - Wrote the rule for the features of the detectors in issue #51: do not use the fields of the setup (`env`, the window size, the raw pointer positions).
 
 - Stopped the collection at 8 people for now. "Add sessions later" in `docs/traces.md` tells how to add people and the 6 missing runs of `qwen3-vl-8b-instruct`.
+
+## 2026-11-29 (wad-031)
+
+- Split the sessions for the design and the test of the detectors (wad-013, #33). See "The split" in `docs/detection.md`:
+  - `python -m src.detection` reads the sessions through `study_sessions` and writes `results/detection/split.csv`.
+  - In each group (people, or one model with one browser and motion), the sessions go to `test` and `design` in turn, in the order of a hash of the code.
+  - 122 sessions: 50 `design` and 72 `test`. The people: 4 `design` and 4 `test`.
+  - The detectors read only `detector_view`: no `env`, no window size, no raw pointer positions, no clock time and no typed text.
