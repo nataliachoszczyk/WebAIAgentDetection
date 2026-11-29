@@ -75,6 +75,9 @@ The command writes these files into `results/detection/`:
 | `people.csv` | The score and the decision of each method for each person: the false alarms |
 | `missed.csv` | The agent and bot sessions that each method did not flag, for each group |
 | `fig_*.png` | The figures |
+| `transfer_predictions.csv` | The score and the decision of each fitted method for each session in the schemes of wad-022, without the scheme `one model` |
+| `transfer_rates.csv` | The rates of wad-022 for each method, scheme, fit and tested model |
+| `transfer_count.csv` | The rates of wad-022 for each set of 1 to 7 models in the fit |
 | `report.md` | All tables and figures, with captions made from the numbers of the run. Use it for the appendix. |
 
 `notebooks/detection.ipynb` only shows these files. It does not compute results.
@@ -222,3 +225,62 @@ Limits:
 - We chose the features and the rules after a look at the summary of the logs (wad-030). The `test` part guards the fit, not this choice.
 - The agents and the bot ran on different laptops. The detectors do not read the setup fields, but the network and the speed of the laptop can change the times a little.
 - The bot repeats one fixed script. Its 5 runs in each setup differ only in the random details of the `human` motion and in the network times. Thus the 15 bot runs show 3 behaviors, not 15 independent ones.
+
+## Transfer to new models (wad-022)
+
+The measurement above fits the behavioral and the reverse CAPTCHA detectors on the `design` part. This part has sessions of all 8 models. Thus each tested model was in the fit. A site does not know the next agent. Thus we measure the detectors on models that were not in their fit. `src/detection/transfer.py` does this measurement. `python -m src.detection` runs it after the main measurement (about 1 minute).
+
+The baseline and the traps have no fit. Thus their decisions do not change. The question for them is only: does the method find each model? `fig_transfer_methods.png` answers it.
+
+### The schemes
+
+Each scheme fits the same detector (the same features, the same logistic regression and the same threshold 0.5) on less data:
+
+| Scheme | Fit | Measured on |
+|---|---|---|
+| `seen` | all sessions without the measured session (the scheme `all` of the main measurement) | each session |
+| `unseen model` | the people and the other 7 models | the 15 runs of the 8th model |
+| `other family` | the people and the Claude models (or the small models) | the runs of the other family |
+| `one model` | the people and the runs of one model | the runs of each other model |
+| `count` | the people and each set of 1 to 7 models (254 sets) | the runs of the models outside the set |
+
+Rules:
+
+- The people are always in the fit, because a site has data of its own users. Each person is scored by a fit without this person. Thus each scheme also gives a false alarm rate.
+- In the tables, a person counts as a false alarm if at least one fit of the scheme flags the person.
+- A rate counts only the sessions with data for the method. For the reverse CAPTCHA, these are the sessions that reached the check (84 of 120 agent runs). The rates of the main measurement count all sessions.
+- The scheme `one model` scores each run of the other models with 7 fits. The tables add the 7 fits (for example 100/105).
+- The bot is not in these schemes. It is never in a fit, so its rates of the main measurement are already a measurement on an unseen agent.
+
+### Results (2026-11-29)
+
+`results/detection/report.md` has all tables and the captions of the five figures. The numbers below come from that run.
+
+| Method | `seen` | `unseen model` | `other family` | `one model` (7 fits) |
+|---|---|---|---|---|
+| Behavior, agents | 120/120 | 120/120 | 117/120 | 798/840 |
+| Behavior, people (false alarms) | 0/12 | 0/12 | 0/12 | 1/12 |
+| Reverse CAPTCHA, agents | 84/84 | 84/84 | 84/84 | 477/588 |
+| Reverse CAPTCHA, people (false alarms) | 0/12 | 0/12 | 0/12 | 0/12 |
+| Any of the 3 layers, agents | 120/120 | 120/120 | 120/120 | 832/840 |
+
+What the numbers show:
+
+- **A fit on 7 models finds the 8th model as well as a fit on all 8 models.** In the scheme `unseen model`, the behavioral detector flags 120/120 runs, and the reverse CAPTCHA flags 84/84 (`fig_transfer_schemes.png`). The lowest score of an agent is 0.56 (0.52 when the model is in the fit).
+- **A fit on the other family loses some small model runs.** A fit on the Claude models and the people flags 72/75 runs of the small models (behavior). It misses 1 `gpt-4o-mini` run (score 0.13) and 2 `mistral-small-3.2-24b-instruct` runs. A fit on the small models flags all 45 Claude runs.
+- **A fit on one model is not sufficient.** With the behavior, the fit on `qwen3-vl-8b-instruct` flags only 10/15 runs of `claude-sonnet-5.5` and `claude-opus-5.5` (`fig_transfer_matrix.png`). The fit on `gpt-4o-mini` gives 1 false alarm in 12 people.
+- **The reverse CAPTCHA needs more than one model in the fit.** A fit on `claude-opus-5.5` or `claude-sonnet-5.5` flags only 4/11 runs of `mistral-small-3.2-24b-instruct` that reached the check. These two models answer the check at the first attempt. Thus the fit learns from the people only that more attempts mean a person, and mistral needs 9 attempts. A fit on `gpt-4o-mini` (2 runs with the check) flags no run of 6 other models.
+- **More models in the fit make the worst case better** (`fig_transfer_count.png`). With 1 model in the fit, the lowest set flags 10% (reverse CAPTCHA) and 80% (behavior) of the runs of the other models. The median set flags 94% and 99%.
+  - Reverse CAPTCHA: with 2 models, the median set flags 100% and the lowest 76%. With 4 or more models, each set flags 100%.
+  - Behavior: with 3 or more models, the median set flags 100%. The lowest set flags 87% to 96%, and 100% with 7 models.
+  - No set of the behavior gave a false alarm with 3 or more models. With 1 or 2 models, 2 of 36 sets flagged one person.
+- **The rhythm alone transfers, but it does not find all Claude runs.** With the rhythm features only, the scheme `unseen model` flags 13, 11 and 10 of 15 runs of Haiku, Opus and Sonnet, as in the scheme `seen`. The missed runs have the `human` motion (see "Results (2026-11-29)").
+- **The traps depend on the model; the behavior does not** (`fig_transfer_methods.png`). The traps flag no run of 4 of 8 models (the 3 Claude models and `qwen3-vl-8b-instruct`) and at most 13/15 runs of one model. The behavioral detector flags all runs of each model that was not in its fit.
+- **The margin gets smaller with less data in the fit** (`fig_transfer_scores.png`). The scores of the agents move to the threshold, and the scores of the people move up. In the scheme `one model`, the highest score of a person is 0.50 (behavior).
+
+Limits:
+
+- All 8 models used the same agent: the same prompt, the same tools and the same browser setups. A different agent framework can have a different rhythm and different mouse actions. This measurement does not test it.
+- The 8 models are not independent. The Claude models share a provider, and the small models share a size. The scheme `other family` is the strongest test of the study, but it has only two families.
+- The people are the same 12 people in each fit. A new person is a new user, not a new agent. This measurement does not change the 95% upper limit of the FPR (26%).
+- `gpt-4o-mini` and `qwen3-vl-8b-instruct` reached the reverse CAPTCHA in only 2 and 3 runs. Their rates of the reverse CAPTCHA have wide intervals (`transfer_rates.csv`).
