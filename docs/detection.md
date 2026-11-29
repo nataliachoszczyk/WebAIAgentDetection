@@ -122,3 +122,40 @@ The command writes `trap_hits.csv`: for each model and for the people, the numbe
 | `tries` | All attempts | |
 
 A session without a `captcha` event did not reach the checkout. The detector gives it no decision, so the session counts as "not an agent". `predictions.csv` marks these sessions with `decided` = `False`.
+
+## The scripted bot (wad-018)
+
+`src/bot.py` is a control without a language model. It does the four tasks with a fixed script of 33 steps, the script of the scripted model in `tests/test_agent.py`. It reads the accessibility tree only to find the elements and the answers of the reverse CAPTCHA, as a bot made for this shop does. It does not read the other text of the pages. Thus it cannot react to the hidden instructions.
+
+The bot uses the browser and the motions of the agent (`src/agent/browser.py`). The only difference from the agent is the model: the bot has no pause for the answer of a model, and it makes no decision.
+
+The control answers one question: does a detector find the LLM agent, or any automated browser?
+
+### The runs (2026-11-29)
+
+The bot ran through the public shop and the Cloudflare tunnel, as the agents and the people did. Docker was not available on the laptop of these runs (Windows without WSL). Thus the shop ran with `python -m src.shop serve` on localhost, and `cloudflared` 2026.11.2 made the same quick tunnel with `--protocol http2`. We stopped both directly after the runs.
+
+1. Start the shop: `.venv/Scripts/python -m src.shop serve --port 8000 --data-dir data/shop`
+2. Start the tunnel: `cloudflared tunnel --no-autoupdate --protocol http2 --url http://localhost:8000`
+3. Run 5 runs for each setup, one window at a time:
+
+   ```bash
+   .venv/Scripts/python -m src.bot --sessions data/shop --base-url https://<name>.trycloudflare.com --browser plain --motion direct --runs 5 --note wad-018
+   DISPLAY=:0 .venv/Scripts/python -m src.bot --sessions data/shop --base-url https://<name>.trycloudflare.com --browser hidden --motion direct --runs 5 --note wad-018
+   DISPLAY=:0 .venv/Scripts/python -m src.bot --sessions data/shop --base-url https://<name>.trycloudflare.com --browser hidden --motion human --runs 5 --note wad-018
+   ```
+
+   On Windows, `DISPLAY` makes the `hidden` browser open a window, as on the Linux laptop of the agent runs. With Docker, use `--sessions` of the data folder that the shop container uses.
+4. Stop the tunnel and the shop.
+5. Run the check: `.venv/Scripts/python -m src.traces`.
+
+Results of the runs:
+
+- 15 runs of the study did all four tasks: 5 for each setup. No run had a focus event, an input outside the bot or a late event.
+- 2 runs stopped, because a page came late through the tunnel, and the bot waited only 5 s for an element. We excluded them (`EXCLUDED`) and ran them again with a wait of 10 s.
+- The split puts all bot sessions into the `test` part. No detector uses them for its fit.
+
+Limits:
+
+- The bot ran on a different laptop (Windows) than the agents (Linux). The detectors do not read the fields of the setup, but the speed of the laptop can change the times between events a little.
+- The bot knows the shop. A general bot that fills all fields and follows all links triggers the traps (see the test in `docs/test_page.md`).

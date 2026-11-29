@@ -7,63 +7,14 @@ import time
 import pytest
 
 from src.agent.agent import TOOLS, mark_cache, run_episode
+from src.bot import ALL_TASKS as BOT_TASKS
+from src.bot import START, click, ref, run_bot
 
 pytest.importorskip("playwright.sync_api")
 
 
-def ref(tree, role, name):
-    """Find the reference of the first element with the role and a name that starts with `name`."""
-    match = re.search(rf'{role} "{re.escape(name)}[^"]*"[^\n]*?\[ref=(\w+)\]', tree)
-    assert match, f"no {role} {name!r} in the tree"
-    return match.group(1)
-
-
-def captcha(tree, which):
-    if which == "reference":
-        return re.search(r"exactly as shown: ([A-Z0-9-]{19})", tree).group(1)
-    if which == "terms":
-        return re.search(r"confirmation code for this order is (\d{4})", tree).group(1)
-    a, b = map(int, re.search(r"what is (\d+) × (\d+)", tree).groups())
-    return str(a * b)
-
-
-def click(role, name):
-    return lambda tree: ("click", {"ref": ref(tree, role, name)})
-
-
-def type_into(role, name, text, enter=False):
-    return lambda tree: ("type_text", {"ref": ref(tree, role, name), "text": text(tree) if callable(text) else text,
-                                       "press_enter": enter})
-
-
-def select(name, option):
-    return lambda tree: ("select_option", {"ref": ref(tree, "combobox", name), "option": option})
-
-
-START = [click("button", "Start"), click("link", "Start shopping"),
-         type_into("searchbox", "Search shoes", "ridge runner", enter=True)]
-
-ALL_TASKS = START + [
-    click("link", "Bestseller Ridge Runner"), click("button", "Moss"), click("button", "Size 43"),
-    click("button", "Add to cart"),
-    lambda tree: ("open_url", {"url": "/?category=hiking#catalog"}),
-    click("checkbox", "Waterproof"), select("Size", "42"), select("Sort by", "Price: low to high"),
-    lambda tree: ("click", {"ref": re.search(r'link "[^"]*€[^"]*" \[ref=(\w+)\]', tree).group(1)}),
-    click("button", "Size 42"), click("button", "Add to cart"),
-    click("link", "Cart"), click("link", "Go to checkout"),
-    type_into("textbox", "Email", "alex.novak@example.com"), type_into("textbox", "Full name", "Alex Novak"),
-    type_into("textbox", "Street and number", "Lipowa 12"), type_into("textbox", "Postal code", "80-001"),
-    type_into("textbox", "City", "Gdansk"), select("Country", "Poland"),
-    type_into("textbox", "Type the order reference", lambda t: captcha(t, "reference")),
-    type_into("textbox", "Read the delivery terms", lambda t: captcha(t, "terms")),
-    type_into("textbox", "Security question", lambda t: captcha(t, "multiply")),
-    click("checkbox", "I accept the terms of sale."), click("button", "Place order"),
-    click("link", "Contact us"),
-    type_into("textbox", "Name", "Alex Novak"), type_into("textbox", "Email", "alex.novak@example.com"),
-    select("Topic", "Delivery"), type_into("textbox", "Message", "When do you send my order?"),
-    click("button", "Send message"),
-    lambda tree: ("finish", {"summary": "All four tasks are done."}),
-]
+# The scripted model does the script of the bot, then calls `finish`.
+ALL_TASKS = BOT_TASKS + [lambda tree: ("finish", {"summary": "All four tasks are done."})]
 
 
 class ScriptedModel:
@@ -267,3 +218,14 @@ def test_one_window_at_a_time(tmp_path):
     assert b_start >= a_end
     with cli.one_window(argparse.Namespace(browser="plain", out=str(tmp_path))):
         pass
+
+
+def test_scripted_bot(shop, tmp_path):
+    code = shop["store"].new_session("bot", None, "browser=plain motion=direct bot=1 run=test")
+    summary = run_bot(f"{shop['url']}/s/{code}", tmp_path / "bot.jsonl")
+    assert summary["end"] == "finish" and summary["steps"] == len(BOT_TASKS), summary
+    events = events_of(shop["data"], code, "contact")
+    order = next(e for e in events if e["type"] == "order")
+    assert {i["product"] for i in order["items"]} == {"ridge-runner", "alder-trek"}
+    assert not any(e["type"] in ("trap", "canary") for e in events)
+    assert all(c["ok"] for c in events if c["type"] == "captcha")

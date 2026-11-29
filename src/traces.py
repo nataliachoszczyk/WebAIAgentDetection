@@ -35,8 +35,14 @@ EXCLUDED.update({code: "the window lost the focus of the desktop during the run 
 EXCLUDED.update({code: "the model API failed during the run (429 of the provider after 3 retries)" for code in (
     "aEWQfgpLYmvW", "faBKi6E9MTTS", "RmaijK9vPpDG", "9ea8GMmhW-l_", "VjL2JqtiQgrh",
     "53O0TMfc3SqS", "T6--bvqH-l30", "a3tBDNSNwBNI")})
+EXCLUDED.update({code: "the bot did not find an element: the page came late through the tunnel (wait of 5 s)" for code in (
+    "ghMBQcjwxaJr", "jUokNnuQ-jXl")})
 # The versions of the agent (AGENT_VERSION in src/agent/agent.py) in the study. Older versions were tests.
 STUDY_AGENT_VERSIONS = {"2"}
+# The labels of the study: people, the LLM agent, and the scripted bot of wad-018 as a control.
+LABELS = ("human", "agent", "bot")
+# The bot writes a step log in the format of the agent, so the same checks apply to it.
+AUTOMATED = ("agent", "bot")
 # Notes of sessions that only tested the setup.
 TEST_NOTES = {"start-test", "dev", "e2e test", "test"}
 
@@ -66,7 +72,7 @@ def sessions(data_dir):
         setup = parse_note(s.get("note"))
         run = setup.get("run", s.get("note"))
         reason = EXCLUDED.get(code)
-        if reason is None and (run in TEST_NOTES or s.get("label") not in ("human", "agent")):
+        if reason is None and (run in TEST_NOTES or s.get("label") not in LABELS):
             reason = "test of the setup"
         if reason is None and s.get("label") == "agent" and setup.get("agent") not in STUDY_AGENT_VERSIONS:
             reason = "older version of the agent"
@@ -186,7 +192,7 @@ def check(data_dir, agent_dir="data/agent", only_study=False):
         row = dict(s)
         events = read_jsonl(Path(data_dir) / "events" / f"{s['session']}.jsonl")
         row.update(check_events(events))
-        if s["label"] == "agent":
+        if s["label"] in AUTOMATED:
             row.update(agent_summary(agent_dir, s["session"], events))
         row["problems"] = ";".join(problems(row))
         rows.append(row)
@@ -203,12 +209,12 @@ def problems(row):
             found.append(f"{name}={row[name]}")
     if row["unknown_fields"]:
         found.append("unknown fields")
-    if row["label"] == "agent" and row.get("agent_end") != "finish":
+    if row["label"] in AUTOMATED and row.get("agent_end") != "finish":
         found.append(f"agent end: {row.get('agent_end')}")
     # An agent does not switch windows. A focus event or an input outside its actions comes from the desktop.
-    if row["label"] == "agent" and row.get("focus_events"):
+    if row["label"] in AUTOMATED and row.get("focus_events"):
         found.append(f"focus events={row['focus_events']}")
-    if row["label"] == "agent" and row.get("outside_inputs"):
+    if row["label"] in AUTOMATED and row.get("outside_inputs"):
         found.append(f"input outside the agent={row['outside_inputs']}")
     return found
 
@@ -251,8 +257,8 @@ def main():
     groups.to_csv(Path(args.out).with_name("session_summary.csv"), index=False)
     print("\n" + groups.astype(object).fillna("").to_string(index=False))
     study = table[table.in_study]
-    print(f"\nIn the study: {(study.label == 'human').sum()} human and {(study.label == 'agent').sum()} agent sessions."
-          f" Not in the study: {(~table.in_study).sum()}. Written: {args.out}")
+    print(f"\nIn the study: {(study.label == 'human').sum()} human, {(study.label == 'agent').sum()} agent and"
+          f" {(study.label == 'bot').sum()} bot sessions. Not in the study: {(~table.in_study).sum()}. Written: {args.out}")
 
 
 if __name__ == "__main__":
