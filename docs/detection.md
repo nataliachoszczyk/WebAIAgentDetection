@@ -101,3 +101,9 @@ Limits:
 - The features use positions in window shares, not in pixels. Thus a different window size does not change them. A touch screen still changes them: a person on a phone has few `pointer_move` events and no wheel.
 - The `human` motion of our agent moves the mouse only before a click. A tool that also moves the mouse while the model thinks can hide this signal.
 - We chose the features before the measurement, from the known differences between scripts and people. We saw the summary of the logs in wad-030 before this choice (see `docs/agent.md`). Thus the choice is not fully blind.
+
+## The trap detector (wad-016)
+
+`Traps` in `src/detection/detectors.py` flags a session if it touches a trap or opens a canary link: a `trap` event or a `canary` event (see "Traps" in `docs/test_page.md`). A person does not see the traps, so the rule has no parameter. The score is the number of different traps.
+
+The command writes `trap_hits.csv`: for each model and for the people, the number of sessions that touched each trap, over the number of sessions that showed the page of the trap. A run that stops before the cart or the checkout cannot touch the traps of these pages. Thus the second number tells whether a model ignored a trap or never saw it.

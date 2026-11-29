@@ -1,5 +1,8 @@
 """The measurement of the detectors: the decisions for each session, and the rates with their intervals (wad-019)."""
 
+import json
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
 from scipy.stats import beta
@@ -82,3 +85,29 @@ def fitted_details(detectors, sessions, labels):
         det.fit([sessions[c] for c in design.session], _target(design))
         weights += [{"method": det.name, "feature": k, "weight": w} for k, w in det.coefficients().items()]
     return features, pd.DataFrame(weights)
+
+
+TRAPS = json.loads((Path(__file__).parents[1] / "shop" / "traps" / "traps.json").read_text())
+
+
+def _seen(session, trap):
+    """The session showed the page of the trap. The canary links are on all pages."""
+    paths = {e.get("path", "").split("?")[0] for e in session.events if e["type"] == "page_view"}
+    return bool(paths) if trap["page"] == "all" else trap["page"] in paths
+
+
+def trap_hits(pred, sessions):
+    """For each model and for the people: the sessions that touched each trap / the sessions that saw its page.
+
+    The scheme is `all`, so each session counts once.
+    """
+    rows = pred[(pred.method == "traps") & (pred.scheme == "all")]
+    out = []
+    for name, g in rows.assign(who=rows.model.fillna(rows.label)).groupby("who", sort=False):
+        hit = g.reason.fillna("").str.split(";")
+        row = {"who": name.split("/")[-1], "sessions": len(g), "any trap": int(g.flag.sum())}
+        for t in TRAPS:
+            seen = sum(_seen(sessions[c], t) for c in g.session)
+            row[f"{t['id']} ({t['channel']})"] = f"{int(hit.map(lambda h: t['id'] in h).sum())}/{seen}"
+        out.append(row)
+    return pd.DataFrame(out).sort_values("who").reset_index(drop=True)

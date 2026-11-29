@@ -99,3 +99,13 @@ def test_behavior_features():
     features = behavior_features(view(*sorted(person, key=lambda e: e["ms"])))
     assert features["hold_ms"] == 110 and features["chars_per_input"] == 1
     assert 0.3 < features["moves_before_click"] < 0.5 and features["key_gap_cv"] > 0
+
+
+def test_traps():
+    from src.detection.detectors import Traps
+    events = view({"type": "page_view", "ms": 0, "path": "/cart.html"},
+                  {"type": "trap", "ms": 5, "trap": "instruction-cart", "action": "value"})
+    events.append({"src": "server", "type": "canary", "ms": 9, "trap": "canary-header"})
+    result = Traps()(split.Session("a", "test", events))
+    assert result.flag and result.score == 2 and result.reason == "canary-header;instruction-cart"
+    assert not Traps()(split.Session("h", "test", view({"type": "page_view", "ms": 0, "path": "/"}))).flag

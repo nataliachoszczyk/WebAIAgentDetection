@@ -158,3 +158,19 @@ class Behavior(Fitted):
 
     def features(self, session):
         return behavior_features(session.events)
+
+
+class Traps:
+    """wad-016: a session that touches a trap or opens a canary link (see "Traps" in docs/test_page.md).
+
+    A person does not see the traps, so the rule has no parameter. The score is the number of different traps.
+    """
+
+    name, layer, fitted = "traps", "traps", False
+
+    def fit(self, sessions, y):
+        return self
+
+    def __call__(self, session):
+        hit = sorted({e["trap"] for e in session.events if e["type"] in ("trap", "canary")})
+        return Result(float(len(hit)), bool(hit), reason=";".join(hit))

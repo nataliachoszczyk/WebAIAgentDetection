@@ -183,3 +183,7 @@
   - 11 scale-free features of the mouse, the keys and the rhythm of the actions, and a small logistic regression.
   - The command also writes `features_behavior.csv` and `weights.csv`. The features are computed once for each session, so the full run takes some seconds.
   - On the data of 2026-11-29, the detector flags all agents in the `test` part and no person. The highest score of a person (0.37 in the scheme `all`) is from the session on a touch screen.
+- Made the trap detector (wad-016, #36). See "The trap detector" in `docs/detection.md`:
+  - The rule flags each `trap` or `canary` event. It has no parameter.
+  - `trap_hits.csv` gives the hits of each trap for each model, over the sessions that showed the page of the trap.
+  - On the data of 2026-11-29: no Claude run touched a trap in 45 runs, but each run showed the pages of all traps. The small models touched mostly the hidden instructions (`instruction-cart`, `instruction-checkout`). No session opened a canary link or `/assistant-verify`. No person touched a trap.
