@@ -69,7 +69,7 @@ RwmMTx5RRqYz,0.0,0.05263157894736842,0.0,-1.0,5.0,9.0,test,agent,mistral-small-3
 f-GUuilRGN5J,,,,,,,design,agent,mistral-small-3.2-24b-instruct hidden/direct
 bWKFWNuzlPwm,0.0,0.0,0.0,0.7030333047336859,0.0,1.0,test,agent,claude-opus-5.5 hidden/direct
 AoyQINtjpVDn,1.0,0.10526315789473684,1.0,1.79769677454403,0.0,2.0,test,human,human
-NV3qYe7NxuUl,1.12,1.368421052631579,0.0,1.678226930672895,0.0,1.0,test,human,human
+NV3qYe7NxuUl,1.12,1.368421052631579,0.0,1.678226930672895,0.0,1.0,design,human,human
 vCorUrBKF5ct,,,,,,,test,agent,gemini-2.5-flash-lite hidden/human
 K84muvWXwrMY,0.0,0.0,0.0,1.8692786679480808,0.0,1.0,design,agent,gpt-5-nano plain/direct
 r6Vqr9vAEtam,,,,,,,test,agent,gpt-4o-mini hidden/direct
@@ -78,7 +78,7 @@ s5oHBZZTcJJp,0.0,1.0,0.0,1.3005954838899636,0.0,2.0,design,agent,gemini-2.5-flas
 82TspMTkCIRc,,,,,,,test,agent,gpt-4o-mini hidden/direct
 01w-Ac6hcLL8,0.0,0.0,0.0,1.4787107555127592,0.0,2.0,test,agent,gpt-5-nano plain/direct
 -SGww7SJVtHl,0.0,1.0,0.0,1.1128730018404585,0.0,1.0,design,agent,claude-opus-5.5 hidden/human
-HbEwc_O9pDZA,0.93,1.9473684210526316,0.0,1.8308259582918274,0.0,1.0,design,human,human
+HbEwc_O9pDZA,0.93,1.9473684210526316,0.0,1.8308259582918274,0.0,1.0,test,human,human
 s5FZvMoq7YfY,0.0,0.05263157894736842,0.0,-1.0,5.0,9.0,design,agent,mistral-small-3.2-24b-instruct hidden/direct
 Muvzb0EXVCGo,0.0,1.0,0.0,1.7882320252763553,0.0,1.0,design,agent,gemini-2.5-flash-lite hidden/human
 aMSL-21eOHgp,,,,,,,design,agent,gpt-4o-mini hidden/direct
@@ -92,7 +92,7 @@ xBM7FIWWMyT-,0.0,0.0,0.0,0.11826472608947933,0.0,1.0,design,agent,claude-sonnet-
 bG96GiJy5Q6h,0.0,1.0,0.0,1.477685470885038,0.0,1.0,test,agent,claude-sonnet-5.5 hidden/human
 jWCVHoPuwHCz,0.0,0.0,0.0,0.6985354925620011,0.0,1.0,test,agent,claude-opus-5.5 hidden/direct
 nX_c3vZjUslC,0.0,1.0,0.0,1.1082266563749286,0.0,1.0,test,agent,claude-opus-5.5 hidden/human
-olheshZvGnhK,0.85,0.05263157894736842,0.0,1.7913958742348077,0.0,1.0,test,human,human
+olheshZvGnhK,0.85,0.05263157894736842,0.0,1.7913958742348077,0.0,1.0,design,human,human
 dJkXiXCWB08x,,,,,,,design,agent,gpt-4o-mini hidden/direct
 lvy7-24lP0al,,,,,,,test,agent,gpt-4o-mini hidden/direct
 0mr3nROxntl5,,,,,,,test,agent,gpt-4o-mini hidden/human
@@ -136,3 +136,13 @@ fsgNzlLGU_Tc,0.0,0.0,0.0,0.14238946611883607,0.0,1.0,test,bot,bot hidden/direct
 r2LO4K2nGZFE,0.0,0.0,0.0,0.2530955858490315,0.0,1.0,test,bot,bot hidden/direct
 hS1iSsYRpTfl,0.0,0.0,0.0,0.1442627737619906,0.0,1.0,test,bot,bot hidden/direct
 2ClAcNGEN-hi,0.0,1.0,0.0,0.9836262871245346,0.0,1.0,test,bot,bot hidden/human
+yGfKMOqBxbM2,,,,,,,test,agent,qwen3-vl-8b-instruct hidden/direct
+TdsHHO63W7d8,,,,,,,design,agent,qwen3-vl-8b-instruct hidden/human
+ym_7Zbzdfc_G,,,,,,,test,agent,qwen3-vl-8b-instruct hidden/human
+8Y1E9XwCb9EW,,,,,,,test,agent,qwen3-vl-8b-instruct hidden/human
+Xaert_EV56AG,,,,,,,design,agent,qwen3-vl-8b-instruct hidden/human
+iFTe5asdjTQt,0.0,1.0,0.0,1.456715150568593,0.0,1.0,test,agent,qwen3-vl-8b-instruct hidden/human
+p6fZZlvGFN-p,1.0,0.10526315789473684,1.0,1.6424546273166456,0.0,1.0,test,human,human
+5LmkXtk9wOPt,1.0,0.10526315789473684,1.0,1.8783379282326247,0.0,1.0,test,human,human
+b4yx-J7A22L4,1.0,0.10526315789473684,1.0,1.5562663080524113,0.0,1.0,design,human,human
+p8hIjaClHgXb,0.72,3.9473684210526314,0.0,1.9817008471343847,0.0,1.0,test,human,human

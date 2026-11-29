@@ -1,29 +1,29 @@
 method,feature,weight
-captcha,terms_scroll,-0.7780993182546231
-captcha,retype_keys_per_char,-0.28902897990498744
-captcha,pasted,-0.341217535266839
-captcha,answer_log10_s,-0.2692995621278152
-captcha,empty_tries,0.03121744252728051
-captcha,tries,0.052995498394494474
-behavior,hold_ms,-0.1015713481560679
-behavior,hold_spread_ms,-0.05058791891162088
-behavior,moves_per_click,-0.3210435843409701
-behavior,moves_before_click,0.5955646558069598
-behavior,path_straightness,0.316568430550756
-behavior,chars_per_input,0.056787414407809295
-behavior,key_gap_cv,-0.21690861659199664
-behavior,pause_cv,-0.23877911850154473
-behavior,idle_share,0.2817114952217032
-behavior,scroll_by_wheel,-0.15215648976617613
-behavior,untrusted_share,0.05936858406050888
-behavior: mouse,hold_ms,-0.21016177265008384
-behavior: mouse,hold_spread_ms,-0.13760723035111005
-behavior: mouse,moves_per_click,-0.4531711192618811
-behavior: mouse,moves_before_click,0.7290969841738647
-behavior: mouse,path_straightness,0.3730073635832451
-behavior: keys,chars_per_input,0.2513281465406227
-behavior: keys,key_gap_cv,-0.8394108433496551
-behavior: keys,untrusted_share,0.28267644139391246
-behavior: rhythm,pause_cv,-0.6699563836267568
-behavior: rhythm,idle_share,0.7563415684084208
-behavior: scroll,scroll_by_wheel,-0.907481124906643
+captcha,terms_scroll,-0.8469561445729028
+captcha,retype_keys_per_char,-0.12169663329515411
+captcha,pasted,-0.33522014580292997
+captcha,answer_log10_s,-0.3295180507997384
+captcha,empty_tries,0.04007254356637409
+captcha,tries,0.06901187569412606
+behavior,hold_ms,-0.12576492948730272
+behavior,hold_spread_ms,-0.06591349598405305
+behavior,moves_per_click,-0.21293639929994762
+behavior,moves_before_click,0.5940931066685192
+behavior,path_straightness,0.47951533019879755
+behavior,chars_per_input,0.07085650771444726
+behavior,key_gap_cv,-0.2656227023505409
+behavior,pause_cv,-0.24022481666499862
+behavior,idle_share,0.3458247661945111
+behavior,scroll_by_wheel,-0.06200270222244161
+behavior,untrusted_share,0.07816963820415278
+behavior: mouse,hold_ms,-0.24863009873807113
+behavior: mouse,hold_spread_ms,-0.16462746960627506
+behavior: mouse,moves_per_click,-0.3283669467842265
+behavior: mouse,moves_before_click,0.740236363976369
+behavior: mouse,path_straightness,0.5797945449171915
+behavior: keys,chars_per_input,0.23179112039311045
+behavior: keys,key_gap_cv,-0.9046021635583994
+behavior: keys,untrusted_share,0.285349129439401
+behavior: rhythm,pause_cv,-0.5848171945736784
+behavior: rhythm,idle_share,0.8606619520548424
+behavior: scroll,scroll_by_wheel,-0.6526596451522485

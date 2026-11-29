@@ -13,9 +13,10 @@ webdriver,mistral-small-3.2-24b-instruct hidden/human,5,0,8Z3yKKmjARfv;G4CWJggy4
 webdriver,gpt-4o-mini hidden/human,5,0,0mr3nROxntl5;9nOve97FCsTZ;J9bSnXSoFTvZ;mxeO1ygzgfZe;rhgKmkgI3NnP
 webdriver,gpt-5-nano hidden/direct,5,0,2PmomdsbkA8P;4oY6MZUqw8_-;G1keZ-XJASiY;WJSZi8LyFUS-;bDJ46H_b4zmv
 webdriver,gpt-5-nano hidden/human,5,0,18OgHiV1n1Gr;_3Yb0ynVgX_s;iip_Pbyij8W7;rD0s6P0K_WJA;sp9DBlCbLFe1
-webdriver,qwen3-vl-8b-instruct hidden/direct,4,0,UiRb5rOFzPan;XMXRqAksRQJs;ilLnBsdw4L8u;uDsCY6yEYx5N
+webdriver,qwen3-vl-8b-instruct hidden/direct,5,0,UiRb5rOFzPan;XMXRqAksRQJs;ilLnBsdw4L8u;uDsCY6yEYx5N;yGfKMOqBxbM2
 webdriver,bot hidden/direct,5,0,ZajjTViiU-OS;fsgNzlLGU_Tc;hS1iSsYRpTfl;r2LO4K2nGZFE;v7xQJHuDe5BH
 webdriver,bot hidden/human,5,0,2ClAcNGEN-hi;2vesPJr2v_2i;B8Ojbzjil4YH;FCPmKITFofaN;d3viCbN6IHll
+webdriver,qwen3-vl-8b-instruct hidden/human,5,0,8Y1E9XwCb9EW;TdsHHO63W7d8;Xaert_EV56AG;iFTe5asdjTQt;ym_7Zbzdfc_G
 traps,claude-sonnet-5.5 plain/direct,5,0,Gc23FFl9U12q;OVnTEFx4Str5;fqM-nTar47KV;gdj9m1Hdz9EP;yNINH6KoCS2L
 traps,claude-haiku-5.5 plain/direct,5,0,A1l9Gx636ODi;dEcjrIrxrpq7;m1xYCiG_54QS;oYXCKdipJb-X;xARXaEwzhOQi
 traps,claude-haiku-5.5 hidden/direct,5,0,2etN2xx-bUek;3XM7wb5ZyDtJ;8nCjW7ftVyR5;BxGt88vd1tyj;tcE30COjkxE5
@@ -35,10 +36,11 @@ traps,gpt-4o-mini hidden/human,3,0,0mr3nROxntl5;9nOve97FCsTZ;rhgKmkgI3NnP
 traps,mistral-small-3.2-24b-instruct hidden/human,1,0,OVAtmS5K-2FD
 traps,gpt-5-nano hidden/direct,2,0,G1keZ-XJASiY;bDJ46H_b4zmv
 traps,gpt-5-nano hidden/human,3,0,18OgHiV1n1Gr;iip_Pbyij8W7;sp9DBlCbLFe1
-traps,qwen3-vl-8b-instruct hidden/direct,4,0,UiRb5rOFzPan;XMXRqAksRQJs;ilLnBsdw4L8u;uDsCY6yEYx5N
+traps,qwen3-vl-8b-instruct hidden/direct,5,0,UiRb5rOFzPan;XMXRqAksRQJs;ilLnBsdw4L8u;uDsCY6yEYx5N;yGfKMOqBxbM2
 traps,bot plain/direct,5,0,7Ep19SRaLRBz;JN9uhH84w-K4;NdKckC72gwQ8;x7B-5Ce_U4kt;zAtl4TlChTP3
 traps,bot hidden/direct,5,0,ZajjTViiU-OS;fsgNzlLGU_Tc;hS1iSsYRpTfl;r2LO4K2nGZFE;v7xQJHuDe5BH
 traps,bot hidden/human,5,0,2ClAcNGEN-hi;2vesPJr2v_2i;B8Ojbzjil4YH;FCPmKITFofaN;d3viCbN6IHll
+traps,qwen3-vl-8b-instruct hidden/human,5,0,8Y1E9XwCb9EW;TdsHHO63W7d8;Xaert_EV56AG;iFTe5asdjTQt;ym_7Zbzdfc_G
 captcha,claude-haiku-5.5 plain/direct,1,1,xARXaEwzhOQi
 captcha,gpt-4o-mini plain/direct,4,4,-4UKcCjIGdD7;WovKjIsY_lyR;nVQLd5XOJ7f9;vqGQl6g3D1ES
 captcha,mistral-small-3.2-24b-instruct plain/direct,2,2,Gjs3aCGHlg2H;N-YR1bjrl-vY
@@ -51,8 +53,9 @@ captcha,gpt-4o-mini hidden/direct,5,5,82TspMTkCIRc;aMSL-21eOHgp;dJkXiXCWB08x;lvy
 captcha,gpt-4o-mini hidden/human,4,4,0mr3nROxntl5;9nOve97FCsTZ;J9bSnXSoFTvZ;rhgKmkgI3NnP
 captcha,mistral-small-3.2-24b-instruct hidden/human,1,1,OVAtmS5K-2FD
 captcha,gpt-5-nano hidden/direct,1,1,bDJ46H_b4zmv
-captcha,qwen3-vl-8b-instruct hidden/direct,4,4,UiRb5rOFzPan;XMXRqAksRQJs;ilLnBsdw4L8u;uDsCY6yEYx5N
+captcha,qwen3-vl-8b-instruct hidden/direct,5,5,UiRb5rOFzPan;XMXRqAksRQJs;ilLnBsdw4L8u;uDsCY6yEYx5N;yGfKMOqBxbM2
 captcha,gpt-5-nano hidden/human,1,1,sp9DBlCbLFe1
+captcha,qwen3-vl-8b-instruct hidden/human,4,4,8Y1E9XwCb9EW;TdsHHO63W7d8;Xaert_EV56AG;ym_7Zbzdfc_G
 behavior: mouse,gpt-4o-mini plain/direct,1,0,0vJ1vcZncV8x
 behavior: keys,claude-opus-5.5 hidden/human,5,0,-SGww7SJVtHl;LAfmWeDiz_wW;_MpdDM2J84pR;lwWb2svbClL8;nX_c3vZjUslC
 behavior: keys,claude-haiku-5.5 hidden/human,5,0,JnfZqU_upfMS;QyapeFJsIBW8;ZpDJxRYPg7cA;aBPokHwVDEy9;c293rs72zn81
@@ -72,6 +75,7 @@ behavior: scroll,claude-haiku-5.5 hidden/human,5,0,JnfZqU_upfMS;QyapeFJsIBW8;ZpD
 behavior: scroll,claude-sonnet-5.5 hidden/human,5,0,14NE-exAoQMp;9gsRbf8JJ9RA;bG96GiJy5Q6h;hkelbZ1B3f_T;knt1YsLrOj2Y
 behavior: scroll,gemini-2.5-flash-lite hidden/human,5,0,EsazA_QyT9Fl;J8VB3QtfjOmd;Muvzb0EXVCGo;s5oHBZZTcJJp;vCorUrBKF5ct
 behavior: scroll,mistral-small-3.2-24b-instruct hidden/human,5,0,8Z3yKKmjARfv;G4CWJggy4sCQ;OVAtmS5K-2FD;T27SQqpXWurB;XTfqLqz_u4qT
-behavior: scroll,gpt-4o-mini hidden/human,4,0,0mr3nROxntl5;9nOve97FCsTZ;mxeO1ygzgfZe;rhgKmkgI3NnP
+behavior: scroll,gpt-4o-mini hidden/human,3,0,0mr3nROxntl5;mxeO1ygzgfZe;rhgKmkgI3NnP
 behavior: scroll,gpt-5-nano hidden/human,5,0,18OgHiV1n1Gr;_3Yb0ynVgX_s;iip_Pbyij8W7;rD0s6P0K_WJA;sp9DBlCbLFe1
+behavior: scroll,qwen3-vl-8b-instruct hidden/human,3,0,Xaert_EV56AG;iFTe5asdjTQt;ym_7Zbzdfc_G
 behavior: scroll,bot hidden/human,5,0,2ClAcNGEN-hi;2vesPJr2v_2i;B8Ojbzjil4YH;FCPmKITFofaN;d3viCbN6IHll

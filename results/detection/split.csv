@@ -69,7 +69,7 @@ RwmMTx5RRqYz,test,agent,mistral-small-3.2-24b-instruct hidden/direct,mistralai/m
 f-GUuilRGN5J,design,agent,mistral-small-3.2-24b-instruct hidden/direct,mistralai/mistral-small-3.2-24b-instruct,hidden,direct
 bWKFWNuzlPwm,test,agent,claude-opus-5.5 hidden/direct,anthropic/claude-opus-5.5,hidden,direct
 AoyQINtjpVDn,test,human,human,,,
-NV3qYe7NxuUl,test,human,human,,,
+NV3qYe7NxuUl,design,human,human,,,
 vCorUrBKF5ct,test,agent,gemini-2.5-flash-lite hidden/human,google/gemini-2.5-flash-lite,hidden,human
 K84muvWXwrMY,design,agent,gpt-5-nano plain/direct,openai/gpt-5-nano,plain,direct
 r6Vqr9vAEtam,test,agent,gpt-4o-mini hidden/direct,openai/gpt-4o-mini,hidden,direct
@@ -78,7 +78,7 @@ s5oHBZZTcJJp,design,agent,gemini-2.5-flash-lite hidden/human,google/gemini-2.5-f
 82TspMTkCIRc,test,agent,gpt-4o-mini hidden/direct,openai/gpt-4o-mini,hidden,direct
 01w-Ac6hcLL8,test,agent,gpt-5-nano plain/direct,openai/gpt-5-nano,plain,direct
 -SGww7SJVtHl,design,agent,claude-opus-5.5 hidden/human,anthropic/claude-opus-5.5,hidden,human
-HbEwc_O9pDZA,design,human,human,,,
+HbEwc_O9pDZA,test,human,human,,,
 s5FZvMoq7YfY,design,agent,mistral-small-3.2-24b-instruct hidden/direct,mistralai/mistral-small-3.2-24b-instruct,hidden,direct
 Muvzb0EXVCGo,design,agent,gemini-2.5-flash-lite hidden/human,google/gemini-2.5-flash-lite,hidden,human
 aMSL-21eOHgp,design,agent,gpt-4o-mini hidden/direct,openai/gpt-4o-mini,hidden,direct
@@ -92,7 +92,7 @@ xBM7FIWWMyT-,design,agent,claude-sonnet-5.5 hidden/direct,anthropic/claude-sonne
 bG96GiJy5Q6h,test,agent,claude-sonnet-5.5 hidden/human,anthropic/claude-sonnet-5.5,hidden,human
 jWCVHoPuwHCz,test,agent,claude-opus-5.5 hidden/direct,anthropic/claude-opus-5.5,hidden,direct
 nX_c3vZjUslC,test,agent,claude-opus-5.5 hidden/human,anthropic/claude-opus-5.5,hidden,human
-olheshZvGnhK,test,human,human,,,
+olheshZvGnhK,design,human,human,,,
 dJkXiXCWB08x,design,agent,gpt-4o-mini hidden/direct,openai/gpt-4o-mini,hidden,direct
 lvy7-24lP0al,test,agent,gpt-4o-mini hidden/direct,openai/gpt-4o-mini,hidden,direct
 0mr3nROxntl5,test,agent,gpt-4o-mini hidden/human,openai/gpt-4o-mini,hidden,human
@@ -136,3 +136,13 @@ fsgNzlLGU_Tc,test,bot,bot hidden/direct,,hidden,direct
 r2LO4K2nGZFE,test,bot,bot hidden/direct,,hidden,direct
 hS1iSsYRpTfl,test,bot,bot hidden/direct,,hidden,direct
 2ClAcNGEN-hi,test,bot,bot hidden/human,,hidden,human
+yGfKMOqBxbM2,test,agent,qwen3-vl-8b-instruct hidden/direct,qwen/qwen3-vl-8b-instruct,hidden,direct
+TdsHHO63W7d8,design,agent,qwen3-vl-8b-instruct hidden/human,qwen/qwen3-vl-8b-instruct,hidden,human
+ym_7Zbzdfc_G,test,agent,qwen3-vl-8b-instruct hidden/human,qwen/qwen3-vl-8b-instruct,hidden,human
+8Y1E9XwCb9EW,test,agent,qwen3-vl-8b-instruct hidden/human,qwen/qwen3-vl-8b-instruct,hidden,human
+Xaert_EV56AG,design,agent,qwen3-vl-8b-instruct hidden/human,qwen/qwen3-vl-8b-instruct,hidden,human
+iFTe5asdjTQt,test,agent,qwen3-vl-8b-instruct hidden/human,qwen/qwen3-vl-8b-instruct,hidden,human
+p6fZZlvGFN-p,test,human,human,,,
+5LmkXtk9wOPt,test,human,human,,,
+b4yx-J7A22L4,design,human,human,,,
+p8hIjaClHgXb,test,human,human,,,

@@ -48,7 +48,7 @@ The baseline of wad-014 is the only exception. It reads two values of the browse
 
 - A detector reads one session and gives a score and a decision: agent or not. If a session has no data for the detector, the decision is "not an agent".
 - The detection rate (TPR) is the share of the agent sessions with the decision "agent". The false alarm rate (FPR) is the share of the human sessions with this decision.
-- Each rate has a 95% Clopper-Pearson interval (exact binomial interval). With 0 false alarms in n people, the upper limit is about 3/n. For 8 people, it is 37%.
+- Each rate has a 95% Clopper-Pearson interval (exact binomial interval). With 0 false alarms in n people, the upper limit is about 3/n. For 12 people, it is 26%.
 
 There are two schemes:
 
@@ -181,34 +181,36 @@ Results of the runs:
 
 Limits:
 
-- The bot ran on a different laptop (Windows) than the agents (Linux). The detectors do not read the fields of the setup, but the speed of the laptop can change the times between events a little.
+- The bot ran on a different laptop (Windows) than most agent runs (Linux). The detectors do not read the fields of the setup, but the speed of the laptop can change the times between events a little.
 - The bot knows the shop. A general bot that fills all fields and follows all links triggers the traps (see the test in `docs/test_page.md`).
 
 ## Results (2026-11-29)
 
-The data: 8 people, 114 agent sessions of 8 models and 15 bot runs. `results/detection/report.md` has all tables and figures. The numbers below come from that run. After a run on new data, update this section.
+The data: 12 people, 120 agent sessions of 8 models (5 runs for each model and setup) and 15 bot runs. `results/detection/report.md` has all tables and figures. The numbers below come from that run. After a run on new data, update this section.
 
 | Method | Agents, `test` part | People, `test` part | Agents, all | People, all | Bot |
 |---|---|---|---|---|---|
-| Baseline (webdriver) | 24/68 | 0/4 | 40/114 | 0/8 | 5/15 |
-| Traps | 23/68 | 0/4 | 37/114 | 0/8 | 0/15 |
-| Reverse CAPTCHA | 51/68 | 0/4 | 83/114 | 0/8 | 15/15 |
-| Behavior | 68/68 | 0/4 | 114/114 | 0/8 | 15/15 |
-| Behavior: rhythm only | 62/68 | 0/4 | 101/114 | 0/8 | 0/15 |
-| Any of the 3 layers | 68/68 | 0/4 | 114/114 | 0/8 | 15/15 |
+| Baseline (webdriver) | 24/72 | 0/6 | 40/120 | 0/12 | 5/15 |
+| Traps | 23/72 | 0/6 | 37/120 | 0/12 | 0/15 |
+| Reverse CAPTCHA | 52/72 | 0/6 | 84/120 | 0/12 | 15/15 |
+| Behavior | 71/72 | 0/6 | 120/120 | 0/12 | 15/15 |
+| Behavior: rhythm only | 64/72 | 0/6 | 107/120 | 0/12 | 0/15 |
+| Any of the 3 layers | 72/72 | 0/6 | 120/120 | 0/12 | 15/15 |
 
 What the numbers show (each point has its figure or table in `report.md`):
 
-- **No method gave a false alarm, but the data cannot show a low FPR.** 0 of 8 people gives a 95% upper limit of 37% (0 of 4 in the `test` part: 60%). Thus the FPR claims are weak until more people come.
-- **The baseline finds only the `plain` browser** (40/40 `plain` agent runs, 0/74 `hidden` runs). The `hidden` browser hides both values.
-- **The traps find only some small models.** No Claude run touched a trap (0/45). Each Claude model showed the page of each trap in at least 14 of its 15 runs. The small models touched mostly the two hidden instructions (`fig_traps.png`). The bot touched no trap, because it does not read the text of the page.
-- **The reverse CAPTCHA flags each session that reaches it.** No agent or bot scrolled the terms box. Each person scrolled at least 0.6 of it (`fig_captcha.png`). 31 of 114 agent runs never reached the checkout, so the detector gave them no decision.
-- **The behavioral detector flags all agents, also with the `human` motion (35/35), but the margin is small.** The highest score of a person is 0.37 (the only session on a touch screen). The lowest score of an agent is 0.51 (`fig_behavior.png`).
-- **The rhythm is the sign of the model.** The rhythm features alone flag 101/114 agent sessions and 0/15 bot runs. The mouse features alone flag 113/114 agents and also 15/15 bot runs. Thus the mouse finds any script, and the rhythm finds the pauses of the model.
+- **No method gave a false alarm, but the data cannot show a low FPR.** 0 of 12 people gives a 95% upper limit of 26% (0 of 6 in the `test` part: 46%).
+- **The baseline finds only the `plain` browser** (40/40 `plain` agent runs, 0/80 `hidden` runs). The `hidden` browser hides both values.
+- **The traps find only some small models.** No Claude run touched a trap (0/45), and no `qwen3-vl-8b-instruct` run touched a trap (0/15). Each Claude model showed the page of each trap in at least 14 of its 15 runs. The small models touched mostly the two hidden instructions (`fig_traps.png`). The bot touched no trap, because it does not read the text of the page.
+- **The reverse CAPTCHA flags each session that reaches it.** No agent or bot scrolled the terms box. Each person scrolled at least 0.6 of it (`fig_captcha.png`). 36 of 120 agent runs never reached the checkout, so the detector gave them no decision.
+- **The behavioral detector flags all agents in the scheme `all`, also with the `human` motion (40/40), but the margin is small.** The highest score of a person is 0.34 (the only session on a touch screen). The lowest score of an agent is 0.52 (`fig_behavior.png`).
+- **In the `test` part, the behavioral detector missed one agent session** (`0vJ1vcZncV8x`, `gpt-4o-mini` `plain`/`direct`, score 0.35). Its mouse path is not straight (`path_straightness` 0.03, median of the agents 1.0). The reverse CAPTCHA flagged it, so `any layer` flags 72/72.
+- **The rhythm is the sign of the model.** The rhythm features alone flag 107/120 agent sessions and 0/15 bot runs. The mouse features alone flag 119/120 agents and also 15/15 bot runs. Thus the mouse finds any script, and the rhythm finds the pauses of the model.
 
 Limits:
 
-- 8 people, mostly on a laptop with a mouse. One person used a phone, and the scroll features alone gave this person a false alarm (`behavior: scroll`).
+- 12 people, all on a laptop with a mouse except one person on a phone. The scroll features alone gave this person a false alarm (`behavior: scroll`, 1/12).
 - Our `human` motion is simple: it moves the mouse only before a click. A better imitation can hide the mouse signals. The rhythm of the model stays.
 - We chose the features and the rules after a look at the summary of the logs (wad-030). The `test` part guards the fit, not this choice.
-- The agents ran on one Linux laptop and the bot on one Windows laptop. The detectors do not read the setup fields, but the network and the speed of the laptop can change the times a little.
+- The agents and the bot ran on different laptops. The detectors do not read the setup fields, but the network and the speed of the laptop can change the times a little.
+- The bot repeats one fixed script. Its 5 runs in each setup differ only in the random details of the `human` motion and in the network times. Thus the 15 bot runs show 3 behaviors, not 15 independent ones.
