@@ -176,3 +176,6 @@
   - In each group (people, or one model with one browser and motion), the sessions go to `test` and `design` in turn, in the order of a hash of the code.
   - 122 sessions: 50 `design` and 72 `test`. The people: 4 `design` and 4 `test`.
   - The detectors read only `detector_view`: no `env`, no window size, no raw pointer positions, no clock time and no typed text.
+- Measured the webdriver baseline (wad-014, #34). See "The baseline" and "The measurement" in `docs/detection.md`:
+  - `src/detection/evaluate.py` gives the decisions of each detector and the rates with 95% Clopper-Pearson intervals. It writes `predictions.csv`, `rates.csv` and `rates_by_group.csv`.
+  - The baseline flags `navigator.webdriver` or `HeadlessChrome`. It finds all `plain` runs and no `hidden` run. It gives no false alarm.
