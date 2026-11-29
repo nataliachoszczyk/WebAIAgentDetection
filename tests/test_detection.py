@@ -57,3 +57,19 @@ def test_parts_are_balanced_in_each_group():
     # The part of a session depends only on its code and its group, not on the order of the rows.
     again = table.sample(frac=1, random_state=1).reset_index(drop=True)
     assert dict(zip(again.session, split.assign_parts(again))) == dict(zip(table.session, table.part))
+
+
+def test_clopper_pearson():
+    from src.detection.evaluate import clopper_pearson
+    low, high = clopper_pearson(0, 8)
+    assert low == 0 and abs(high - 0.369) < 0.001          # about 3/8, the "rule of three"
+    low, high = clopper_pearson(5, 5)
+    assert high == 1 and abs(low - 0.478) < 0.001
+
+
+def test_baseline():
+    from src.detection.detectors import Baseline
+    plain = split.Session("a", "test", [], {"webdriver": True, "headless_ua": True})
+    hidden = split.Session("b", "test", [], {"webdriver": False, "headless_ua": False})
+    assert Baseline()(plain).flag and Baseline()(plain).reason == "webdriver;headless_ua"
+    assert not Baseline()(hidden).flag

@@ -41,3 +41,35 @@ The labels are in a separate table (`results/detection/split.csv`). A detector g
 | The text of fields and forms (`value` of `input` and `shop`, `fields`, `items`) | It is personal data, and the agents type invented data in English. `len` stays. The `value` of `change` stays, because it is an option of the shop. |
 
 The baseline of wad-014 is the only exception. It reads two values of the browser fingerprint, `webdriver` and `HeadlessChrome` in the user agent (`Session.fingerprint`).
+
+## The measurement
+
+`src/detection/evaluate.py` gives each detector the same sessions and uses the same rules for each detector:
+
+- A detector reads one session and gives a score and a decision: agent or not. If a session has no data for the detector, the decision is "not an agent".
+- The detection rate (TPR) is the share of the agent sessions with the decision "agent". The false alarm rate (FPR) is the share of the human sessions with this decision.
+- Each rate has a 95% Clopper-Pearson interval (exact binomial interval). With 0 false alarms in n people, the upper limit is about 3/n. For 8 people, it is 37%.
+
+There are two schemes:
+
+| Scheme | Fit | Measurement |
+|---|---|---|
+| `test` | on the `design` part | on the `test` part. This is the main result. |
+| `all` | a fitted detector is fitted on all other sessions (leave one out) | on all sessions. This scheme uses all people, so its intervals are smaller. |
+
+A detector without parameters gives the same decisions in both schemes.
+
+The command writes these files:
+
+| File | Content |
+|---|---|
+| `split.csv` | The part, the label and the group of each session |
+| `predictions.csv` | The score and the decision of each detector for each session and scheme |
+| `rates.csv` | The rates for each detector, scheme and kind of user (people, agents) |
+| `rates_by_group.csv` | The same rates for each group (each model with each browser and motion) |
+
+## The baseline (wad-014)
+
+`Baseline` in `src/detection/detectors.py` flags a session if `navigator.webdriver` is `true` or the user agent has `HeadlessChrome`. Simple bot protection does this check. It is the only detector that reads the browser fingerprint (see the comment on issue #34).
+
+The `plain` browser of our agent shows both values. The `hidden` browser hides both. Thus the baseline finds only the `plain` runs. This result is expected: it shows the limit of the baseline, not a fault of the measurement.

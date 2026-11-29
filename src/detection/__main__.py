@@ -6,7 +6,19 @@ Run: python -m src.detection [data folder] [--out results/detection]
 import argparse
 from pathlib import Path
 
-from src.detection import split
+import pandas as pd
+
+from src.detection import detectors, evaluate, split
+
+
+def methods():
+    return [detectors.Baseline()]
+
+
+def show(table):
+    table = table.copy()
+    table["rate"] = table.apply(lambda r: f"{r.flagged}/{r.sessions} = {r.rate:.0%} [{r.low:.0%}, {r.high:.0%}]", axis=1)
+    return table.pivot_table(index="method", columns=["scheme", "who"], values="rate", aggfunc="first", sort=False)
 
 
 def main():
@@ -19,8 +31,14 @@ def main():
 
     sessions, labels = split.load(args.data)
     labels.to_csv(out / "split.csv", index=False)
-    counts = labels.pivot_table(index="group", columns="part", values="session", aggfunc="count", fill_value=0)
-    print(counts.to_string())
+    pred = evaluate.predict(methods(), sessions, labels)
+    pred.drop(columns=["model", "browser", "motion"]).to_csv(out / "predictions.csv", index=False)
+    rates = evaluate.rate_table(pred)
+    rates.to_csv(out / "rates.csv", index=False)
+    evaluate.rate_table(pred, by=["group"]).to_csv(out / "rates_by_group.csv", index=False)
+
+    with pd.option_context("display.width", 250, "display.max_columns", 20):
+        print(show(rates).to_string())
     print(f"\n{len(labels)} sessions: {(labels.part == 'design').sum()} design, {(labels.part == 'test').sum()} test."
           f" Written: {out}")
 
