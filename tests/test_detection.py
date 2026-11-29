@@ -73,3 +73,29 @@ def test_baseline():
     hidden = split.Session("b", "test", [], {"webdriver": False, "headless_ua": False})
     assert Baseline()(plain).flag and Baseline()(plain).reason == "webdriver;headless_ua"
     assert not Baseline()(hidden).flag
+
+
+def view(*events):
+    return [{"src": "client", "page": "p1", **e} for e in events]
+
+
+def test_behavior_features():
+    from src.detection.detectors import behavior_features
+    direct = behavior_features(view(
+        {"type": "pointer_move", "ms": 1000, "fx": 0.5, "fy": 0.5},
+        {"type": "pointer_down", "ms": 1001, "fx": 0.5, "fy": 0.5, "trusted": True},
+        {"type": "pointer_up", "ms": 1002, "fx": 0.5, "fy": 0.5, "trusted": True},
+        {"type": "input", "ms": 4000, "target": "input[name=email]", "len": 12, "trusted": True},
+        {"type": "change", "ms": 7000, "target": "select#size", "value": "42", "trusted": False},
+    ))
+    assert direct["hold_ms"] == 1 and direct["moves_per_click"] == 1 and direct["moves_before_click"] == 1
+    assert direct["chars_per_input"] == 12 and direct["key_gap_cv"] == 0
+    assert direct["untrusted_share"] == 0.25 and direct["idle_share"] > 0.99
+
+    person = [{"type": "pointer_move", "ms": 100 * i, "fx": 0.1 + 0.01 * i, "fy": 0.2} for i in range(40)]
+    person += [{"type": "pointer_down", "ms": 3950, "fx": 0.5, "fy": 0.2}, {"type": "pointer_up", "ms": 4060}]
+    person += [{"type": "key_down", "ms": 5000 + 180 * i + (40 if i % 2 else 0), "key": "char"} for i in range(6)]
+    person += [{"type": "input", "ms": 5001 + 180 * i, "target": "input[name=email]", "len": i + 1} for i in range(6)]
+    features = behavior_features(view(*sorted(person, key=lambda e: e["ms"])))
+    assert features["hold_ms"] == 110 and features["chars_per_input"] == 1
+    assert 0.3 < features["moves_before_click"] < 0.5 and features["key_gap_cv"] > 0

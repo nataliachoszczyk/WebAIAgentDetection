@@ -12,7 +12,7 @@ from src.detection import detectors, evaluate, split
 
 
 def methods():
-    return [detectors.Baseline()]
+    return [detectors.Baseline(), detectors.Behavior()]
 
 
 def show(table):
@@ -31,11 +31,16 @@ def main():
 
     sessions, labels = split.load(args.data)
     labels.to_csv(out / "split.csv", index=False)
-    pred = evaluate.predict(methods(), sessions, labels)
+    detectors_ = methods()
+    pred = evaluate.predict(detectors_, sessions, labels)
     pred.drop(columns=["model", "browser", "motion"]).to_csv(out / "predictions.csv", index=False)
     rates = evaluate.rate_table(pred)
     rates.to_csv(out / "rates.csv", index=False)
     evaluate.rate_table(pred, by=["group"]).to_csv(out / "rates_by_group.csv", index=False)
+    features, weights = evaluate.fitted_details(detectors_, sessions, labels)
+    for name, table in features.items():
+        table.to_csv(out / f"features_{name}.csv", index=False)
+    weights.to_csv(out / "weights.csv", index=False)
 
     with pd.option_context("display.width", 250, "display.max_columns", 20):
         print(show(rates).to_string())

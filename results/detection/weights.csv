@@ -1,0 +1,12 @@
+method,feature,weight
+behavior,hold_ms,-0.1015713481560679
+behavior,hold_spread_ms,-0.05058791891162088
+behavior,moves_per_click,-0.3210435843409701
+behavior,moves_before_click,0.5955646558069598
+behavior,path_straightness,0.316568430550756
+behavior,chars_per_input,0.056787414407809295
+behavior,key_gap_cv,-0.21690861659199664
+behavior,pause_cv,-0.23877911850154473
+behavior,idle_share,0.2817114952217032
+behavior,scroll_by_wheel,-0.15215648976617613
+behavior,untrusted_share,0.05936858406050888

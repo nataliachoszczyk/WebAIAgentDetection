@@ -179,3 +179,7 @@
 - Measured the webdriver baseline (wad-014, #34). See "The baseline" and "The measurement" in `docs/detection.md`:
   - `src/detection/evaluate.py` gives the decisions of each detector and the rates with 95% Clopper-Pearson intervals. It writes `predictions.csv`, `rates.csv` and `rates_by_group.csv`.
   - The baseline flags `navigator.webdriver` or `HeadlessChrome`. It finds all `plain` runs and no `hidden` run. It gives no false alarm.
+- Made the behavioral detector (wad-015, #35). See "The behavioral detector" in `docs/detection.md`:
+  - 11 scale-free features of the mouse, the keys and the rhythm of the actions, and a small logistic regression.
+  - The command also writes `features_behavior.csv` and `weights.csv`. The features are computed once for each session, so the full run takes some seconds.
+  - On the data of 2026-11-29, the detector flags all agents in the `test` part and no person. The highest score of a person (0.37 in the scheme `all`) is from the session on a touch screen.
