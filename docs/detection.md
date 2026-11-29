@@ -197,6 +197,13 @@ The data: 12 people, 120 agent sessions of 8 models (5 runs for each model and s
 | Behavior: rhythm only | 64/72 | 0/6 | 107/120 | 0/12 | 0/15 |
 | Any of the 3 layers | 72/72 | 0/6 | 120/120 | 0/12 | 15/15 |
 
+Two figures compare the kinds of user:
+
+- `fig_summary.png` is the summary of the study: the webdriver check against the three layers together, for the people, the bot, the Claude models and the small models.
+- `fig_setups.png` gives the rate of each method in each setup of the browser and the motion.
+
+These figures put the 3 Claude models (Haiku, Sonnet, Opus) into one group. The other 5 models are the small models: the small versions of other providers (`gemini-2.5-flash-lite`, `gpt-4o-mini`, `gpt-5-nano`) and two small open models (`mistral-small-3.2-24b-instruct`, `qwen3-vl-8b-instruct`). The study has no large model of another provider. Thus the figures cannot separate the effect of the provider from the effect of the size.
+
 What the numbers show (each point has its figure or table in `report.md`):
 
 - **No method gave a false alarm, but the data cannot show a low FPR.** 0 of 12 people gives a 95% upper limit of 26% (0 of 6 in the `test` part: 46%).
@@ -205,6 +212,7 @@ What the numbers show (each point has its figure or table in `report.md`):
 - **The reverse CAPTCHA flags each session that reaches it.** No agent or bot scrolled the terms box. Each person scrolled at least 0.6 of it (`fig_captcha.png`). 36 of 120 agent runs never reached the checkout, so the detector gave them no decision.
 - **The behavioral detector flags all agents in the scheme `all`, also with the `human` motion (40/40), but the margin is small.** The highest score of a person is 0.34 (the only session on a touch screen). The lowest score of an agent is 0.52 (`fig_behavior.png`).
 - **In the `test` part, the behavioral detector missed one agent session** (`0vJ1vcZncV8x`, `gpt-4o-mini` `plain`/`direct`, score 0.35). Its mouse path is not straight (`path_straightness` 0.03, median of the agents 1.0). The reverse CAPTCHA flagged it, so `any layer` flags 72/72.
+- **The `human` motion hides the rhythm of the Claude models, but not of most small models** (`fig_setups.png`). With this motion, the rhythm alone flags 4/15 Claude sessions and 23/25 sessions of small models. With the `direct` motion, it flags all of them.
 - **The rhythm is the sign of the model.** The rhythm features alone flag 107/120 agent sessions and 0/15 bot runs. The mouse features alone flag 119/120 agents and also 15/15 bot runs. Thus the mouse finds any script, and the rhythm finds the pauses of the model.
 
 Limits:

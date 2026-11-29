@@ -238,3 +238,11 @@
   - In the `test` part, the behavioral detector missed one `gpt-4o-mini` session (score 0.35). The reverse CAPTCHA flagged it, so `any layer` flags 72/72.
   - The rhythm features alone flag 107/120 agent sessions and 0/15 bot runs.
 - Added a limit of the bot to `docs/detection.md`: the 15 bot runs repeat one script, so they show 3 behaviors, not 15 independent ones.
+
+## 2026-11-29 (wad-031, two figures)
+
+- Added two figures to `python -m src.detection` (`src/detection/report.py`), with captions made from the numbers:
+  - `fig_summary.png`: the webdriver check against the three layers together, for the people, the bot, the Claude models and the small models. It is the summary figure for the start of the report.
+  - `fig_setups.png`: the rate of each method in each setup of the browser and the motion, for the bot, the Claude models and the small models.
+- `docs/detection.md` tells the two groups of models and their limit: the study has no large model of another provider.
+- `tests/test_detection.py` checks the groups and the captions of the two figures.

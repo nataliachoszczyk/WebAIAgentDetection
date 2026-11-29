@@ -150,3 +150,24 @@ def test_combine_and_rates():
     rates = evaluate.rate_table(pred).set_index(["method", "who"])
     assert rates.loc[("any layer", "agents"), "flagged"] == 2 and rates.loc[("traps", "agents"), "rate"] == 0.5
     assert rates.loc[("any layer", "people"), "high"] > 0.97          # 0 of 1 person: the interval is [0, 0.975]
+
+
+def test_summary_and_setups(tmp_path):
+    from src.detection import report
+    rows = []
+    sessions = [("c1", "agent", "anthropic/claude-opus-5.5", "hidden", "human"),
+                ("s1", "agent", "qwen/qwen3-vl-8b-instruct", "plain", "direct"),
+                ("b1", "bot", None, "plain", "direct"), ("h1", "human", None, None, None)]
+    for method in ("webdriver", "traps", "captcha", "behavior", "behavior: rhythm", "any layer"):
+        for code, label, model, browser, motion in sessions:
+            flag = label != "human" and not (method == "webdriver" and browser == "hidden")
+            rows.append({"session": code, "method": method, "scheme": "all", "flag": flag, "label": label,
+                         "model": model, "browser": browser, "motion": motion})
+    pred = pd.DataFrame(rows)
+    kinds = report._kinds(pred).drop_duplicates("session").set_index("session").kind.to_dict()
+    assert kinds == {"c1": "claude", "s1": "small", "b1": "bot", "h1": "people"}
+    assert "Claude models 0/1" in report.caption_summary(pred)      # the webdriver check misses the hidden browser
+    assert "People: 0/1 false alarms in each method" in report.caption_setups(pred)
+    report.fig_summary(pred, tmp_path / "summary.png")
+    report.fig_setups(pred, tmp_path / "setups.png")
+    assert (tmp_path / "summary.png").exists() and (tmp_path / "setups.png").exists()

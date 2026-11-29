@@ -264,6 +264,131 @@ def caption_traps(hits):
             f" No session touched: {', '.join(unused) or 'none'}.")
 
 
+# The kinds of user in the figures of the setups and the summary. Colors checked for color vision deficiency.
+KINDS = {"people": ("People", "#f47230"), "bot": ("Scripted bot", "#00b894"), "claude": ("Claude models", "#1757ac"),
+         "small": ("Small models", "#84b9f3")}
+SETUPS = {"plain/direct": "plain browser,\ndirect motion", "hidden/direct": "hidden browser,\ndirect motion",
+          "hidden/human": "hidden browser,\nhuman motion"}
+
+
+def _lower(name):
+    """The name inside a sentence. A product name keeps its capital letter."""
+    return name if name.startswith("Claude") else name.lower()
+
+
+def _kinds(pred):
+    """The rows of the scheme `all`, with the kind of user and the setup (browser/motion) of each session."""
+    rows = pred[pred.scheme == "all"].copy()
+    rows["kind"] = np.select([rows.label == "human", rows.label == "bot",
+                              rows.model.fillna("").str.startswith("anthropic/")], ["people", "bot", "claude"], "small")
+    rows["setup"] = rows.browser + "/" + rows.motion
+    return rows
+
+
+def _count(rows):
+    return int(rows.flag.sum()), len(rows)
+
+
+def _people_text(rows, methods):
+    """The false alarms of the people in the methods: one value if all methods agree."""
+    texts = {f"{k}/{n}" for k, n in (_count(rows[(rows.kind == "people") & (rows.method == m)]) for m in methods)}
+    return f"{texts.pop()} false alarms in each method" if len(texts) == 1 else "false alarms in " + ", ".join(
+        f"{METHODS[m]}: {k}/{n}" for m in methods for k, n in [_count(rows[(rows.kind == "people") & (rows.method == m)])])
+
+
+def fig_setups(pred, path):
+    """For each method: the flagged sessions of the bot, the Claude models and the small models in each setup."""
+    rows = _kinds(pred)
+    methods = [m for m in ["webdriver", "traps", "captcha", "behavior", "behavior: rhythm"] if m in set(rows.method)]
+    kinds = ["bot", "claude", "small"]
+    fig, axes = plt.subplots(1, len(methods), figsize=(13, 3.4), sharey=True)
+    h = 0.26
+    for ax, method in zip(axes, methods):
+        for i, setup in enumerate(SETUPS):
+            for j, kind in enumerate(kinds):
+                k, n = _count(rows[(rows.method == method) & (rows.kind == kind) & (rows.setup == setup)])
+                share = 100 * k / n if n else 0
+                y = i + (j - 1) * h
+                # A zero bar keeps a thin stub, so that the reader sees the zero.
+                ax.barh(y, max(share, 0.6), h * 0.92, color=KINDS[kind][1], edgecolor="white", linewidth=1)
+                ax.annotate(f"{k}/{n}", (share, y), xytext=(3, 0), textcoords="offset points", va="center",
+                            fontsize=6.5, color=INK)
+        ax.set_title(METHODS[method], fontsize=9, color=INK)
+        ax.set_xlim(0, 125)
+        ax.set_xticks([0, 50, 100])
+        _style(ax)
+    axes[0].set_yticks(range(len(SETUPS)), list(SETUPS.values()), fontsize=8)
+    axes[0].invert_yaxis()
+    fig.supxlabel("Sessions flagged as an agent (%)", fontsize=9)
+    _side_legend(axes[-1], [plt.Rectangle((0, 0), 1, 1, color=KINDS[k][1]) for k in kinds], [KINDS[k][0] for k in kinds])
+    fig.suptitle(f"Each setup of the browser: which method still finds the agent? (people: {_people_text(rows, methods)})",
+                 fontsize=10, x=0.02, ha="left")
+    fig.tight_layout()
+    fig.savefig(path, dpi=200, bbox_inches="tight")
+    plt.close(fig)
+
+
+def caption_setups(pred):
+    rows = _kinds(pred)
+    methods = [m for m in ["webdriver", "traps", "captcha", "behavior", "behavior: rhythm"] if m in set(rows.method)]
+
+    def part(method):
+        groups = []
+        for kind in ["bot", "claude", "small"]:
+            values = [_count(rows[(rows.method == method) & (rows.kind == kind) & (rows.setup == s)]) for s in SETUPS]
+            groups.append(f"{_lower(KINDS[kind][0])} " + ", ".join(f"{k}/{n}" for k, n in values))
+        return f"{METHODS[method]}: " + "; ".join(groups) + "."
+
+    return ("Detection rate of each method in each setup, in the order plain/direct, hidden/direct, hidden/human"
+            f" (all sessions; fitted methods leave the session out of the fit). People: {_people_text(rows, methods)}. "
+            + " ".join(part(m) for m in methods))
+
+
+def fig_summary(pred, path):
+    """The summary: the webdriver check against the three layers together, for each kind of user."""
+    rows = _kinds(pred)
+    pair = {"webdriver": ("Baseline (webdriver), the usual check", "#c7c7c7"),
+            "any layer": ("Any of the 3 layers", "#1757ac")}
+    fig, ax = plt.subplots(figsize=(8.5, 3.2))
+    w = 0.36
+    for i, kind in enumerate(KINDS):
+        for j, (method, (_, color)) in enumerate(pair.items()):
+            k, n = _count(rows[(rows.method == method) & (rows.kind == kind)])
+            share = 100 * k / n if n else 0
+            x = i + (j - 0.5) * w
+            ax.bar(x, max(share, 0.8), w * 0.92, color=color, edgecolor="white", linewidth=1)
+            ax.annotate(f"{k}/{n}", (x, share), xytext=(0, 2), textcoords="offset points", ha="center", va="bottom",
+                        fontsize=7.5, color=INK)
+    ax.set_xticks(range(len(KINDS)), [f"{name}\n(false alarms)" if kind == "people" else name
+                                      for kind, (name, _) in KINDS.items()], fontsize=9)
+    ax.set_ylim(0, 115)
+    ax.set_ylabel("Sessions flagged as an agent (%)")
+    _style(ax)
+    ax.grid(axis="x", visible=False)
+    ax.grid(axis="y", color=GRID, linewidth=0.8)
+    _side_legend(ax, [plt.Rectangle((0, 0), 1, 1, color=c) for _, c in pair.values()], [t for t, _ in pair.values()])
+    agents = rows[rows.label == "agent"]
+    (kb, n), (ka, _) = _count(agents[agents.method == "webdriver"]), _count(agents[agents.method == "any layer"])
+    fp, people = _count(rows[(rows.kind == "people") & (rows.method == "any layer")])
+    fig.suptitle(f"The webdriver check flags {kb}/{n} LLM agent sessions; the three layers flag {ka}/{n},"
+                 f" with {fp}/{people} false alarms", fontsize=10, x=0.02, ha="left")
+    fig.tight_layout()
+    fig.savefig(path, dpi=200, bbox_inches="tight")
+    plt.close(fig)
+
+
+def caption_summary(pred):
+    rows = _kinds(pred)
+
+    def text(method):
+        return ", ".join(f"{_lower(KINDS[k][0])} {a}/{b}" for k in KINDS
+                         for a, b in [_count(rows[(rows.method == method) & (rows.kind == k)])])
+
+    return ("Summary of the study (all sessions; fitted methods leave the session out of the fit). The webdriver check:"
+            f" {text('webdriver')}. Any of the 3 layers (traps, reverse CAPTCHA, behavior): {text('any layer')}."
+            " For people, a flag is a false alarm.")
+
+
 def markdown(table, digits=2):
     """A small Markdown table, without an extra package."""
     table = table.copy()
@@ -325,8 +450,10 @@ def caption_ablation(pred):
 def write(out, labels, pred, rates, group_rates, hits, features, weights, people, missed):
     """Write the figures and `report.md`: the tables and the captions of this run, for the appendix."""
     figures = {
+        "fig_summary.png": (lambda p: fig_summary(pred, p), caption_summary(pred)),
         "fig_rates.png": (lambda p: fig_rates(rates, p), caption_rates(rates)),
         "fig_groups.png": (lambda p: fig_groups(group_rates, labels, p), caption_groups(group_rates, labels)),
+        "fig_setups.png": (lambda p: fig_setups(pred, p), caption_setups(pred)),
         "fig_behavior.png": (lambda p: fig_scores(pred, labels, "behavior", p, "Probability of an agent from the behavioral detector"),
                              caption_scores(pred, "behavior")),
         "fig_captcha.png": (lambda p: fig_captcha(features["captcha"], p), caption_captcha(features["captcha"])),

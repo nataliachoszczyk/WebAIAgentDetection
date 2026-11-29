@@ -34,6 +34,10 @@ Each cell: flagged / sessions = rate [95% Clopper-Pearson interval].
 | Behavior: rhythm only | 107/120 = 89% [82%, 94%] | 0/15 = 0% [0%, 22%] | 0/12 = 0% [0%, 26%] |
 | Any of the 3 layers | 120/120 = 100% [97%, 100%] | 15/15 = 100% [78%, 100%] | 0/12 = 0% [0%, 26%] |
 
+![fig_summary.png](fig_summary.png)
+
+**fig_summary.png.** Summary of the study (all sessions; fitted methods leave the session out of the fit). The webdriver check: people 0/12, scripted bot 5/15, Claude models 15/45, small models 25/75. Any of the 3 layers (traps, reverse CAPTCHA, behavior): people 0/12, scripted bot 15/15, Claude models 45/45, small models 75/75. For people, a flag is a false alarm.
+
 ![fig_rates.png](fig_rates.png)
 
 **fig_rates.png.** Detection rate and false alarm rate of each method (test part). Baseline (webdriver): 24/72 agent sessions (33%), 5/15 bot runs, 0/6 false alarms (upper 95% limit 46%). Traps: 23/72 agent sessions (32%), 0/15 bot runs, 0/6 false alarms (upper 95% limit 46%). Reverse CAPTCHA: 52/72 agent sessions (72%), 15/15 bot runs, 0/6 false alarms (upper 95% limit 46%). Behavior: 71/72 agent sessions (99%), 15/15 bot runs, 0/6 false alarms (upper 95% limit 46%). Behavior: rhythm only: 64/72 agent sessions (89%), 0/15 bot runs, 0/6 false alarms (upper 95% limit 46%). Any of the 3 layers: 72/72 agent sessions (100%), 15/15 bot runs, 0/6 false alarms (upper 95% limit 46%). Only 6 people are in this part, so no method can show an FPR upper limit below 46%.
@@ -41,6 +45,10 @@ Each cell: flagged / sessions = rate [95% Clopper-Pearson interval].
 ![fig_groups.png](fig_groups.png)
 
 **fig_groups.png.** Detection rate of each method for each model and setup (all sessions; fitted methods leave the session out of the fit). Traps: Claude hidden/direct: 0/15, Claude hidden/human: 0/15, Claude plain/direct: 0/15, small models hidden/direct: 14/25, small models hidden/human: 11/25, small models plain/direct: 12/25. Baseline: Claude hidden/direct: 0/15, Claude hidden/human: 0/15, Claude plain/direct: 15/15, small models hidden/direct: 0/25, small models hidden/human: 0/25, small models plain/direct: 25/25. Behavior with the `human` motion: Claude hidden/human: 15/15, small models hidden/human: 25/25.
+
+![fig_setups.png](fig_setups.png)
+
+**fig_setups.png.** Detection rate of each method in each setup, in the order plain/direct, hidden/direct, hidden/human (all sessions; fitted methods leave the session out of the fit). People: 0/12 false alarms in each method. Baseline (webdriver): scripted bot 5/5, 0/5, 0/5; Claude models 15/15, 0/15, 0/15; small models 25/25, 0/25, 0/25. Traps: scripted bot 0/5, 0/5, 0/5; Claude models 0/15, 0/15, 0/15; small models 12/25, 14/25, 11/25. Reverse CAPTCHA: scripted bot 5/5, 5/5, 5/5; Claude models 14/15, 15/15, 15/15; small models 15/25, 12/25, 13/25. Behavior: scripted bot 5/5, 5/5, 5/5; Claude models 15/15, 15/15, 15/15; small models 25/25, 25/25, 25/25. Behavior: rhythm only: scripted bot 0/5, 0/5, 0/5; Claude models 15/15, 15/15, 4/15; small models 25/25, 25/25, 23/25.
 
 ![fig_behavior.png](fig_behavior.png)
 
