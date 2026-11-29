@@ -223,230 +223,6 @@ fsgNzlLGU_Tc,webdriver,all,0.0,False,True,,test,bot,bot hidden/direct
 r2LO4K2nGZFE,webdriver,all,0.0,False,True,,test,bot,bot hidden/direct
 hS1iSsYRpTfl,webdriver,all,0.0,False,True,,test,bot,bot hidden/direct
 2ClAcNGEN-hi,webdriver,all,0.0,False,True,,test,bot,bot hidden/human
-FWBFJi0uvpiQ,behavior,test,0.11600192139786838,False,True,,test,human,human
-xARXaEwzhOQi,behavior,test,0.9827985243723967,True,True,,test,agent,claude-haiku-5.5 plain/direct
-tcE30COjkxE5,behavior,test,0.9839667749564732,True,True,,test,agent,claude-haiku-5.5 hidden/direct
-dEcjrIrxrpq7,behavior,test,0.9819950912368528,True,True,,test,agent,claude-haiku-5.5 plain/direct
-BxGt88vd1tyj,behavior,test,0.9824440273228626,True,True,,test,agent,claude-haiku-5.5 hidden/direct
-wlrox_B_6aeJ,behavior,test,0.9795077351338395,True,True,,test,agent,claude-opus-5.5 plain/direct
-oYXCKdipJb-X,behavior,test,0.9823125835107385,True,True,,test,agent,claude-haiku-5.5 plain/direct
-8nCjW7ftVyR5,behavior,test,0.9835185708194513,True,True,,test,agent,claude-haiku-5.5 hidden/direct
-uuZAJX0oy1JW,behavior,test,0.9799853762934713,True,True,,test,agent,claude-opus-5.5 hidden/direct
-yNINH6KoCS2L,behavior,test,0.9780083064962805,True,True,,test,agent,claude-sonnet-5.5 plain/direct
-fqM-nTar47KV,behavior,test,0.9782264737229287,True,True,,test,agent,claude-sonnet-5.5 plain/direct
-AVHcXzParOmD,behavior,test,0.9785037687231845,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
-wF2McCjKdsc-,behavior,test,0.963527604739287,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
-_MpdDM2J84pR,behavior,test,0.7709873121334554,True,True,,test,agent,claude-opus-5.5 hidden/human
-JnfZqU_upfMS,behavior,test,0.7800616527402754,True,True,,test,agent,claude-haiku-5.5 hidden/human
-ZpDJxRYPg7cA,behavior,test,0.7877862603664636,True,True,,test,agent,claude-haiku-5.5 hidden/human
-14NE-exAoQMp,behavior,test,0.789173887609807,True,True,,test,agent,claude-sonnet-5.5 hidden/human
-9gsRbf8JJ9RA,behavior,test,0.7439325558945592,True,True,,test,agent,claude-sonnet-5.5 hidden/human
-WovKjIsY_lyR,behavior,test,0.9804591506942674,True,True,,test,agent,gpt-4o-mini plain/direct
-0vJ1vcZncV8x,behavior,test,0.5974153748816843,True,True,,test,agent,gpt-4o-mini plain/direct
-Gjs3aCGHlg2H,behavior,test,0.9770867897857966,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
-DhrDgLURKsRD,behavior,test,0.9796703789636543,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
-igudALoinOAu,behavior,test,0.9802178999292047,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
-K5Mi_L8QAFF6,behavior,test,0.9692177373763171,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
-19FQqOW6r429,behavior,test,0.9815033922305363,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
-r1y2QT1dWRG-,behavior,test,0.9823443102015617,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
-aBPokHwVDEy9,behavior,test,0.7857632386975224,True,True,,test,agent,claude-haiku-5.5 hidden/human
-gS3Jqpv3qCF1,behavior,test,0.9807300529722551,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
-7m13tfk7P2Ge,behavior,test,0.9809911360391247,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
-fBHQljwxUvoC,behavior,test,0.9453204750992715,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
-6r9mwh1ESfHE,behavior,test,0.9802071365188962,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
-fCKTGxHE7FH4,behavior,test,0.9769976576599683,True,True,,test,agent,gpt-5-nano plain/direct
-Gc23FFl9U12q,behavior,test,0.9785513478285153,True,True,,test,agent,claude-sonnet-5.5 plain/direct
-J8VB3QtfjOmd,behavior,test,0.9002942319501757,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
-9lJ4Y71S5FH2,behavior,test,0.9690014636230005,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
-ofVQV5Mv1Fi2,behavior,test,0.9805497654940023,True,True,,test,agent,claude-opus-5.5 plain/direct
-S-4-M71c3CJ5,behavior,test,0.9807090514064065,True,True,,test,agent,claude-opus-5.5 plain/direct
-vqGQl6g3D1ES,behavior,test,0.9735712578715429,True,True,,test,agent,gpt-4o-mini plain/direct
-fN8V6Jd7XUAg,behavior,test,0.8164673185166992,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
-RU6ycVtOsWWr,behavior,test,0.9791043774190936,True,True,,test,agent,gpt-5-nano plain/direct
-RwmMTx5RRqYz,behavior,test,0.9702234646200185,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
-bWKFWNuzlPwm,behavior,test,0.9801795421717707,True,True,,test,agent,claude-opus-5.5 hidden/direct
-AoyQINtjpVDn,behavior,test,0.05553209836873529,False,True,,test,human,human
-NV3qYe7NxuUl,behavior,test,0.09617459230387568,False,True,,test,human,human
-vCorUrBKF5ct,behavior,test,0.896042801543269,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
-r6Vqr9vAEtam,behavior,test,0.9816998254349261,True,True,,test,agent,gpt-4o-mini hidden/direct
-G4CWJggy4sCQ,behavior,test,0.7680489335026112,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
-82TspMTkCIRc,behavior,test,0.9823702008052798,True,True,,test,agent,gpt-4o-mini hidden/direct
-01w-Ac6hcLL8,behavior,test,0.9788152878851097,True,True,,test,agent,gpt-5-nano plain/direct
-8Z3yKKmjARfv,behavior,test,0.8140580395284779,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
-lwWb2svbClL8,behavior,test,0.7871498110805951,True,True,,test,agent,claude-opus-5.5 hidden/human
-HccBNptoyyjK,behavior,test,0.9778470734640184,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
-EsazA_QyT9Fl,behavior,test,0.8754341984047103,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
-bG96GiJy5Q6h,behavior,test,0.7749127491824949,True,True,,test,agent,claude-sonnet-5.5 hidden/human
-jWCVHoPuwHCz,behavior,test,0.9800698407935337,True,True,,test,agent,claude-opus-5.5 hidden/direct
-nX_c3vZjUslC,behavior,test,0.7585278304297014,True,True,,test,agent,claude-opus-5.5 hidden/human
-olheshZvGnhK,behavior,test,0.26644682664334646,False,True,,test,human,human
-lvy7-24lP0al,behavior,test,0.9796540858225501,True,True,,test,agent,gpt-4o-mini hidden/direct
-0mr3nROxntl5,behavior,test,0.8081700144474773,True,True,,test,agent,gpt-4o-mini hidden/human
-rhgKmkgI3NnP,behavior,test,0.7926233094706903,True,True,,test,agent,gpt-4o-mini hidden/human
-J9bSnXSoFTvZ,behavior,test,0.82549160540002,True,True,,test,agent,gpt-4o-mini hidden/human
-7MSFW2e0qNAk,behavior,test,0.8230096055991972,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
-T27SQqpXWurB,behavior,test,0.7812637405637337,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
-G1keZ-XJASiY,behavior,test,0.979751646999777,True,True,,test,agent,gpt-5-nano hidden/direct
-4oY6MZUqw8_-,behavior,test,0.9781103515545392,True,True,,test,agent,gpt-5-nano hidden/direct
-WJSZi8LyFUS-,behavior,test,0.9780416801884033,True,True,,test,agent,gpt-5-nano hidden/direct
-_3Yb0ynVgX_s,behavior,test,0.8894512007063208,True,True,,test,agent,gpt-5-nano hidden/human
-uDsCY6yEYx5N,behavior,test,0.9808863910147538,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
-sp9DBlCbLFe1,behavior,test,0.8626332432516473,True,True,,test,agent,gpt-5-nano hidden/human
-UiRb5rOFzPan,behavior,test,0.9750337341394835,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
-rD0s6P0K_WJA,behavior,test,0.8901206851899547,True,True,,test,agent,gpt-5-nano hidden/human
-4PCYyV4t8bIY,behavior,test,0.9787856479885195,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
-x7B-5Ce_U4kt,behavior,test,0.8813441758025219,True,True,,test,bot,bot plain/direct
-NdKckC72gwQ8,behavior,test,0.895395712510208,True,True,,test,bot,bot plain/direct
-zAtl4TlChTP3,behavior,test,0.8845170205967497,True,True,,test,bot,bot plain/direct
-7Ep19SRaLRBz,behavior,test,0.8850577342328553,True,True,,test,bot,bot plain/direct
-JN9uhH84w-K4,behavior,test,0.8889629708230294,True,True,,test,bot,bot plain/direct
-ZajjTViiU-OS,behavior,test,0.8937351649762658,True,True,,test,bot,bot hidden/direct
-v7xQJHuDe5BH,behavior,test,0.8924325748950619,True,True,,test,bot,bot hidden/direct
-d3viCbN6IHll,behavior,test,0.7442080815207036,True,True,,test,bot,bot hidden/human
-FCPmKITFofaN,behavior,test,0.7164590198983044,True,True,,test,bot,bot hidden/human
-2vesPJr2v_2i,behavior,test,0.7407775159173834,True,True,,test,bot,bot hidden/human
-B8Ojbzjil4YH,behavior,test,0.7409377312190462,True,True,,test,bot,bot hidden/human
-fsgNzlLGU_Tc,behavior,test,0.8916084990472164,True,True,,test,bot,bot hidden/direct
-r2LO4K2nGZFE,behavior,test,0.8959796136700828,True,True,,test,bot,bot hidden/direct
-hS1iSsYRpTfl,behavior,test,0.8986564086238195,True,True,,test,bot,bot hidden/direct
-2ClAcNGEN-hi,behavior,test,0.7198225714087166,True,True,,test,bot,bot hidden/human
-FWBFJi0uvpiQ,behavior,all,0.04338392896152151,False,True,,test,human,human
-0FlKt5fs715H,behavior,all,0.008079464618828995,False,True,,design,human,human
-Wa-OA-rZMz34,behavior,all,0.10577606301461762,False,True,,design,human,human
-gdj9m1Hdz9EP,behavior,all,0.9906733424637553,True,True,,design,agent,claude-sonnet-5.5 plain/direct
-xARXaEwzhOQi,behavior,all,0.9932679281789016,True,True,,test,agent,claude-haiku-5.5 plain/direct
-tcE30COjkxE5,behavior,all,0.9940183543675948,True,True,,test,agent,claude-haiku-5.5 hidden/direct
-znpgVnNwqxm5,behavior,all,0.9919990882073836,True,True,,design,agent,claude-opus-5.5 plain/direct
-dEcjrIrxrpq7,behavior,all,0.9928285451240905,True,True,,test,agent,claude-haiku-5.5 plain/direct
-2etN2xx-bUek,behavior,all,0.9938463516976301,True,True,,design,agent,claude-haiku-5.5 hidden/direct
-2PAlzE8xCVM7,behavior,all,0.9907645601950158,True,True,,design,agent,claude-opus-5.5 plain/direct
-m1xYCiG_54QS,behavior,all,0.9931845233797043,True,True,,design,agent,claude-haiku-5.5 plain/direct
-BxGt88vd1tyj,behavior,all,0.9930259295260391,True,True,,test,agent,claude-haiku-5.5 hidden/direct
-wlrox_B_6aeJ,behavior,all,0.9911726873557126,True,True,,test,agent,claude-opus-5.5 plain/direct
-oYXCKdipJb-X,behavior,all,0.9930157422046761,True,True,,test,agent,claude-haiku-5.5 plain/direct
-TFsBnUAIAxVl,behavior,all,0.9894905057349326,True,True,,design,agent,claude-opus-5.5 hidden/direct
-8nCjW7ftVyR5,behavior,all,0.9937264664160756,True,True,,test,agent,claude-haiku-5.5 hidden/direct
-A1l9Gx636ODi,behavior,all,0.9932144848407398,True,True,,design,agent,claude-haiku-5.5 plain/direct
-uuZAJX0oy1JW,behavior,all,0.9914831957361702,True,True,,test,agent,claude-opus-5.5 hidden/direct
-3XM7wb5ZyDtJ,behavior,all,0.99258912917269,True,True,,design,agent,claude-haiku-5.5 hidden/direct
-yNINH6KoCS2L,behavior,all,0.9903650441821059,True,True,,test,agent,claude-sonnet-5.5 plain/direct
-B7PBwpuCYwhf,behavior,all,0.991341765219023,True,True,,design,agent,claude-opus-5.5 hidden/direct
-fqM-nTar47KV,behavior,all,0.9905008649867859,True,True,,test,agent,claude-sonnet-5.5 plain/direct
-AVHcXzParOmD,behavior,all,0.9905899780439418,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
-LAfmWeDiz_wW,behavior,all,0.8329404442105295,True,True,,design,agent,claude-opus-5.5 hidden/human
-BVkQtJuI414J,behavior,all,0.9852662797510182,True,True,,design,agent,claude-sonnet-5.5 hidden/direct
-wF2McCjKdsc-,behavior,all,0.9837585687124262,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
-_MpdDM2J84pR,behavior,all,0.8478664798444381,True,True,,test,agent,claude-opus-5.5 hidden/human
-JnfZqU_upfMS,behavior,all,0.8544974560904215,True,True,,test,agent,claude-haiku-5.5 hidden/human
-ZpDJxRYPg7cA,behavior,all,0.8722930491038692,True,True,,test,agent,claude-haiku-5.5 hidden/human
-c293rs72zn81,behavior,all,0.8537833217720047,True,True,,design,agent,claude-haiku-5.5 hidden/human
-14NE-exAoQMp,behavior,all,0.8666922245119246,True,True,,test,agent,claude-sonnet-5.5 hidden/human
-9gsRbf8JJ9RA,behavior,all,0.8223438629326075,True,True,,test,agent,claude-sonnet-5.5 hidden/human
-WovKjIsY_lyR,behavior,all,0.9916383103744703,True,True,,test,agent,gpt-4o-mini plain/direct
-0vJ1vcZncV8x,behavior,all,0.5060912345215828,True,True,,test,agent,gpt-4o-mini plain/direct
-Gjs3aCGHlg2H,behavior,all,0.992055601500938,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
-nVQLd5XOJ7f9,behavior,all,0.9915653041616193,True,True,,design,agent,gpt-4o-mini plain/direct
-DhrDgLURKsRD,behavior,all,0.9910378107395921,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
-P_IzxV3vIdAZ,behavior,all,0.9915028627577597,True,True,,design,agent,gpt-5-nano plain/direct
-igudALoinOAu,behavior,all,0.99142685543581,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
-N-YR1bjrl-vY,behavior,all,0.9922713841975195,True,True,,design,agent,mistral-small-3.2-24b-instruct plain/direct
-K5Mi_L8QAFF6,behavior,all,0.9851742285720954,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
-19FQqOW6r429,behavior,all,0.992319886915749,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
-KR8vikP4LvdX,behavior,all,0.9923115846415107,True,True,,design,agent,gemini-2.5-flash-lite plain/direct
-VhbsrtmvK0Jz,behavior,all,0.9901845836229738,True,True,,design,agent,qwen3-vl-8b-instruct plain/direct
-r1y2QT1dWRG-,behavior,all,0.9929240346271813,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
-aBPokHwVDEy9,behavior,all,0.8724790977799292,True,True,,test,agent,claude-haiku-5.5 hidden/human
-QyapeFJsIBW8,behavior,all,0.8977159213679555,True,True,,design,agent,claude-haiku-5.5 hidden/human
-bF2mXDxIP0iA,behavior,all,0.994793543081769,True,True,,design,agent,gemini-2.5-flash-lite plain/direct
-gS3Jqpv3qCF1,behavior,all,0.9917334760969271,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
-7m13tfk7P2Ge,behavior,all,0.9919554040932397,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
-xYt-qP11RKw8,behavior,all,0.9883384416098744,True,True,,design,agent,gemini-2.5-flash-lite hidden/direct
-vpc2_XzgZ0_k,behavior,all,0.989278138628651,True,True,,design,agent,gemini-2.5-flash-lite hidden/direct
-fBHQljwxUvoC,behavior,all,0.9703095839701087,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
-6r9mwh1ESfHE,behavior,all,0.9918012323535176,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
-fCKTGxHE7FH4,behavior,all,0.9889218659763994,True,True,,test,agent,gpt-5-nano plain/direct
-Gc23FFl9U12q,behavior,all,0.9906319874906471,True,True,,test,agent,claude-sonnet-5.5 plain/direct
-J8VB3QtfjOmd,behavior,all,0.9645082751135822,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
-OVnTEFx4Str5,behavior,all,0.9899188046133146,True,True,,design,agent,claude-sonnet-5.5 plain/direct
-LS0AqPq3io-O,behavior,all,0.9916735457592943,True,True,,design,agent,mistral-small-3.2-24b-instruct plain/direct
-9lJ4Y71S5FH2,behavior,all,0.9842630557468741,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
-ofVQV5Mv1Fi2,behavior,all,0.9918526293246742,True,True,,test,agent,claude-opus-5.5 plain/direct
-S-4-M71c3CJ5,behavior,all,0.9919756353286807,True,True,,test,agent,claude-opus-5.5 plain/direct
-vqGQl6g3D1ES,behavior,all,0.9876490358443634,True,True,,test,agent,gpt-4o-mini plain/direct
-fN8V6Jd7XUAg,behavior,all,0.8819590958267993,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
--4UKcCjIGdD7,behavior,all,0.9909575240336946,True,True,,design,agent,gpt-4o-mini plain/direct
-RU6ycVtOsWWr,behavior,all,0.9905452970515893,True,True,,test,agent,gpt-5-nano plain/direct
-RwmMTx5RRqYz,behavior,all,0.985449119917095,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
-f-GUuilRGN5J,behavior,all,0.99161453907549,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/direct
-bWKFWNuzlPwm,behavior,all,0.991641939558844,True,True,,test,agent,claude-opus-5.5 hidden/direct
-AoyQINtjpVDn,behavior,all,0.010279963804597838,False,True,,test,human,human
-NV3qYe7NxuUl,behavior,all,0.04572679434970947,False,True,,test,human,human
-vCorUrBKF5ct,behavior,all,0.9582106401401639,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
-K84muvWXwrMY,behavior,all,0.9908348303951243,True,True,,design,agent,gpt-5-nano plain/direct
-r6Vqr9vAEtam,behavior,all,0.9926560661174103,True,True,,test,agent,gpt-4o-mini hidden/direct
-G4CWJggy4sCQ,behavior,all,0.8434172097381888,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
-s5oHBZZTcJJp,behavior,all,0.9529695144269984,True,True,,design,agent,gemini-2.5-flash-lite hidden/human
-82TspMTkCIRc,behavior,all,0.9930583219145903,True,True,,test,agent,gpt-4o-mini hidden/direct
-01w-Ac6hcLL8,behavior,all,0.9903309464117184,True,True,,test,agent,gpt-5-nano plain/direct
--SGww7SJVtHl,behavior,all,0.8547165050269385,True,True,,design,agent,claude-opus-5.5 hidden/human
-HbEwc_O9pDZA,behavior,all,0.04039485420999263,False,True,,design,human,human
-s5FZvMoq7YfY,behavior,all,0.8803728128181533,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/direct
-Muvzb0EXVCGo,behavior,all,0.9436658159807343,True,True,,design,agent,gemini-2.5-flash-lite hidden/human
-aMSL-21eOHgp,behavior,all,0.9917452332555449,True,True,,design,agent,gpt-4o-mini hidden/direct
-8Z3yKKmjARfv,behavior,all,0.8850624631605237,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
-lwWb2svbClL8,behavior,all,0.8717131259532834,True,True,,test,agent,claude-opus-5.5 hidden/human
-hkelbZ1B3f_T,behavior,all,0.853862452412836,True,True,,design,agent,claude-sonnet-5.5 hidden/human
-HccBNptoyyjK,behavior,all,0.9903609152521932,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
-EsazA_QyT9Fl,behavior,all,0.9464604547611654,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
-5sPSDCPJ1Vla,behavior,all,0.9913492525596628,True,True,,design,agent,qwen3-vl-8b-instruct plain/direct
-xBM7FIWWMyT-,behavior,all,0.9906760585120546,True,True,,design,agent,claude-sonnet-5.5 hidden/direct
-bG96GiJy5Q6h,behavior,all,0.8548527421224792,True,True,,test,agent,claude-sonnet-5.5 hidden/human
-jWCVHoPuwHCz,behavior,all,0.9915892163728622,True,True,,test,agent,claude-opus-5.5 hidden/direct
-nX_c3vZjUslC,behavior,all,0.8431900723628983,True,True,,test,agent,claude-opus-5.5 hidden/human
-olheshZvGnhK,behavior,all,0.37103144680678685,False,True,,test,human,human
-dJkXiXCWB08x,behavior,all,0.9776553536206319,True,True,,design,agent,gpt-4o-mini hidden/direct
-lvy7-24lP0al,behavior,all,0.9926464470630056,True,True,,test,agent,gpt-4o-mini hidden/direct
-0mr3nROxntl5,behavior,all,0.8939458070579134,True,True,,test,agent,gpt-4o-mini hidden/human
-9nOve97FCsTZ,behavior,all,0.6594546858302763,True,True,,design,agent,gpt-4o-mini hidden/human
-rhgKmkgI3NnP,behavior,all,0.8633930657779381,True,True,,test,agent,gpt-4o-mini hidden/human
-J9bSnXSoFTvZ,behavior,all,0.8787919997375147,True,True,,test,agent,gpt-4o-mini hidden/human
-mxeO1ygzgfZe,behavior,all,0.6931835303693308,True,True,,design,agent,gpt-4o-mini hidden/human
-7MSFW2e0qNAk,behavior,all,0.8943285982246957,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
-bhXuK1iMNTsd,behavior,all,0.004267656355435062,False,True,,design,human,human
-OVAtmS5K-2FD,behavior,all,0.9589978264225383,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/human
-XTfqLqz_u4qT,behavior,all,0.8800703904990029,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/human
-T27SQqpXWurB,behavior,all,0.8644167786055521,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
-G1keZ-XJASiY,behavior,all,0.9910351262409064,True,True,,test,agent,gpt-5-nano hidden/direct
-4oY6MZUqw8_-,behavior,all,0.9897862909780586,True,True,,test,agent,gpt-5-nano hidden/direct
-bDJ46H_b4zmv,behavior,all,0.9942997275332975,True,True,,design,agent,gpt-5-nano hidden/direct
-2PmomdsbkA8P,behavior,all,0.9933403528796393,True,True,,design,agent,gpt-5-nano hidden/direct
-WJSZi8LyFUS-,behavior,all,0.9897649016294997,True,True,,test,agent,gpt-5-nano hidden/direct
-18OgHiV1n1Gr,behavior,all,0.9679490874998696,True,True,,design,agent,gpt-5-nano hidden/human
-XMXRqAksRQJs,behavior,all,0.9916885105735054,True,True,,design,agent,qwen3-vl-8b-instruct hidden/direct
-ilLnBsdw4L8u,behavior,all,0.9930200037273003,True,True,,design,agent,qwen3-vl-8b-instruct hidden/direct
-iip_Pbyij8W7,behavior,all,0.9567440544781168,True,True,,design,agent,gpt-5-nano hidden/human
-_3Yb0ynVgX_s,behavior,all,0.9528485287072479,True,True,,test,agent,gpt-5-nano hidden/human
-uDsCY6yEYx5N,behavior,all,0.992010582656091,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
-sp9DBlCbLFe1,behavior,all,0.9199601172592146,True,True,,test,agent,gpt-5-nano hidden/human
-UiRb5rOFzPan,behavior,all,0.9889179705872674,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
-rD0s6P0K_WJA,behavior,all,0.9507230386191542,True,True,,test,agent,gpt-5-nano hidden/human
-4PCYyV4t8bIY,behavior,all,0.9907970225016001,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
-knt1YsLrOj2Y,behavior,all,0.811809768993815,True,True,,design,agent,claude-sonnet-5.5 hidden/human
-x7B-5Ce_U4kt,behavior,all,0.9343308740015756,True,True,,test,bot,bot plain/direct
-NdKckC72gwQ8,behavior,all,0.9426559782241246,True,True,,test,bot,bot plain/direct
-zAtl4TlChTP3,behavior,all,0.9370124805706881,True,True,,test,bot,bot plain/direct
-7Ep19SRaLRBz,behavior,all,0.937830744691295,True,True,,test,bot,bot plain/direct
-JN9uhH84w-K4,behavior,all,0.9387504758063511,True,True,,test,bot,bot plain/direct
-ZajjTViiU-OS,behavior,all,0.9426020540873098,True,True,,test,bot,bot hidden/direct
-v7xQJHuDe5BH,behavior,all,0.9415920648255125,True,True,,test,bot,bot hidden/direct
-d3viCbN6IHll,behavior,all,0.8501355268339383,True,True,,test,bot,bot hidden/human
-FCPmKITFofaN,behavior,all,0.824631359047043,True,True,,test,bot,bot hidden/human
-2vesPJr2v_2i,behavior,all,0.847332907655,True,True,,test,bot,bot hidden/human
-B8Ojbzjil4YH,behavior,all,0.8454415195996253,True,True,,test,bot,bot hidden/human
-fsgNzlLGU_Tc,behavior,all,0.9409043297459411,True,True,,test,bot,bot hidden/direct
-r2LO4K2nGZFE,behavior,all,0.9446609205036467,True,True,,test,bot,bot hidden/direct
-hS1iSsYRpTfl,behavior,all,0.9471648453680629,True,True,,test,bot,bot hidden/direct
-2ClAcNGEN-hi,behavior,all,0.8317408875443488,True,True,,test,bot,bot hidden/human
 FWBFJi0uvpiQ,traps,test,0.0,False,True,,test,human,human
 xARXaEwzhOQi,traps,test,0.0,False,True,,test,agent,claude-haiku-5.5 plain/direct
 tcE30COjkxE5,traps,test,0.0,False,True,,test,agent,claude-haiku-5.5 hidden/direct
@@ -671,227 +447,1571 @@ fsgNzlLGU_Tc,traps,all,0.0,False,True,,test,bot,bot hidden/direct
 r2LO4K2nGZFE,traps,all,0.0,False,True,,test,bot,bot hidden/direct
 hS1iSsYRpTfl,traps,all,0.0,False,True,,test,bot,bot hidden/direct
 2ClAcNGEN-hi,traps,all,0.0,False,True,,test,bot,bot hidden/human
-FWBFJi0uvpiQ,captcha,test,0.21551614660962568,False,True,,test,human,human
+FWBFJi0uvpiQ,captcha,test,0.21301731034829494,False,True,,test,human,human
 xARXaEwzhOQi,captcha,test,,False,False,no data,test,agent,claude-haiku-5.5 plain/direct
-tcE30COjkxE5,captcha,test,0.9001195578622434,True,True,,test,agent,claude-haiku-5.5 hidden/direct
-dEcjrIrxrpq7,captcha,test,0.9049186723023388,True,True,,test,agent,claude-haiku-5.5 plain/direct
-BxGt88vd1tyj,captcha,test,0.90302095805881,True,True,,test,agent,claude-haiku-5.5 hidden/direct
-wlrox_B_6aeJ,captcha,test,0.9034981131465982,True,True,,test,agent,claude-opus-5.5 plain/direct
-oYXCKdipJb-X,captcha,test,0.9038251686610456,True,True,,test,agent,claude-haiku-5.5 plain/direct
-8nCjW7ftVyR5,captcha,test,0.8995087490108461,True,True,,test,agent,claude-haiku-5.5 hidden/direct
-uuZAJX0oy1JW,captcha,test,0.9032203625495633,True,True,,test,agent,claude-opus-5.5 hidden/direct
-yNINH6KoCS2L,captcha,test,0.9136015477248649,True,True,,test,agent,claude-sonnet-5.5 plain/direct
-fqM-nTar47KV,captcha,test,0.9126823289499436,True,True,,test,agent,claude-sonnet-5.5 plain/direct
-AVHcXzParOmD,captcha,test,0.9103697586709952,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
-wF2McCjKdsc-,captcha,test,0.9087085635690881,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
-_MpdDM2J84pR,captcha,test,0.8346501236173414,True,True,,test,agent,claude-opus-5.5 hidden/human
-JnfZqU_upfMS,captcha,test,0.8085965210255991,True,True,,test,agent,claude-haiku-5.5 hidden/human
-ZpDJxRYPg7cA,captcha,test,0.814806188754166,True,True,,test,agent,claude-haiku-5.5 hidden/human
-14NE-exAoQMp,captcha,test,0.8188738910151465,True,True,,test,agent,claude-sonnet-5.5 hidden/human
-9gsRbf8JJ9RA,captcha,test,0.8304957558462297,True,True,,test,agent,claude-sonnet-5.5 hidden/human
+tcE30COjkxE5,captcha,test,0.8937319648427134,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+dEcjrIrxrpq7,captcha,test,0.8888885003574624,True,True,,test,agent,claude-haiku-5.5 plain/direct
+BxGt88vd1tyj,captcha,test,0.8830167583108316,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+wlrox_B_6aeJ,captcha,test,0.9124817885272409,True,True,,test,agent,claude-opus-5.5 plain/direct
+oYXCKdipJb-X,captcha,test,0.8933097379148434,True,True,,test,agent,claude-haiku-5.5 plain/direct
+8nCjW7ftVyR5,captcha,test,0.891487807036425,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+uuZAJX0oy1JW,captcha,test,0.8930367279264172,True,True,,test,agent,claude-opus-5.5 hidden/direct
+yNINH6KoCS2L,captcha,test,0.9127023819585331,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+fqM-nTar47KV,captcha,test,0.9126620368420597,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+AVHcXzParOmD,captcha,test,0.9123036356572074,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+wF2McCjKdsc-,captcha,test,0.9124320936748884,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+_MpdDM2J84pR,captcha,test,0.8212280412217462,True,True,,test,agent,claude-opus-5.5 hidden/human
+JnfZqU_upfMS,captcha,test,0.7928459209866647,True,True,,test,agent,claude-haiku-5.5 hidden/human
+ZpDJxRYPg7cA,captcha,test,0.8043132411751431,True,True,,test,agent,claude-haiku-5.5 hidden/human
+14NE-exAoQMp,captcha,test,0.822930595333812,True,True,,test,agent,claude-sonnet-5.5 hidden/human
+9gsRbf8JJ9RA,captcha,test,0.8224099844648519,True,True,,test,agent,claude-sonnet-5.5 hidden/human
 WovKjIsY_lyR,captcha,test,,False,False,no data,test,agent,gpt-4o-mini plain/direct
-0vJ1vcZncV8x,captcha,test,0.9289838244017528,True,True,,test,agent,gpt-4o-mini plain/direct
+0vJ1vcZncV8x,captcha,test,0.9550765386389456,True,True,,test,agent,gpt-4o-mini plain/direct
 Gjs3aCGHlg2H,captcha,test,,False,False,no data,test,agent,mistral-small-3.2-24b-instruct plain/direct
-DhrDgLURKsRD,captcha,test,0.8843066919473547,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+DhrDgLURKsRD,captcha,test,0.879037923290167,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
 igudALoinOAu,captcha,test,,False,False,no data,test,agent,qwen3-vl-8b-instruct plain/direct
-K5Mi_L8QAFF6,captcha,test,0.9199561825472768,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
-19FQqOW6r429,captcha,test,0.8880533183805587,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+K5Mi_L8QAFF6,captcha,test,0.9540094217806768,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+19FQqOW6r429,captcha,test,0.8797525242278922,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
 r1y2QT1dWRG-,captcha,test,,False,False,no data,test,agent,qwen3-vl-8b-instruct plain/direct
-aBPokHwVDEy9,captcha,test,0.8135826380813217,True,True,,test,agent,claude-haiku-5.5 hidden/human
-gS3Jqpv3qCF1,captcha,test,0.8910199293910644,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
-7m13tfk7P2Ge,captcha,test,0.8888079255485979,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
-fBHQljwxUvoC,captcha,test,0.8886591642311442,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
-6r9mwh1ESfHE,captcha,test,0.8769008493703033,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
-fCKTGxHE7FH4,captcha,test,0.828717062484857,True,True,,test,agent,gpt-5-nano plain/direct
-Gc23FFl9U12q,captcha,test,0.9084402130044067,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+aBPokHwVDEy9,captcha,test,0.8013264928331175,True,True,,test,agent,claude-haiku-5.5 hidden/human
+gS3Jqpv3qCF1,captcha,test,0.8713470542865781,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+7m13tfk7P2Ge,captcha,test,0.8731674791216459,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+fBHQljwxUvoC,captcha,test,0.8725094827211726,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+6r9mwh1ESfHE,captcha,test,0.8742074217960885,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+fCKTGxHE7FH4,captcha,test,0.8517355861286195,True,True,,test,agent,gpt-5-nano plain/direct
+Gc23FFl9U12q,captcha,test,0.9124917468623364,True,True,,test,agent,claude-sonnet-5.5 plain/direct
 J8VB3QtfjOmd,captcha,test,,False,False,no data,test,agent,gemini-2.5-flash-lite hidden/human
-9lJ4Y71S5FH2,captcha,test,0.9189437646794156,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
-ofVQV5Mv1Fi2,captcha,test,0.8997519530683399,True,True,,test,agent,claude-opus-5.5 plain/direct
-S-4-M71c3CJ5,captcha,test,0.8989174888063337,True,True,,test,agent,claude-opus-5.5 plain/direct
+9lJ4Y71S5FH2,captcha,test,0.9540094217806768,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+ofVQV5Mv1Fi2,captcha,test,0.8920368198148131,True,True,,test,agent,claude-opus-5.5 plain/direct
+S-4-M71c3CJ5,captcha,test,0.891217912966164,True,True,,test,agent,claude-opus-5.5 plain/direct
 vqGQl6g3D1ES,captcha,test,,False,False,no data,test,agent,gpt-4o-mini plain/direct
-fN8V6Jd7XUAg,captcha,test,0.9240940386113665,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
-RU6ycVtOsWWr,captcha,test,0.8430494019857843,True,True,,test,agent,gpt-5-nano plain/direct
-RwmMTx5RRqYz,captcha,test,0.925571619928566,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
-bWKFWNuzlPwm,captcha,test,0.901171901606347,True,True,,test,agent,claude-opus-5.5 hidden/direct
-AoyQINtjpVDn,captcha,test,0.031026516994509184,False,True,,test,human,human
-NV3qYe7NxuUl,captcha,test,0.11174561105093878,False,True,,test,human,human
+fN8V6Jd7XUAg,captcha,test,0.9540094217806768,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+RU6ycVtOsWWr,captcha,test,0.8602952490435459,True,True,,test,agent,gpt-5-nano plain/direct
+RwmMTx5RRqYz,captcha,test,0.9540094217806768,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+bWKFWNuzlPwm,captcha,test,0.8931429339025618,True,True,,test,agent,claude-opus-5.5 hidden/direct
+AoyQINtjpVDn,captcha,test,0.04087380641606293,False,True,,test,human,human
+NV3qYe7NxuUl,captcha,test,0.11627232669559205,False,True,,test,human,human
 vCorUrBKF5ct,captcha,test,,False,False,no data,test,agent,gemini-2.5-flash-lite hidden/human
 r6Vqr9vAEtam,captcha,test,,False,False,no data,test,agent,gpt-4o-mini hidden/direct
-G4CWJggy4sCQ,captcha,test,0.8450669357201552,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+G4CWJggy4sCQ,captcha,test,0.8492991569836945,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
 82TspMTkCIRc,captcha,test,,False,False,no data,test,agent,gpt-4o-mini hidden/direct
-01w-Ac6hcLL8,captcha,test,0.8373816972083757,True,True,,test,agent,gpt-5-nano plain/direct
-8Z3yKKmjARfv,captcha,test,0.794607107359035,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
-lwWb2svbClL8,captcha,test,0.8248762412332743,True,True,,test,agent,claude-opus-5.5 hidden/human
-HccBNptoyyjK,captcha,test,0.8861055173199835,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
-EsazA_QyT9Fl,captcha,test,0.8029532882449386,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
-bG96GiJy5Q6h,captcha,test,0.8244152909479443,True,True,,test,agent,claude-sonnet-5.5 hidden/human
-jWCVHoPuwHCz,captcha,test,0.9028013638609734,True,True,,test,agent,claude-opus-5.5 hidden/direct
-nX_c3vZjUslC,captcha,test,0.8192932859086162,True,True,,test,agent,claude-opus-5.5 hidden/human
-olheshZvGnhK,captcha,test,0.34613539386607595,False,True,,test,human,human
+01w-Ac6hcLL8,captcha,test,0.8638630149475897,True,True,,test,agent,gpt-5-nano plain/direct
+8Z3yKKmjARfv,captcha,test,0.8066602999189397,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+lwWb2svbClL8,captcha,test,0.8146695574013348,True,True,,test,agent,claude-opus-5.5 hidden/human
+HccBNptoyyjK,captcha,test,0.8751626964720551,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+EsazA_QyT9Fl,captcha,test,0.785560108333678,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+bG96GiJy5Q6h,captcha,test,0.7888324365965298,True,True,,test,agent,claude-sonnet-5.5 hidden/human
+jWCVHoPuwHCz,captcha,test,0.8933065764491402,True,True,,test,agent,claude-opus-5.5 hidden/direct
+nX_c3vZjUslC,captcha,test,0.8113552655685026,True,True,,test,agent,claude-opus-5.5 hidden/human
+olheshZvGnhK,captcha,test,0.34127687946511026,False,True,,test,human,human
 lvy7-24lP0al,captcha,test,,False,False,no data,test,agent,gpt-4o-mini hidden/direct
 0mr3nROxntl5,captcha,test,,False,False,no data,test,agent,gpt-4o-mini hidden/human
 rhgKmkgI3NnP,captcha,test,,False,False,no data,test,agent,gpt-4o-mini hidden/human
 J9bSnXSoFTvZ,captcha,test,,False,False,no data,test,agent,gpt-4o-mini hidden/human
-7MSFW2e0qNAk,captcha,test,0.8967901110774653,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
-T27SQqpXWurB,captcha,test,0.8562819270664719,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
-G1keZ-XJASiY,captcha,test,0.8325399252074583,True,True,,test,agent,gpt-5-nano hidden/direct
-4oY6MZUqw8_-,captcha,test,0.8322846494255094,True,True,,test,agent,gpt-5-nano hidden/direct
-WJSZi8LyFUS-,captcha,test,0.8358541842471885,True,True,,test,agent,gpt-5-nano hidden/direct
-_3Yb0ynVgX_s,captcha,test,0.7182191378528892,True,True,,test,agent,gpt-5-nano hidden/human
+7MSFW2e0qNAk,captcha,test,0.9194759404395291,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+T27SQqpXWurB,captcha,test,0.8661787999384892,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+G1keZ-XJASiY,captcha,test,0.8577551096861982,True,True,,test,agent,gpt-5-nano hidden/direct
+4oY6MZUqw8_-,captcha,test,0.8473688815803097,True,True,,test,agent,gpt-5-nano hidden/direct
+WJSZi8LyFUS-,captcha,test,0.8584558045411294,True,True,,test,agent,gpt-5-nano hidden/direct
+_3Yb0ynVgX_s,captcha,test,0.7752575746514901,True,True,,test,agent,gpt-5-nano hidden/human
 uDsCY6yEYx5N,captcha,test,,False,False,no data,test,agent,qwen3-vl-8b-instruct hidden/direct
 sp9DBlCbLFe1,captcha,test,,False,False,no data,test,agent,gpt-5-nano hidden/human
 UiRb5rOFzPan,captcha,test,,False,False,no data,test,agent,qwen3-vl-8b-instruct hidden/direct
-rD0s6P0K_WJA,captcha,test,0.7211129375354558,True,True,,test,agent,gpt-5-nano hidden/human
-4PCYyV4t8bIY,captcha,test,0.9098216638908415,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
-x7B-5Ce_U4kt,captcha,test,0.9280503089776572,True,True,,test,bot,bot plain/direct
-NdKckC72gwQ8,captcha,test,0.929682376304528,True,True,,test,bot,bot plain/direct
-zAtl4TlChTP3,captcha,test,0.9302551411796969,True,True,,test,bot,bot plain/direct
-7Ep19SRaLRBz,captcha,test,0.9299268932611681,True,True,,test,bot,bot plain/direct
-JN9uhH84w-K4,captcha,test,0.9302758648326447,True,True,,test,bot,bot plain/direct
-ZajjTViiU-OS,captcha,test,0.9295170109233934,True,True,,test,bot,bot hidden/direct
-v7xQJHuDe5BH,captcha,test,0.9303760484482502,True,True,,test,bot,bot hidden/direct
-d3viCbN6IHll,captcha,test,0.8510441940649656,True,True,,test,bot,bot hidden/human
-FCPmKITFofaN,captcha,test,0.8423948940655558,True,True,,test,bot,bot hidden/human
-2vesPJr2v_2i,captcha,test,0.8506788217650898,True,True,,test,bot,bot hidden/human
-B8Ojbzjil4YH,captcha,test,0.849035651234603,True,True,,test,bot,bot hidden/human
-fsgNzlLGU_Tc,captcha,test,0.9298571510364477,True,True,,test,bot,bot hidden/direct
-r2LO4K2nGZFE,captcha,test,0.9292443784231431,True,True,,test,bot,bot hidden/direct
-hS1iSsYRpTfl,captcha,test,0.9298895951020415,True,True,,test,bot,bot hidden/direct
-2ClAcNGEN-hi,captcha,test,0.8478988005947266,True,True,,test,bot,bot hidden/human
-FWBFJi0uvpiQ,captcha,all,0.11393449787232653,False,True,,test,human,human
-0FlKt5fs715H,captcha,all,0.055379306256527955,False,True,,design,human,human
-Wa-OA-rZMz34,captcha,all,0.18461361973125523,False,True,,design,human,human
-gdj9m1Hdz9EP,captcha,all,0.9469114462011439,True,True,,design,agent,claude-sonnet-5.5 plain/direct
+rD0s6P0K_WJA,captcha,test,0.7647135121465237,True,True,,test,agent,gpt-5-nano hidden/human
+4PCYyV4t8bIY,captcha,test,0.9126419041187191,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+x7B-5Ce_U4kt,captcha,test,0.91122999334272,True,True,,test,bot,bot plain/direct
+NdKckC72gwQ8,captcha,test,0.9114053800745521,True,True,,test,bot,bot plain/direct
+zAtl4TlChTP3,captcha,test,0.9113682912641673,True,True,,test,bot,bot plain/direct
+7Ep19SRaLRBz,captcha,test,0.9113775551456897,True,True,,test,bot,bot plain/direct
+JN9uhH84w-K4,captcha,test,0.9112116464473278,True,True,,test,bot,bot plain/direct
+ZajjTViiU-OS,captcha,test,0.9104774699252604,True,True,,test,bot,bot hidden/direct
+v7xQJHuDe5BH,captcha,test,0.9104862182273785,True,True,,test,bot,bot hidden/direct
+d3viCbN6IHll,captcha,test,0.8213212938047858,True,True,,test,bot,bot hidden/human
+FCPmKITFofaN,captcha,test,0.8122402519760465,True,True,,test,bot,bot hidden/human
+2vesPJr2v_2i,captcha,test,0.8227838117508345,True,True,,test,bot,bot hidden/human
+B8Ojbzjil4YH,captcha,test,0.8201440506033912,True,True,,test,bot,bot hidden/human
+fsgNzlLGU_Tc,captcha,test,0.9119053932278587,True,True,,test,bot,bot hidden/direct
+r2LO4K2nGZFE,captcha,test,0.9084532413578945,True,True,,test,bot,bot hidden/direct
+hS1iSsYRpTfl,captcha,test,0.9118479683988482,True,True,,test,bot,bot hidden/direct
+2ClAcNGEN-hi,captcha,test,0.8185229362987304,True,True,,test,bot,bot hidden/human
+FWBFJi0uvpiQ,captcha,all,0.11224929774741167,False,True,,test,human,human
+0FlKt5fs715H,captcha,all,0.0581205253690028,False,True,,design,human,human
+Wa-OA-rZMz34,captcha,all,0.14696198538363967,False,True,,design,human,human
+gdj9m1Hdz9EP,captcha,all,0.9516843253731992,True,True,,design,agent,claude-sonnet-5.5 plain/direct
 xARXaEwzhOQi,captcha,all,,False,False,no data,test,agent,claude-haiku-5.5 plain/direct
-tcE30COjkxE5,captcha,all,0.9437197101272746,True,True,,test,agent,claude-haiku-5.5 hidden/direct
-znpgVnNwqxm5,captcha,all,0.9442166378119927,True,True,,design,agent,claude-opus-5.5 plain/direct
-dEcjrIrxrpq7,captcha,all,0.9473890692824728,True,True,,test,agent,claude-haiku-5.5 plain/direct
-2etN2xx-bUek,captcha,all,0.9443626386454801,True,True,,design,agent,claude-haiku-5.5 hidden/direct
-2PAlzE8xCVM7,captcha,all,0.9477995410650568,True,True,,design,agent,claude-opus-5.5 plain/direct
-m1xYCiG_54QS,captcha,all,0.9450154518274254,True,True,,design,agent,claude-haiku-5.5 plain/direct
-BxGt88vd1tyj,captcha,all,0.9463197114346263,True,True,,test,agent,claude-haiku-5.5 hidden/direct
-wlrox_B_6aeJ,captcha,all,0.9463072857011342,True,True,,test,agent,claude-opus-5.5 plain/direct
-oYXCKdipJb-X,captcha,all,0.9465566566464362,True,True,,test,agent,claude-haiku-5.5 plain/direct
-TFsBnUAIAxVl,captcha,all,0.94918429964772,True,True,,design,agent,claude-opus-5.5 hidden/direct
-8nCjW7ftVyR5,captcha,all,0.94324955388721,True,True,,test,agent,claude-haiku-5.5 hidden/direct
-A1l9Gx636ODi,captcha,all,0.945404182316979,True,True,,design,agent,claude-haiku-5.5 plain/direct
-uuZAJX0oy1JW,captcha,all,0.9460953591122631,True,True,,test,agent,claude-opus-5.5 hidden/direct
-3XM7wb5ZyDtJ,captcha,all,0.9478319467459668,True,True,,design,agent,claude-haiku-5.5 hidden/direct
-yNINH6KoCS2L,captcha,all,0.9539332394239044,True,True,,test,agent,claude-sonnet-5.5 plain/direct
-B7PBwpuCYwhf,captcha,all,0.9477354365897157,True,True,,design,agent,claude-opus-5.5 hidden/direct
-fqM-nTar47KV,captcha,all,0.9532453311528619,True,True,,test,agent,claude-sonnet-5.5 plain/direct
-AVHcXzParOmD,captcha,all,0.9515099567537432,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
-LAfmWeDiz_wW,captcha,all,0.9082898062059637,True,True,,design,agent,claude-opus-5.5 hidden/human
-BVkQtJuI414J,captcha,all,0.9481952126317037,True,True,,design,agent,claude-sonnet-5.5 hidden/direct
-wF2McCjKdsc-,captcha,all,0.9502588903399625,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
-_MpdDM2J84pR,captcha,all,0.9118652523165022,True,True,,test,agent,claude-opus-5.5 hidden/human
-JnfZqU_upfMS,captcha,all,0.8963316403741524,True,True,,test,agent,claude-haiku-5.5 hidden/human
-ZpDJxRYPg7cA,captcha,all,0.8988822921303421,True,True,,test,agent,claude-haiku-5.5 hidden/human
-c293rs72zn81,captcha,all,0.9040570413251448,True,True,,design,agent,claude-haiku-5.5 hidden/human
-14NE-exAoQMp,captcha,all,0.899748285896838,True,True,,test,agent,claude-sonnet-5.5 hidden/human
-9gsRbf8JJ9RA,captcha,all,0.9087232652984228,True,True,,test,agent,claude-sonnet-5.5 hidden/human
+tcE30COjkxE5,captcha,all,0.9376872032877175,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+znpgVnNwqxm5,captcha,all,0.936556326374614,True,True,,design,agent,claude-opus-5.5 plain/direct
+dEcjrIrxrpq7,captcha,all,0.9340018243694352,True,True,,test,agent,claude-haiku-5.5 plain/direct
+2etN2xx-bUek,captcha,all,0.9361855191846552,True,True,,design,agent,claude-haiku-5.5 hidden/direct
+2PAlzE8xCVM7,captcha,all,0.9516843253731992,True,True,,design,agent,claude-opus-5.5 plain/direct
+m1xYCiG_54QS,captcha,all,0.9273080924885614,True,True,,design,agent,claude-haiku-5.5 plain/direct
+BxGt88vd1tyj,captcha,all,0.9299096924522139,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+wlrox_B_6aeJ,captcha,all,0.9515461654382523,True,True,,test,agent,claude-opus-5.5 plain/direct
+oYXCKdipJb-X,captcha,all,0.9373679826297834,True,True,,test,agent,claude-haiku-5.5 plain/direct
+TFsBnUAIAxVl,captcha,all,0.9515172918827162,True,True,,design,agent,claude-opus-5.5 hidden/direct
+8nCjW7ftVyR5,captcha,all,0.9359861355623926,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+A1l9Gx636ODi,captcha,all,0.9353617832385336,True,True,,design,agent,claude-haiku-5.5 plain/direct
+uuZAJX0oy1JW,captcha,all,0.9371613747699971,True,True,,test,agent,claude-opus-5.5 hidden/direct
+3XM7wb5ZyDtJ,captcha,all,0.9310368015785034,True,True,,design,agent,claude-haiku-5.5 hidden/direct
+yNINH6KoCS2L,captcha,all,0.9517062945970655,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+B7PBwpuCYwhf,captcha,all,0.9387108421435109,True,True,,design,agent,claude-opus-5.5 hidden/direct
+fqM-nTar47KV,captcha,all,0.9516770117416545,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+AVHcXzParOmD,captcha,all,0.951416807209783,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+LAfmWeDiz_wW,captcha,all,0.9002699181614561,True,True,,design,agent,claude-opus-5.5 hidden/human
+BVkQtJuI414J,captcha,all,0.9516405141063815,True,True,,design,agent,claude-sonnet-5.5 hidden/direct
+wF2McCjKdsc-,captcha,all,0.9515100849269466,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+_MpdDM2J84pR,captcha,all,0.9000523391219974,True,True,,test,agent,claude-opus-5.5 hidden/human
+JnfZqU_upfMS,captcha,all,0.8824334585178579,True,True,,test,agent,claude-haiku-5.5 hidden/human
+ZpDJxRYPg7cA,captcha,all,0.8892098429706609,True,True,,test,agent,claude-haiku-5.5 hidden/human
+c293rs72zn81,captcha,all,0.8932732968580004,True,True,,design,agent,claude-haiku-5.5 hidden/human
+14NE-exAoQMp,captcha,all,0.9013304625687995,True,True,,test,agent,claude-sonnet-5.5 hidden/human
+9gsRbf8JJ9RA,captcha,all,0.9009402614405578,True,True,,test,agent,claude-sonnet-5.5 hidden/human
 WovKjIsY_lyR,captcha,all,,False,False,no data,test,agent,gpt-4o-mini plain/direct
-0vJ1vcZncV8x,captcha,all,0.967600330447871,True,True,,test,agent,gpt-4o-mini plain/direct
+0vJ1vcZncV8x,captcha,all,0.9817253480094215,True,True,,test,agent,gpt-4o-mini plain/direct
 Gjs3aCGHlg2H,captcha,all,,False,False,no data,test,agent,mistral-small-3.2-24b-instruct plain/direct
 nVQLd5XOJ7f9,captcha,all,,False,False,no data,design,agent,gpt-4o-mini plain/direct
-DhrDgLURKsRD,captcha,all,0.9312685856732732,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
-P_IzxV3vIdAZ,captcha,all,0.875528027596803,True,True,,design,agent,gpt-5-nano plain/direct
+DhrDgLURKsRD,captcha,all,0.9263284634930142,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+P_IzxV3vIdAZ,captcha,all,0.9067989501766662,True,True,,design,agent,gpt-5-nano plain/direct
 igudALoinOAu,captcha,all,,False,False,no data,test,agent,qwen3-vl-8b-instruct plain/direct
 N-YR1bjrl-vY,captcha,all,,False,False,no data,design,agent,mistral-small-3.2-24b-instruct plain/direct
-K5Mi_L8QAFF6,captcha,all,0.9614476717902732,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
-19FQqOW6r429,captcha,all,0.9342767328657275,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
-KR8vikP4LvdX,captcha,all,0.9294510331872653,True,True,,design,agent,gemini-2.5-flash-lite plain/direct
-VhbsrtmvK0Jz,captcha,all,0.9346969218685373,True,True,,design,agent,qwen3-vl-8b-instruct plain/direct
+K5Mi_L8QAFF6,captcha,all,0.9810307773537582,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+19FQqOW6r429,captcha,all,0.9268939963484649,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+KR8vikP4LvdX,captcha,all,0.9273969894732234,True,True,,design,agent,gemini-2.5-flash-lite plain/direct
+VhbsrtmvK0Jz,captcha,all,0.9271801791856438,True,True,,design,agent,qwen3-vl-8b-instruct plain/direct
 r1y2QT1dWRG-,captcha,all,,False,False,no data,test,agent,qwen3-vl-8b-instruct plain/direct
-aBPokHwVDEy9,captcha,all,0.8979293934564585,True,True,,test,agent,claude-haiku-5.5 hidden/human
-QyapeFJsIBW8,captcha,all,0.8989474202592382,True,True,,design,agent,claude-haiku-5.5 hidden/human
+aBPokHwVDEy9,captcha,all,0.8868891639946788,True,True,,test,agent,claude-haiku-5.5 hidden/human
+QyapeFJsIBW8,captcha,all,0.8937053277703555,True,True,,design,agent,claude-haiku-5.5 hidden/human
 bF2mXDxIP0iA,captcha,all,,False,False,no data,design,agent,gemini-2.5-flash-lite plain/direct
-gS3Jqpv3qCF1,captcha,all,0.936631110328559,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
-7m13tfk7P2Ge,captcha,all,0.934877831773014,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+gS3Jqpv3qCF1,captcha,all,0.9201435648717773,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+7m13tfk7P2Ge,captcha,all,0.9216244420305945,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
 xYt-qP11RKw8,captcha,all,,False,False,no data,design,agent,gemini-2.5-flash-lite hidden/direct
-vpc2_XzgZ0_k,captcha,all,0.9397616296973961,True,True,,design,agent,gemini-2.5-flash-lite hidden/direct
-fBHQljwxUvoC,captcha,all,0.9347594550274081,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
-6r9mwh1ESfHE,captcha,all,0.9251956146403013,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
-fCKTGxHE7FH4,captcha,all,0.8796008353803627,True,True,,test,agent,gpt-5-nano plain/direct
-Gc23FFl9U12q,captcha,all,0.9500564188758366,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+vpc2_XzgZ0_k,captcha,all,0.9120514013627523,True,True,,design,agent,gemini-2.5-flash-lite hidden/direct
+fBHQljwxUvoC,captcha,all,0.9210904331633202,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+6r9mwh1ESfHE,captcha,all,0.9224655712728032,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+fCKTGxHE7FH4,captcha,all,0.9034079432838895,True,True,,test,agent,gpt-5-nano plain/direct
+Gc23FFl9U12q,captcha,all,0.9515533952922371,True,True,,test,agent,claude-sonnet-5.5 plain/direct
 J8VB3QtfjOmd,captcha,all,,False,False,no data,test,agent,gemini-2.5-flash-lite hidden/human
-OVnTEFx4Str5,captcha,all,0.9497574657774391,True,True,,design,agent,claude-sonnet-5.5 plain/direct
-LS0AqPq3io-O,captcha,all,0.9416339230472982,True,True,,design,agent,mistral-small-3.2-24b-instruct plain/direct
-9lJ4Y71S5FH2,captcha,all,0.960770432823864,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
-ofVQV5Mv1Fi2,captcha,all,0.9434368442659004,True,True,,test,agent,claude-opus-5.5 plain/direct
-S-4-M71c3CJ5,captcha,all,0.9427937265632719,True,True,,test,agent,claude-opus-5.5 plain/direct
+OVnTEFx4Str5,captcha,all,0.9516623986030317,True,True,,design,agent,claude-sonnet-5.5 plain/direct
+LS0AqPq3io-O,captcha,all,0.9557389974671192,True,True,,design,agent,mistral-small-3.2-24b-instruct plain/direct
+9lJ4Y71S5FH2,captcha,all,0.9810307773537582,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+ofVQV5Mv1Fi2,captcha,all,0.9364032972456273,True,True,,test,agent,claude-opus-5.5 plain/direct
+S-4-M71c3CJ5,captcha,all,0.9357808141376968,True,True,,test,agent,claude-opus-5.5 plain/direct
 vqGQl6g3D1ES,captcha,all,,False,False,no data,test,agent,gpt-4o-mini plain/direct
-fN8V6Jd7XUAg,captcha,all,0.9641800434652877,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+fN8V6Jd7XUAg,captcha,all,0.9810307773537582,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
 -4UKcCjIGdD7,captcha,all,,False,False,no data,design,agent,gpt-4o-mini plain/direct
-RU6ycVtOsWWr,captcha,all,0.8950925295584655,True,True,,test,agent,gpt-5-nano plain/direct
-RwmMTx5RRqYz,captcha,all,0.9651427318969602,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+RU6ycVtOsWWr,captcha,all,0.9113561192289892,True,True,,test,agent,gpt-5-nano plain/direct
+RwmMTx5RRqYz,captcha,all,0.9810307773537582,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
 f-GUuilRGN5J,captcha,all,,False,False,no data,design,agent,mistral-small-3.2-24b-instruct hidden/direct
-bWKFWNuzlPwm,captcha,all,0.9445279995437317,True,True,,test,agent,claude-opus-5.5 hidden/direct
-AoyQINtjpVDn,captcha,all,0.004565639393095207,False,True,,test,human,human
-NV3qYe7NxuUl,captcha,all,0.03201275345718575,False,True,,test,human,human
+bWKFWNuzlPwm,captcha,all,0.9372417679597348,True,True,,test,agent,claude-opus-5.5 hidden/direct
+AoyQINtjpVDn,captcha,all,0.0066302381856107725,False,True,,test,human,human
+NV3qYe7NxuUl,captcha,all,0.0338046438886755,False,True,,test,human,human
 vCorUrBKF5ct,captcha,all,,False,False,no data,test,agent,gemini-2.5-flash-lite hidden/human
-K84muvWXwrMY,captcha,all,0.864806047796833,True,True,,design,agent,gpt-5-nano plain/direct
+K84muvWXwrMY,captcha,all,0.8951079176088629,True,True,,design,agent,gpt-5-nano plain/direct
 r6Vqr9vAEtam,captcha,all,,False,False,no data,test,agent,gpt-4o-mini hidden/direct
-G4CWJggy4sCQ,captcha,all,0.9251196404874524,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
-s5oHBZZTcJJp,captcha,all,0.8993605382796511,True,True,,design,agent,gemini-2.5-flash-lite hidden/human
+G4CWJggy4sCQ,captcha,all,0.9241839127896765,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+s5oHBZZTcJJp,captcha,all,0.8866643551136075,True,True,,design,agent,gemini-2.5-flash-lite hidden/human
 82TspMTkCIRc,captcha,all,,False,False,no data,test,agent,gpt-4o-mini hidden/direct
-01w-Ac6hcLL8,captcha,all,0.8893270759342686,True,True,,test,agent,gpt-5-nano plain/direct
--SGww7SJVtHl,captcha,all,0.9039766134742995,True,True,,design,agent,claude-opus-5.5 hidden/human
-HbEwc_O9pDZA,captcha,all,0.07411487722195646,False,True,,design,human,human
-s5FZvMoq7YfY,captcha,all,0.9595617975893047,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/direct
-Muvzb0EXVCGo,captcha,all,0.8857031151923589,True,True,,design,agent,gemini-2.5-flash-lite hidden/human
+01w-Ac6hcLL8,captcha,all,0.9143893604054725,True,True,,test,agent,gpt-5-nano plain/direct
+-SGww7SJVtHl,captcha,all,0.8923072996987074,True,True,,design,agent,claude-opus-5.5 hidden/human
+HbEwc_O9pDZA,captcha,all,0.07194412864732011,False,True,,design,human,human
+s5FZvMoq7YfY,captcha,all,0.9810307773537582,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/direct
+Muvzb0EXVCGo,captcha,all,0.8565800354055629,True,True,,design,agent,gemini-2.5-flash-lite hidden/human
 aMSL-21eOHgp,captcha,all,,False,False,no data,design,agent,gpt-4o-mini hidden/direct
-8Z3yKKmjARfv,captcha,all,0.8826870954299769,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
-lwWb2svbClL8,captcha,all,0.9044195687001914,True,True,,test,agent,claude-opus-5.5 hidden/human
-hkelbZ1B3f_T,captcha,all,0.9012095038954977,True,True,,design,agent,claude-sonnet-5.5 hidden/human
-HccBNptoyyjK,captcha,all,0.9327178781344432,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
-EsazA_QyT9Fl,captcha,all,0.8895049624654373,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+8Z3yKKmjARfv,captcha,all,0.8910188717013345,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+lwWb2svbClL8,captcha,all,0.8950714188220185,True,True,,test,agent,claude-opus-5.5 hidden/human
+hkelbZ1B3f_T,captcha,all,0.9001438027211078,True,True,,design,agent,claude-sonnet-5.5 hidden/human
+HccBNptoyyjK,captcha,all,0.9232351846449167,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+EsazA_QyT9Fl,captcha,all,0.874258888512919,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
 5sPSDCPJ1Vla,captcha,all,,False,False,no data,design,agent,qwen3-vl-8b-instruct plain/direct
-xBM7FIWWMyT-,captcha,all,0.9491274902062062,True,True,,design,agent,claude-sonnet-5.5 hidden/direct
-bG96GiJy5Q6h,captcha,all,0.9040636521535018,True,True,,test,agent,claude-sonnet-5.5 hidden/human
-jWCVHoPuwHCz,captcha,all,0.9457753962873173,True,True,,test,agent,claude-opus-5.5 hidden/direct
-nX_c3vZjUslC,captcha,all,0.9000773278208949,True,True,,test,agent,claude-opus-5.5 hidden/human
-olheshZvGnhK,captcha,all,0.25146758690461113,False,True,,test,human,human
+xBM7FIWWMyT-,captcha,all,0.9516623986030317,True,True,,design,agent,claude-sonnet-5.5 hidden/direct
+bG96GiJy5Q6h,captcha,all,0.8744006413972862,True,True,,test,agent,claude-sonnet-5.5 hidden/human
+jWCVHoPuwHCz,captcha,all,0.9373655910110675,True,True,,test,agent,claude-opus-5.5 hidden/direct
+nX_c3vZjUslC,captcha,all,0.8925176028593471,True,True,,test,agent,claude-opus-5.5 hidden/human
+olheshZvGnhK,captcha,all,0.24629904839005168,False,True,,test,human,human
 dJkXiXCWB08x,captcha,all,,False,False,no data,design,agent,gpt-4o-mini hidden/direct
 lvy7-24lP0al,captcha,all,,False,False,no data,test,agent,gpt-4o-mini hidden/direct
 0mr3nROxntl5,captcha,all,,False,False,no data,test,agent,gpt-4o-mini hidden/human
 9nOve97FCsTZ,captcha,all,,False,False,no data,design,agent,gpt-4o-mini hidden/human
 rhgKmkgI3NnP,captcha,all,,False,False,no data,test,agent,gpt-4o-mini hidden/human
 J9bSnXSoFTvZ,captcha,all,,False,False,no data,test,agent,gpt-4o-mini hidden/human
-mxeO1ygzgfZe,captcha,all,0.9621550709001295,True,True,,design,agent,gpt-4o-mini hidden/human
-7MSFW2e0qNAk,captcha,all,0.9419831554193194,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
-bhXuK1iMNTsd,captcha,all,0.05497030670249478,False,True,,design,human,human
+mxeO1ygzgfZe,captcha,all,0.9746135232439272,True,True,,design,agent,gpt-4o-mini hidden/human
+7MSFW2e0qNAk,captcha,all,0.9570027464725331,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+bhXuK1iMNTsd,captcha,all,0.05346911671346227,False,True,,design,human,human
 OVAtmS5K-2FD,captcha,all,,False,False,no data,design,agent,mistral-small-3.2-24b-instruct hidden/human
-XTfqLqz_u4qT,captcha,all,0.9125162201933743,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/human
-T27SQqpXWurB,captcha,all,0.9340536380470769,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
-G1keZ-XJASiY,captcha,all,0.8847159430997157,True,True,,test,agent,gpt-5-nano hidden/direct
-4oY6MZUqw8_-,captcha,all,0.8834554218253918,True,True,,test,agent,gpt-5-nano hidden/direct
+XTfqLqz_u4qT,captcha,all,0.9057109284051467,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/human
+T27SQqpXWurB,captcha,all,0.9366730766512557,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+G1keZ-XJASiY,captcha,all,0.909890809005757,True,True,,test,agent,gpt-5-nano hidden/direct
+4oY6MZUqw8_-,captcha,all,0.8994543627143445,True,True,,test,agent,gpt-5-nano hidden/direct
 bDJ46H_b4zmv,captcha,all,,False,False,no data,design,agent,gpt-5-nano hidden/direct
-2PmomdsbkA8P,captcha,all,0.8961435059943321,True,True,,design,agent,gpt-5-nano hidden/direct
-WJSZi8LyFUS-,captcha,all,0.8882805264384818,True,True,,test,agent,gpt-5-nano hidden/direct
-18OgHiV1n1Gr,captcha,all,0.7960509866401597,True,True,,design,agent,gpt-5-nano hidden/human
+2PmomdsbkA8P,captcha,all,0.9278062722043899,True,True,,design,agent,gpt-5-nano hidden/direct
+WJSZi8LyFUS-,captcha,all,0.9103522843942629,True,True,,test,agent,gpt-5-nano hidden/direct
+18OgHiV1n1Gr,captcha,all,0.8537641509264262,True,True,,design,agent,gpt-5-nano hidden/human
 XMXRqAksRQJs,captcha,all,,False,False,no data,design,agent,qwen3-vl-8b-instruct hidden/direct
 ilLnBsdw4L8u,captcha,all,,False,False,no data,design,agent,qwen3-vl-8b-instruct hidden/direct
-iip_Pbyij8W7,captcha,all,0.8359330140711022,True,True,,design,agent,gpt-5-nano hidden/human
-_3Yb0ynVgX_s,captcha,all,0.8013901458357439,True,True,,test,agent,gpt-5-nano hidden/human
+iip_Pbyij8W7,captcha,all,0.820500773835865,True,True,,design,agent,gpt-5-nano hidden/human
+_3Yb0ynVgX_s,captcha,all,0.8632960433871743,True,True,,test,agent,gpt-5-nano hidden/human
 uDsCY6yEYx5N,captcha,all,,False,False,no data,test,agent,qwen3-vl-8b-instruct hidden/direct
 sp9DBlCbLFe1,captcha,all,,False,False,no data,test,agent,gpt-5-nano hidden/human
 UiRb5rOFzPan,captcha,all,,False,False,no data,test,agent,qwen3-vl-8b-instruct hidden/direct
-rD0s6P0K_WJA,captcha,all,0.8108716946641802,True,True,,test,agent,gpt-5-nano hidden/human
-4PCYyV4t8bIY,captcha,all,0.9510976115910729,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
-knt1YsLrOj2Y,captcha,all,0.9125865965460683,True,True,,design,agent,claude-sonnet-5.5 hidden/human
-x7B-5Ce_U4kt,captcha,all,0.9643432289365936,True,True,,test,bot,bot plain/direct
-NdKckC72gwQ8,captcha,all,0.9654225565785296,True,True,,test,bot,bot plain/direct
-zAtl4TlChTP3,captcha,all,0.9657991763999043,True,True,,test,bot,bot plain/direct
-7Ep19SRaLRBz,captcha,all,0.9655834761191066,True,True,,test,bot,bot plain/direct
-JN9uhH84w-K4,captcha,all,0.9658127819880884,True,True,,test,bot,bot plain/direct
-ZajjTViiU-OS,captcha,all,0.9653136111746007,True,True,,test,bot,bot hidden/direct
-v7xQJHuDe5BH,captcha,all,0.965878534096538,True,True,,test,bot,bot hidden/direct
-d3viCbN6IHll,captcha,all,0.925558080732195,True,True,,test,bot,bot hidden/human
-FCPmKITFofaN,captcha,all,0.9215179612567503,True,True,,test,bot,bot hidden/human
-2vesPJr2v_2i,captcha,all,0.9253018328564906,True,True,,test,bot,bot hidden/human
-B8Ojbzjil4YH,captcha,all,0.9241458185998447,True,True,,test,bot,bot hidden/human
-fsgNzlLGU_Tc,captcha,all,0.9655375988858067,True,True,,test,bot,bot hidden/direct
-r2LO4K2nGZFE,captcha,all,0.9651337915938474,True,True,,test,bot,bot hidden/direct
-hS1iSsYRpTfl,captcha,all,0.9655589430452757,True,True,,test,bot,bot hidden/direct
-2ClAcNGEN-hi,captcha,all,0.9233425700152568,True,True,,test,bot,bot hidden/human
+rD0s6P0K_WJA,captcha,all,0.8563963766549794,True,True,,test,agent,gpt-5-nano hidden/human
+4PCYyV4t8bIY,captcha,all,0.9516623986030317,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+knt1YsLrOj2Y,captcha,all,0.901675132074092,True,True,,design,agent,claude-sonnet-5.5 hidden/human
+x7B-5Ce_U4kt,captcha,all,0.9513177081291776,True,True,,test,bot,bot plain/direct
+NdKckC72gwQ8,captcha,all,0.9514409446143738,True,True,,test,bot,bot plain/direct
+zAtl4TlChTP3,captcha,all,0.9514148903204143,True,True,,test,bot,bot plain/direct
+7Ep19SRaLRBz,captcha,all,0.9514213983686752,True,True,,test,bot,bot plain/direct
+JN9uhH84w-K4,captcha,all,0.9513048121660636,True,True,,test,bot,bot plain/direct
+ZajjTViiU-OS,captcha,all,0.950788077588342,True,True,,test,bot,bot hidden/direct
+v7xQJHuDe5BH,captcha,all,0.9507942427491313,True,True,,test,bot,bot hidden/direct
+d3viCbN6IHll,captcha,all,0.9022354910289347,True,True,,test,bot,bot hidden/human
+FCPmKITFofaN,captcha,all,0.8977671808520205,True,True,,test,bot,bot hidden/human
+2vesPJr2v_2i,captcha,all,0.9033128080690199,True,True,,test,bot,bot hidden/human
+B8Ojbzjil4YH,captcha,all,0.9013656169691564,True,True,,test,bot,bot hidden/human
+fsgNzlLGU_Tc,captcha,all,0.9517918618975397,True,True,,test,bot,bot hidden/direct
+r2LO4K2nGZFE,captcha,all,0.9493564833128315,True,True,,test,bot,bot hidden/direct
+hS1iSsYRpTfl,captcha,all,0.9517515918588849,True,True,,test,bot,bot hidden/direct
+2ClAcNGEN-hi,captcha,all,0.9001638365054515,True,True,,test,bot,bot hidden/human
+FWBFJi0uvpiQ,behavior,test,0.11600192139786838,False,True,,test,human,human
+xARXaEwzhOQi,behavior,test,0.9827985243723967,True,True,,test,agent,claude-haiku-5.5 plain/direct
+tcE30COjkxE5,behavior,test,0.9839667749564732,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+dEcjrIrxrpq7,behavior,test,0.9819950912368528,True,True,,test,agent,claude-haiku-5.5 plain/direct
+BxGt88vd1tyj,behavior,test,0.9824440273228626,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+wlrox_B_6aeJ,behavior,test,0.9795077351338395,True,True,,test,agent,claude-opus-5.5 plain/direct
+oYXCKdipJb-X,behavior,test,0.9823125835107385,True,True,,test,agent,claude-haiku-5.5 plain/direct
+8nCjW7ftVyR5,behavior,test,0.9835185708194513,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+uuZAJX0oy1JW,behavior,test,0.9799853762934713,True,True,,test,agent,claude-opus-5.5 hidden/direct
+yNINH6KoCS2L,behavior,test,0.9780083064962805,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+fqM-nTar47KV,behavior,test,0.9782264737229287,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+AVHcXzParOmD,behavior,test,0.9785037687231845,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+wF2McCjKdsc-,behavior,test,0.963527604739287,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+_MpdDM2J84pR,behavior,test,0.7709873121334554,True,True,,test,agent,claude-opus-5.5 hidden/human
+JnfZqU_upfMS,behavior,test,0.7800616527402754,True,True,,test,agent,claude-haiku-5.5 hidden/human
+ZpDJxRYPg7cA,behavior,test,0.7877862603664636,True,True,,test,agent,claude-haiku-5.5 hidden/human
+14NE-exAoQMp,behavior,test,0.789173887609807,True,True,,test,agent,claude-sonnet-5.5 hidden/human
+9gsRbf8JJ9RA,behavior,test,0.7439325558945592,True,True,,test,agent,claude-sonnet-5.5 hidden/human
+WovKjIsY_lyR,behavior,test,0.9804591506942674,True,True,,test,agent,gpt-4o-mini plain/direct
+0vJ1vcZncV8x,behavior,test,0.5974153748816843,True,True,,test,agent,gpt-4o-mini plain/direct
+Gjs3aCGHlg2H,behavior,test,0.9770867897857966,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+DhrDgLURKsRD,behavior,test,0.9796703789636543,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+igudALoinOAu,behavior,test,0.9802178999292047,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+K5Mi_L8QAFF6,behavior,test,0.9692177373763171,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+19FQqOW6r429,behavior,test,0.9815033922305363,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+r1y2QT1dWRG-,behavior,test,0.9823443102015617,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+aBPokHwVDEy9,behavior,test,0.7857632386975224,True,True,,test,agent,claude-haiku-5.5 hidden/human
+gS3Jqpv3qCF1,behavior,test,0.9807300529722551,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+7m13tfk7P2Ge,behavior,test,0.9809911360391247,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+fBHQljwxUvoC,behavior,test,0.9453204750992715,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+6r9mwh1ESfHE,behavior,test,0.9802071365188962,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+fCKTGxHE7FH4,behavior,test,0.9769976576599683,True,True,,test,agent,gpt-5-nano plain/direct
+Gc23FFl9U12q,behavior,test,0.9785513478285153,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+J8VB3QtfjOmd,behavior,test,0.9002942319501757,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+9lJ4Y71S5FH2,behavior,test,0.9690014636230005,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+ofVQV5Mv1Fi2,behavior,test,0.9805497654940023,True,True,,test,agent,claude-opus-5.5 plain/direct
+S-4-M71c3CJ5,behavior,test,0.9807090514064065,True,True,,test,agent,claude-opus-5.5 plain/direct
+vqGQl6g3D1ES,behavior,test,0.9735712578715429,True,True,,test,agent,gpt-4o-mini plain/direct
+fN8V6Jd7XUAg,behavior,test,0.8164673185166992,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+RU6ycVtOsWWr,behavior,test,0.9791043774190936,True,True,,test,agent,gpt-5-nano plain/direct
+RwmMTx5RRqYz,behavior,test,0.9702234646200185,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+bWKFWNuzlPwm,behavior,test,0.9801795421717707,True,True,,test,agent,claude-opus-5.5 hidden/direct
+AoyQINtjpVDn,behavior,test,0.05553209836873529,False,True,,test,human,human
+NV3qYe7NxuUl,behavior,test,0.09617459230387568,False,True,,test,human,human
+vCorUrBKF5ct,behavior,test,0.896042801543269,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+r6Vqr9vAEtam,behavior,test,0.9816998254349261,True,True,,test,agent,gpt-4o-mini hidden/direct
+G4CWJggy4sCQ,behavior,test,0.7680489335026112,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+82TspMTkCIRc,behavior,test,0.9823702008052798,True,True,,test,agent,gpt-4o-mini hidden/direct
+01w-Ac6hcLL8,behavior,test,0.9788152878851097,True,True,,test,agent,gpt-5-nano plain/direct
+8Z3yKKmjARfv,behavior,test,0.8140580395284779,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+lwWb2svbClL8,behavior,test,0.7871498110805951,True,True,,test,agent,claude-opus-5.5 hidden/human
+HccBNptoyyjK,behavior,test,0.9778470734640184,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+EsazA_QyT9Fl,behavior,test,0.8754341984047103,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+bG96GiJy5Q6h,behavior,test,0.7749127491824949,True,True,,test,agent,claude-sonnet-5.5 hidden/human
+jWCVHoPuwHCz,behavior,test,0.9800698407935337,True,True,,test,agent,claude-opus-5.5 hidden/direct
+nX_c3vZjUslC,behavior,test,0.7585278304297014,True,True,,test,agent,claude-opus-5.5 hidden/human
+olheshZvGnhK,behavior,test,0.26644682664334646,False,True,,test,human,human
+lvy7-24lP0al,behavior,test,0.9796540858225501,True,True,,test,agent,gpt-4o-mini hidden/direct
+0mr3nROxntl5,behavior,test,0.8081700144474773,True,True,,test,agent,gpt-4o-mini hidden/human
+rhgKmkgI3NnP,behavior,test,0.7926233094706903,True,True,,test,agent,gpt-4o-mini hidden/human
+J9bSnXSoFTvZ,behavior,test,0.82549160540002,True,True,,test,agent,gpt-4o-mini hidden/human
+7MSFW2e0qNAk,behavior,test,0.8230096055991972,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+T27SQqpXWurB,behavior,test,0.7812637405637337,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+G1keZ-XJASiY,behavior,test,0.979751646999777,True,True,,test,agent,gpt-5-nano hidden/direct
+4oY6MZUqw8_-,behavior,test,0.9781103515545392,True,True,,test,agent,gpt-5-nano hidden/direct
+WJSZi8LyFUS-,behavior,test,0.9780416801884033,True,True,,test,agent,gpt-5-nano hidden/direct
+_3Yb0ynVgX_s,behavior,test,0.8894512007063208,True,True,,test,agent,gpt-5-nano hidden/human
+uDsCY6yEYx5N,behavior,test,0.9808863910147538,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
+sp9DBlCbLFe1,behavior,test,0.8626332432516473,True,True,,test,agent,gpt-5-nano hidden/human
+UiRb5rOFzPan,behavior,test,0.9750337341394835,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
+rD0s6P0K_WJA,behavior,test,0.8901206851899547,True,True,,test,agent,gpt-5-nano hidden/human
+4PCYyV4t8bIY,behavior,test,0.9787856479885195,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+x7B-5Ce_U4kt,behavior,test,0.8813441758025219,True,True,,test,bot,bot plain/direct
+NdKckC72gwQ8,behavior,test,0.895395712510208,True,True,,test,bot,bot plain/direct
+zAtl4TlChTP3,behavior,test,0.8845170205967497,True,True,,test,bot,bot plain/direct
+7Ep19SRaLRBz,behavior,test,0.8850577342328553,True,True,,test,bot,bot plain/direct
+JN9uhH84w-K4,behavior,test,0.8889629708230294,True,True,,test,bot,bot plain/direct
+ZajjTViiU-OS,behavior,test,0.8937351649762658,True,True,,test,bot,bot hidden/direct
+v7xQJHuDe5BH,behavior,test,0.8924325748950619,True,True,,test,bot,bot hidden/direct
+d3viCbN6IHll,behavior,test,0.7442080815207036,True,True,,test,bot,bot hidden/human
+FCPmKITFofaN,behavior,test,0.7164590198983044,True,True,,test,bot,bot hidden/human
+2vesPJr2v_2i,behavior,test,0.7407775159173834,True,True,,test,bot,bot hidden/human
+B8Ojbzjil4YH,behavior,test,0.7409377312190462,True,True,,test,bot,bot hidden/human
+fsgNzlLGU_Tc,behavior,test,0.8916084990472164,True,True,,test,bot,bot hidden/direct
+r2LO4K2nGZFE,behavior,test,0.8959796136700828,True,True,,test,bot,bot hidden/direct
+hS1iSsYRpTfl,behavior,test,0.8986564086238195,True,True,,test,bot,bot hidden/direct
+2ClAcNGEN-hi,behavior,test,0.7198225714087166,True,True,,test,bot,bot hidden/human
+FWBFJi0uvpiQ,behavior,all,0.04338392896152151,False,True,,test,human,human
+0FlKt5fs715H,behavior,all,0.008079464618828995,False,True,,design,human,human
+Wa-OA-rZMz34,behavior,all,0.10577606301461762,False,True,,design,human,human
+gdj9m1Hdz9EP,behavior,all,0.9906733424637553,True,True,,design,agent,claude-sonnet-5.5 plain/direct
+xARXaEwzhOQi,behavior,all,0.9932679281789016,True,True,,test,agent,claude-haiku-5.5 plain/direct
+tcE30COjkxE5,behavior,all,0.9940183543675948,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+znpgVnNwqxm5,behavior,all,0.9919990882073836,True,True,,design,agent,claude-opus-5.5 plain/direct
+dEcjrIrxrpq7,behavior,all,0.9928285451240905,True,True,,test,agent,claude-haiku-5.5 plain/direct
+2etN2xx-bUek,behavior,all,0.9938463516976301,True,True,,design,agent,claude-haiku-5.5 hidden/direct
+2PAlzE8xCVM7,behavior,all,0.9907645601950158,True,True,,design,agent,claude-opus-5.5 plain/direct
+m1xYCiG_54QS,behavior,all,0.9931845233797043,True,True,,design,agent,claude-haiku-5.5 plain/direct
+BxGt88vd1tyj,behavior,all,0.9930259295260391,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+wlrox_B_6aeJ,behavior,all,0.9911726873557126,True,True,,test,agent,claude-opus-5.5 plain/direct
+oYXCKdipJb-X,behavior,all,0.9930157422046761,True,True,,test,agent,claude-haiku-5.5 plain/direct
+TFsBnUAIAxVl,behavior,all,0.9894905057349326,True,True,,design,agent,claude-opus-5.5 hidden/direct
+8nCjW7ftVyR5,behavior,all,0.9937264664160756,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+A1l9Gx636ODi,behavior,all,0.9932144848407398,True,True,,design,agent,claude-haiku-5.5 plain/direct
+uuZAJX0oy1JW,behavior,all,0.9914831957361702,True,True,,test,agent,claude-opus-5.5 hidden/direct
+3XM7wb5ZyDtJ,behavior,all,0.99258912917269,True,True,,design,agent,claude-haiku-5.5 hidden/direct
+yNINH6KoCS2L,behavior,all,0.9903650441821059,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+B7PBwpuCYwhf,behavior,all,0.991341765219023,True,True,,design,agent,claude-opus-5.5 hidden/direct
+fqM-nTar47KV,behavior,all,0.9905008649867859,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+AVHcXzParOmD,behavior,all,0.9905899780439418,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+LAfmWeDiz_wW,behavior,all,0.8329404442105295,True,True,,design,agent,claude-opus-5.5 hidden/human
+BVkQtJuI414J,behavior,all,0.9852662797510182,True,True,,design,agent,claude-sonnet-5.5 hidden/direct
+wF2McCjKdsc-,behavior,all,0.9837585687124262,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+_MpdDM2J84pR,behavior,all,0.8478664798444381,True,True,,test,agent,claude-opus-5.5 hidden/human
+JnfZqU_upfMS,behavior,all,0.8544974560904215,True,True,,test,agent,claude-haiku-5.5 hidden/human
+ZpDJxRYPg7cA,behavior,all,0.8722930491038692,True,True,,test,agent,claude-haiku-5.5 hidden/human
+c293rs72zn81,behavior,all,0.8537833217720047,True,True,,design,agent,claude-haiku-5.5 hidden/human
+14NE-exAoQMp,behavior,all,0.8666922245119246,True,True,,test,agent,claude-sonnet-5.5 hidden/human
+9gsRbf8JJ9RA,behavior,all,0.8223438629326075,True,True,,test,agent,claude-sonnet-5.5 hidden/human
+WovKjIsY_lyR,behavior,all,0.9916383103744703,True,True,,test,agent,gpt-4o-mini plain/direct
+0vJ1vcZncV8x,behavior,all,0.5060912345215828,True,True,,test,agent,gpt-4o-mini plain/direct
+Gjs3aCGHlg2H,behavior,all,0.992055601500938,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+nVQLd5XOJ7f9,behavior,all,0.9915653041616193,True,True,,design,agent,gpt-4o-mini plain/direct
+DhrDgLURKsRD,behavior,all,0.9910378107395921,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+P_IzxV3vIdAZ,behavior,all,0.9915028627577597,True,True,,design,agent,gpt-5-nano plain/direct
+igudALoinOAu,behavior,all,0.99142685543581,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+N-YR1bjrl-vY,behavior,all,0.9922713841975195,True,True,,design,agent,mistral-small-3.2-24b-instruct plain/direct
+K5Mi_L8QAFF6,behavior,all,0.9851742285720954,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+19FQqOW6r429,behavior,all,0.992319886915749,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+KR8vikP4LvdX,behavior,all,0.9923115846415107,True,True,,design,agent,gemini-2.5-flash-lite plain/direct
+VhbsrtmvK0Jz,behavior,all,0.9901845836229738,True,True,,design,agent,qwen3-vl-8b-instruct plain/direct
+r1y2QT1dWRG-,behavior,all,0.9929240346271813,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+aBPokHwVDEy9,behavior,all,0.8724790977799292,True,True,,test,agent,claude-haiku-5.5 hidden/human
+QyapeFJsIBW8,behavior,all,0.8977159213679555,True,True,,design,agent,claude-haiku-5.5 hidden/human
+bF2mXDxIP0iA,behavior,all,0.994793543081769,True,True,,design,agent,gemini-2.5-flash-lite plain/direct
+gS3Jqpv3qCF1,behavior,all,0.9917334760969271,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+7m13tfk7P2Ge,behavior,all,0.9919554040932397,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+xYt-qP11RKw8,behavior,all,0.9883384416098744,True,True,,design,agent,gemini-2.5-flash-lite hidden/direct
+vpc2_XzgZ0_k,behavior,all,0.989278138628651,True,True,,design,agent,gemini-2.5-flash-lite hidden/direct
+fBHQljwxUvoC,behavior,all,0.9703095839701087,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+6r9mwh1ESfHE,behavior,all,0.9918012323535176,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+fCKTGxHE7FH4,behavior,all,0.9889218659763994,True,True,,test,agent,gpt-5-nano plain/direct
+Gc23FFl9U12q,behavior,all,0.9906319874906471,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+J8VB3QtfjOmd,behavior,all,0.9645082751135822,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+OVnTEFx4Str5,behavior,all,0.9899188046133146,True,True,,design,agent,claude-sonnet-5.5 plain/direct
+LS0AqPq3io-O,behavior,all,0.9916735457592943,True,True,,design,agent,mistral-small-3.2-24b-instruct plain/direct
+9lJ4Y71S5FH2,behavior,all,0.9842630557468741,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+ofVQV5Mv1Fi2,behavior,all,0.9918526293246742,True,True,,test,agent,claude-opus-5.5 plain/direct
+S-4-M71c3CJ5,behavior,all,0.9919756353286807,True,True,,test,agent,claude-opus-5.5 plain/direct
+vqGQl6g3D1ES,behavior,all,0.9876490358443634,True,True,,test,agent,gpt-4o-mini plain/direct
+fN8V6Jd7XUAg,behavior,all,0.8819590958267993,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+-4UKcCjIGdD7,behavior,all,0.9909575240336946,True,True,,design,agent,gpt-4o-mini plain/direct
+RU6ycVtOsWWr,behavior,all,0.9905452970515893,True,True,,test,agent,gpt-5-nano plain/direct
+RwmMTx5RRqYz,behavior,all,0.985449119917095,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+f-GUuilRGN5J,behavior,all,0.99161453907549,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/direct
+bWKFWNuzlPwm,behavior,all,0.991641939558844,True,True,,test,agent,claude-opus-5.5 hidden/direct
+AoyQINtjpVDn,behavior,all,0.010279963804597838,False,True,,test,human,human
+NV3qYe7NxuUl,behavior,all,0.04572679434970947,False,True,,test,human,human
+vCorUrBKF5ct,behavior,all,0.9582106401401639,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+K84muvWXwrMY,behavior,all,0.9908348303951243,True,True,,design,agent,gpt-5-nano plain/direct
+r6Vqr9vAEtam,behavior,all,0.9926560661174103,True,True,,test,agent,gpt-4o-mini hidden/direct
+G4CWJggy4sCQ,behavior,all,0.8434172097381888,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+s5oHBZZTcJJp,behavior,all,0.9529695144269984,True,True,,design,agent,gemini-2.5-flash-lite hidden/human
+82TspMTkCIRc,behavior,all,0.9930583219145903,True,True,,test,agent,gpt-4o-mini hidden/direct
+01w-Ac6hcLL8,behavior,all,0.9903309464117184,True,True,,test,agent,gpt-5-nano plain/direct
+-SGww7SJVtHl,behavior,all,0.8547165050269385,True,True,,design,agent,claude-opus-5.5 hidden/human
+HbEwc_O9pDZA,behavior,all,0.04039485420999263,False,True,,design,human,human
+s5FZvMoq7YfY,behavior,all,0.8803728128181533,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/direct
+Muvzb0EXVCGo,behavior,all,0.9436658159807343,True,True,,design,agent,gemini-2.5-flash-lite hidden/human
+aMSL-21eOHgp,behavior,all,0.9917452332555449,True,True,,design,agent,gpt-4o-mini hidden/direct
+8Z3yKKmjARfv,behavior,all,0.8850624631605237,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+lwWb2svbClL8,behavior,all,0.8717131259532834,True,True,,test,agent,claude-opus-5.5 hidden/human
+hkelbZ1B3f_T,behavior,all,0.853862452412836,True,True,,design,agent,claude-sonnet-5.5 hidden/human
+HccBNptoyyjK,behavior,all,0.9903609152521932,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+EsazA_QyT9Fl,behavior,all,0.9464604547611654,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+5sPSDCPJ1Vla,behavior,all,0.9913492525596628,True,True,,design,agent,qwen3-vl-8b-instruct plain/direct
+xBM7FIWWMyT-,behavior,all,0.9906760585120546,True,True,,design,agent,claude-sonnet-5.5 hidden/direct
+bG96GiJy5Q6h,behavior,all,0.8548527421224792,True,True,,test,agent,claude-sonnet-5.5 hidden/human
+jWCVHoPuwHCz,behavior,all,0.9915892163728622,True,True,,test,agent,claude-opus-5.5 hidden/direct
+nX_c3vZjUslC,behavior,all,0.8431900723628983,True,True,,test,agent,claude-opus-5.5 hidden/human
+olheshZvGnhK,behavior,all,0.37103144680678685,False,True,,test,human,human
+dJkXiXCWB08x,behavior,all,0.9776553536206319,True,True,,design,agent,gpt-4o-mini hidden/direct
+lvy7-24lP0al,behavior,all,0.9926464470630056,True,True,,test,agent,gpt-4o-mini hidden/direct
+0mr3nROxntl5,behavior,all,0.8939458070579134,True,True,,test,agent,gpt-4o-mini hidden/human
+9nOve97FCsTZ,behavior,all,0.6594546858302763,True,True,,design,agent,gpt-4o-mini hidden/human
+rhgKmkgI3NnP,behavior,all,0.8633930657779381,True,True,,test,agent,gpt-4o-mini hidden/human
+J9bSnXSoFTvZ,behavior,all,0.8787919997375147,True,True,,test,agent,gpt-4o-mini hidden/human
+mxeO1ygzgfZe,behavior,all,0.6931835303693308,True,True,,design,agent,gpt-4o-mini hidden/human
+7MSFW2e0qNAk,behavior,all,0.8943285982246957,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+bhXuK1iMNTsd,behavior,all,0.004267656355435062,False,True,,design,human,human
+OVAtmS5K-2FD,behavior,all,0.9589978264225383,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/human
+XTfqLqz_u4qT,behavior,all,0.8800703904990029,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/human
+T27SQqpXWurB,behavior,all,0.8644167786055521,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+G1keZ-XJASiY,behavior,all,0.9910351262409064,True,True,,test,agent,gpt-5-nano hidden/direct
+4oY6MZUqw8_-,behavior,all,0.9897862909780586,True,True,,test,agent,gpt-5-nano hidden/direct
+bDJ46H_b4zmv,behavior,all,0.9942997275332975,True,True,,design,agent,gpt-5-nano hidden/direct
+2PmomdsbkA8P,behavior,all,0.9933403528796393,True,True,,design,agent,gpt-5-nano hidden/direct
+WJSZi8LyFUS-,behavior,all,0.9897649016294997,True,True,,test,agent,gpt-5-nano hidden/direct
+18OgHiV1n1Gr,behavior,all,0.9679490874998696,True,True,,design,agent,gpt-5-nano hidden/human
+XMXRqAksRQJs,behavior,all,0.9916885105735054,True,True,,design,agent,qwen3-vl-8b-instruct hidden/direct
+ilLnBsdw4L8u,behavior,all,0.9930200037273003,True,True,,design,agent,qwen3-vl-8b-instruct hidden/direct
+iip_Pbyij8W7,behavior,all,0.9567440544781168,True,True,,design,agent,gpt-5-nano hidden/human
+_3Yb0ynVgX_s,behavior,all,0.9528485287072479,True,True,,test,agent,gpt-5-nano hidden/human
+uDsCY6yEYx5N,behavior,all,0.992010582656091,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
+sp9DBlCbLFe1,behavior,all,0.9199601172592146,True,True,,test,agent,gpt-5-nano hidden/human
+UiRb5rOFzPan,behavior,all,0.9889179705872674,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
+rD0s6P0K_WJA,behavior,all,0.9507230386191542,True,True,,test,agent,gpt-5-nano hidden/human
+4PCYyV4t8bIY,behavior,all,0.9907970225016001,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+knt1YsLrOj2Y,behavior,all,0.811809768993815,True,True,,design,agent,claude-sonnet-5.5 hidden/human
+x7B-5Ce_U4kt,behavior,all,0.9343308740015756,True,True,,test,bot,bot plain/direct
+NdKckC72gwQ8,behavior,all,0.9426559782241246,True,True,,test,bot,bot plain/direct
+zAtl4TlChTP3,behavior,all,0.9370124805706881,True,True,,test,bot,bot plain/direct
+7Ep19SRaLRBz,behavior,all,0.937830744691295,True,True,,test,bot,bot plain/direct
+JN9uhH84w-K4,behavior,all,0.9387504758063511,True,True,,test,bot,bot plain/direct
+ZajjTViiU-OS,behavior,all,0.9426020540873098,True,True,,test,bot,bot hidden/direct
+v7xQJHuDe5BH,behavior,all,0.9415920648255125,True,True,,test,bot,bot hidden/direct
+d3viCbN6IHll,behavior,all,0.8501355268339383,True,True,,test,bot,bot hidden/human
+FCPmKITFofaN,behavior,all,0.824631359047043,True,True,,test,bot,bot hidden/human
+2vesPJr2v_2i,behavior,all,0.847332907655,True,True,,test,bot,bot hidden/human
+B8Ojbzjil4YH,behavior,all,0.8454415195996253,True,True,,test,bot,bot hidden/human
+fsgNzlLGU_Tc,behavior,all,0.9409043297459411,True,True,,test,bot,bot hidden/direct
+r2LO4K2nGZFE,behavior,all,0.9446609205036467,True,True,,test,bot,bot hidden/direct
+hS1iSsYRpTfl,behavior,all,0.9471648453680629,True,True,,test,bot,bot hidden/direct
+2ClAcNGEN-hi,behavior,all,0.8317408875443488,True,True,,test,bot,bot hidden/human
+FWBFJi0uvpiQ,behavior: mouse,test,0.2640882576977058,False,True,,test,human,human
+xARXaEwzhOQi,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,claude-haiku-5.5 plain/direct
+tcE30COjkxE5,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+dEcjrIrxrpq7,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,claude-haiku-5.5 plain/direct
+BxGt88vd1tyj,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+wlrox_B_6aeJ,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,claude-opus-5.5 plain/direct
+oYXCKdipJb-X,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,claude-haiku-5.5 plain/direct
+8nCjW7ftVyR5,behavior: mouse,test,0.95325942499165,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+uuZAJX0oy1JW,behavior: mouse,test,0.9542872169786278,True,True,,test,agent,claude-opus-5.5 hidden/direct
+yNINH6KoCS2L,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+fqM-nTar47KV,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+AVHcXzParOmD,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+wF2McCjKdsc-,behavior: mouse,test,0.9214418632860151,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+_MpdDM2J84pR,behavior: mouse,test,0.83124662414641,True,True,,test,agent,claude-opus-5.5 hidden/human
+JnfZqU_upfMS,behavior: mouse,test,0.8173017004972842,True,True,,test,agent,claude-haiku-5.5 hidden/human
+ZpDJxRYPg7cA,behavior: mouse,test,0.816776426327454,True,True,,test,agent,claude-haiku-5.5 hidden/human
+14NE-exAoQMp,behavior: mouse,test,0.8252751053495623,True,True,,test,agent,claude-sonnet-5.5 hidden/human
+9gsRbf8JJ9RA,behavior: mouse,test,0.8215158402926666,True,True,,test,agent,claude-sonnet-5.5 hidden/human
+WovKjIsY_lyR,behavior: mouse,test,0.95325942499165,True,True,,test,agent,gpt-4o-mini plain/direct
+0vJ1vcZncV8x,behavior: mouse,test,0.3821168788511352,False,True,,test,agent,gpt-4o-mini plain/direct
+Gjs3aCGHlg2H,behavior: mouse,test,0.95325942499165,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+DhrDgLURKsRD,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+igudALoinOAu,behavior: mouse,test,0.95325942499165,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+K5Mi_L8QAFF6,behavior: mouse,test,0.9542872169786278,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+19FQqOW6r429,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+r1y2QT1dWRG-,behavior: mouse,test,0.95325942499165,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+aBPokHwVDEy9,behavior: mouse,test,0.8208320531529183,True,True,,test,agent,claude-haiku-5.5 hidden/human
+gS3Jqpv3qCF1,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+7m13tfk7P2Ge,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+fBHQljwxUvoC,behavior: mouse,test,0.8522474224259954,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+6r9mwh1ESfHE,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+fCKTGxHE7FH4,behavior: mouse,test,0.95325942499165,True,True,,test,agent,gpt-5-nano plain/direct
+Gc23FFl9U12q,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+J8VB3QtfjOmd,behavior: mouse,test,0.8128161113389502,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+9lJ4Y71S5FH2,behavior: mouse,test,0.95325942499165,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+ofVQV5Mv1Fi2,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,claude-opus-5.5 plain/direct
+S-4-M71c3CJ5,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,claude-opus-5.5 plain/direct
+vqGQl6g3D1ES,behavior: mouse,test,0.9425887652859523,True,True,,test,agent,gpt-4o-mini plain/direct
+fN8V6Jd7XUAg,behavior: mouse,test,0.7222814427268783,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+RU6ycVtOsWWr,behavior: mouse,test,0.9549274136413817,True,True,,test,agent,gpt-5-nano plain/direct
+RwmMTx5RRqYz,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+bWKFWNuzlPwm,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,claude-opus-5.5 hidden/direct
+AoyQINtjpVDn,behavior: mouse,test,0.16424761023727846,False,True,,test,human,human
+NV3qYe7NxuUl,behavior: mouse,test,0.07779153824338136,False,True,,test,human,human
+vCorUrBKF5ct,behavior: mouse,test,0.8078886023501693,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+r6Vqr9vAEtam,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,gpt-4o-mini hidden/direct
+G4CWJggy4sCQ,behavior: mouse,test,0.824721793901385,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+82TspMTkCIRc,behavior: mouse,test,0.9542872169786278,True,True,,test,agent,gpt-4o-mini hidden/direct
+01w-Ac6hcLL8,behavior: mouse,test,0.9542872169786278,True,True,,test,agent,gpt-5-nano plain/direct
+8Z3yKKmjARfv,behavior: mouse,test,0.8317106526958584,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+lwWb2svbClL8,behavior: mouse,test,0.8202885204183902,True,True,,test,agent,claude-opus-5.5 hidden/human
+HccBNptoyyjK,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+EsazA_QyT9Fl,behavior: mouse,test,0.8231694196139474,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+bG96GiJy5Q6h,behavior: mouse,test,0.8348504787016082,True,True,,test,agent,claude-sonnet-5.5 hidden/human
+jWCVHoPuwHCz,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,claude-opus-5.5 hidden/direct
+nX_c3vZjUslC,behavior: mouse,test,0.8296148392450869,True,True,,test,agent,claude-opus-5.5 hidden/human
+olheshZvGnhK,behavior: mouse,test,0.3168264905310593,False,True,,test,human,human
+lvy7-24lP0al,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,gpt-4o-mini hidden/direct
+0mr3nROxntl5,behavior: mouse,test,0.8290519794790353,True,True,,test,agent,gpt-4o-mini hidden/human
+rhgKmkgI3NnP,behavior: mouse,test,0.7452433459647689,True,True,,test,agent,gpt-4o-mini hidden/human
+J9bSnXSoFTvZ,behavior: mouse,test,0.8163056191551309,True,True,,test,agent,gpt-4o-mini hidden/human
+7MSFW2e0qNAk,behavior: mouse,test,0.6096937079773479,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+T27SQqpXWurB,behavior: mouse,test,0.8285382032929677,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+G1keZ-XJASiY,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,gpt-5-nano hidden/direct
+4oY6MZUqw8_-,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,gpt-5-nano hidden/direct
+WJSZi8LyFUS-,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,gpt-5-nano hidden/direct
+_3Yb0ynVgX_s,behavior: mouse,test,0.8187180533716093,True,True,,test,agent,gpt-5-nano hidden/human
+uDsCY6yEYx5N,behavior: mouse,test,0.9565857428125812,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
+sp9DBlCbLFe1,behavior: mouse,test,0.6747040139189853,True,True,,test,agent,gpt-5-nano hidden/human
+UiRb5rOFzPan,behavior: mouse,test,0.943658692076398,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
+rD0s6P0K_WJA,behavior: mouse,test,0.8185609838683561,True,True,,test,agent,gpt-5-nano hidden/human
+4PCYyV4t8bIY,behavior: mouse,test,0.9556993279760677,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+x7B-5Ce_U4kt,behavior: mouse,test,0.8763840834812916,True,True,,test,bot,bot plain/direct
+NdKckC72gwQ8,behavior: mouse,test,0.8798998297077748,True,True,,test,bot,bot plain/direct
+zAtl4TlChTP3,behavior: mouse,test,0.8763840834812916,True,True,,test,bot,bot plain/direct
+7Ep19SRaLRBz,behavior: mouse,test,0.8798998297077748,True,True,,test,bot,bot plain/direct
+JN9uhH84w-K4,behavior: mouse,test,0.8798998297077748,True,True,,test,bot,bot plain/direct
+ZajjTViiU-OS,behavior: mouse,test,0.8910151003744348,True,True,,test,bot,bot hidden/direct
+v7xQJHuDe5BH,behavior: mouse,test,0.8832778980802579,True,True,,test,bot,bot hidden/direct
+d3viCbN6IHll,behavior: mouse,test,0.8250137501190082,True,True,,test,bot,bot hidden/human
+FCPmKITFofaN,behavior: mouse,test,0.8217687966037913,True,True,,test,bot,bot hidden/human
+2vesPJr2v_2i,behavior: mouse,test,0.8249519278917148,True,True,,test,bot,bot hidden/human
+B8Ojbzjil4YH,behavior: mouse,test,0.8275457798654524,True,True,,test,bot,bot hidden/human
+fsgNzlLGU_Tc,behavior: mouse,test,0.8832778980802579,True,True,,test,bot,bot hidden/direct
+r2LO4K2nGZFE,behavior: mouse,test,0.8910151003744348,True,True,,test,bot,bot hidden/direct
+hS1iSsYRpTfl,behavior: mouse,test,0.8932583390194516,True,True,,test,bot,bot hidden/direct
+2ClAcNGEN-hi,behavior: mouse,test,0.8166400700239522,True,True,,test,bot,bot hidden/human
+FWBFJi0uvpiQ,behavior: mouse,all,0.1380386063866617,False,True,,test,human,human
+0FlKt5fs715H,behavior: mouse,all,0.012746652007598912,False,True,,design,human,human
+Wa-OA-rZMz34,behavior: mouse,all,0.09435047406220257,False,True,,design,human,human
+gdj9m1Hdz9EP,behavior: mouse,all,0.9800395740319741,True,True,,design,agent,claude-sonnet-5.5 plain/direct
+xARXaEwzhOQi,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,claude-haiku-5.5 plain/direct
+tcE30COjkxE5,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+znpgVnNwqxm5,behavior: mouse,all,0.9800395740319741,True,True,,design,agent,claude-opus-5.5 plain/direct
+dEcjrIrxrpq7,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,claude-haiku-5.5 plain/direct
+2etN2xx-bUek,behavior: mouse,all,0.9800395740319741,True,True,,design,agent,claude-haiku-5.5 hidden/direct
+2PAlzE8xCVM7,behavior: mouse,all,0.9800395740319741,True,True,,design,agent,claude-opus-5.5 plain/direct
+m1xYCiG_54QS,behavior: mouse,all,0.9800395740319741,True,True,,design,agent,claude-haiku-5.5 plain/direct
+BxGt88vd1tyj,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+wlrox_B_6aeJ,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,claude-opus-5.5 plain/direct
+oYXCKdipJb-X,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,claude-haiku-5.5 plain/direct
+TFsBnUAIAxVl,behavior: mouse,all,0.9768297945640123,True,True,,design,agent,claude-opus-5.5 hidden/direct
+8nCjW7ftVyR5,behavior: mouse,all,0.9776980275208119,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+A1l9Gx636ODi,behavior: mouse,all,0.9776980275208119,True,True,,design,agent,claude-haiku-5.5 plain/direct
+uuZAJX0oy1JW,behavior: mouse,all,0.9786981962954343,True,True,,test,agent,claude-opus-5.5 hidden/direct
+3XM7wb5ZyDtJ,behavior: mouse,all,0.9800395740319741,True,True,,design,agent,claude-haiku-5.5 hidden/direct
+yNINH6KoCS2L,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+B7PBwpuCYwhf,behavior: mouse,all,0.9800395740319741,True,True,,design,agent,claude-opus-5.5 hidden/direct
+fqM-nTar47KV,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+AVHcXzParOmD,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+LAfmWeDiz_wW,behavior: mouse,all,0.8735902638983757,True,True,,design,agent,claude-opus-5.5 hidden/human
+BVkQtJuI414J,behavior: mouse,all,0.9629819892177842,True,True,,design,agent,claude-sonnet-5.5 hidden/direct
+wF2McCjKdsc-,behavior: mouse,all,0.9635344325227031,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+_MpdDM2J84pR,behavior: mouse,all,0.886055482924209,True,True,,test,agent,claude-opus-5.5 hidden/human
+JnfZqU_upfMS,behavior: mouse,all,0.8660270199718436,True,True,,test,agent,claude-haiku-5.5 hidden/human
+ZpDJxRYPg7cA,behavior: mouse,all,0.8687939097464604,True,True,,test,agent,claude-haiku-5.5 hidden/human
+c293rs72zn81,behavior: mouse,all,0.8794805378616518,True,True,,design,agent,claude-haiku-5.5 hidden/human
+14NE-exAoQMp,behavior: mouse,all,0.8778685533478018,True,True,,test,agent,claude-sonnet-5.5 hidden/human
+9gsRbf8JJ9RA,behavior: mouse,all,0.8777876402741014,True,True,,test,agent,claude-sonnet-5.5 hidden/human
+WovKjIsY_lyR,behavior: mouse,all,0.9776980275208119,True,True,,test,agent,gpt-4o-mini plain/direct
+0vJ1vcZncV8x,behavior: mouse,all,0.31960262693844455,False,True,,test,agent,gpt-4o-mini plain/direct
+Gjs3aCGHlg2H,behavior: mouse,all,0.9776980275208119,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+nVQLd5XOJ7f9,behavior: mouse,all,0.9776980275208119,True,True,,design,agent,gpt-4o-mini plain/direct
+DhrDgLURKsRD,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+P_IzxV3vIdAZ,behavior: mouse,all,0.9776980275208119,True,True,,design,agent,gpt-5-nano plain/direct
+igudALoinOAu,behavior: mouse,all,0.9776980275208119,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+N-YR1bjrl-vY,behavior: mouse,all,0.9800395740319741,True,True,,design,agent,mistral-small-3.2-24b-instruct plain/direct
+K5Mi_L8QAFF6,behavior: mouse,all,0.9786981962954343,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+19FQqOW6r429,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+KR8vikP4LvdX,behavior: mouse,all,0.9800395740319741,True,True,,design,agent,gemini-2.5-flash-lite plain/direct
+VhbsrtmvK0Jz,behavior: mouse,all,0.9776980275208119,True,True,,design,agent,qwen3-vl-8b-instruct plain/direct
+r1y2QT1dWRG-,behavior: mouse,all,0.9776980275208119,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+aBPokHwVDEy9,behavior: mouse,all,0.8759531573818683,True,True,,test,agent,claude-haiku-5.5 hidden/human
+QyapeFJsIBW8,behavior: mouse,all,0.8825404107354351,True,True,,design,agent,claude-haiku-5.5 hidden/human
+bF2mXDxIP0iA,behavior: mouse,all,0.9786981962954343,True,True,,design,agent,gemini-2.5-flash-lite plain/direct
+gS3Jqpv3qCF1,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+7m13tfk7P2Ge,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+xYt-qP11RKw8,behavior: mouse,all,0.9744056213741208,True,True,,design,agent,gemini-2.5-flash-lite hidden/direct
+vpc2_XzgZ0_k,behavior: mouse,all,0.9800395740319741,True,True,,design,agent,gemini-2.5-flash-lite hidden/direct
+fBHQljwxUvoC,behavior: mouse,all,0.9033181292774943,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+6r9mwh1ESfHE,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+fCKTGxHE7FH4,behavior: mouse,all,0.9776980275208119,True,True,,test,agent,gpt-5-nano plain/direct
+Gc23FFl9U12q,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+J8VB3QtfjOmd,behavior: mouse,all,0.8747978061315416,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+OVnTEFx4Str5,behavior: mouse,all,0.9800395740319741,True,True,,design,agent,claude-sonnet-5.5 plain/direct
+LS0AqPq3io-O,behavior: mouse,all,0.9800395740319741,True,True,,design,agent,mistral-small-3.2-24b-instruct plain/direct
+9lJ4Y71S5FH2,behavior: mouse,all,0.9776980275208119,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+ofVQV5Mv1Fi2,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,claude-opus-5.5 plain/direct
+S-4-M71c3CJ5,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,claude-opus-5.5 plain/direct
+vqGQl6g3D1ES,behavior: mouse,all,0.9674716706776936,True,True,,test,agent,gpt-4o-mini plain/direct
+fN8V6Jd7XUAg,behavior: mouse,all,0.8353387209774096,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+-4UKcCjIGdD7,behavior: mouse,all,0.9800395740319741,True,True,,design,agent,gpt-4o-mini plain/direct
+RU6ycVtOsWWr,behavior: mouse,all,0.97931089829941,True,True,,test,agent,gpt-5-nano plain/direct
+RwmMTx5RRqYz,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+f-GUuilRGN5J,behavior: mouse,all,0.9800395740319741,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/direct
+bWKFWNuzlPwm,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,claude-opus-5.5 hidden/direct
+AoyQINtjpVDn,behavior: mouse,all,0.056884591077381835,False,True,,test,human,human
+NV3qYe7NxuUl,behavior: mouse,all,0.015147440848989252,False,True,,test,human,human
+vCorUrBKF5ct,behavior: mouse,all,0.8616573327217518,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+K84muvWXwrMY,behavior: mouse,all,0.9800395740319741,True,True,,design,agent,gpt-5-nano plain/direct
+r6Vqr9vAEtam,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,gpt-4o-mini hidden/direct
+G4CWJggy4sCQ,behavior: mouse,all,0.8777879748143618,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+s5oHBZZTcJJp,behavior: mouse,all,0.8759861381843543,True,True,,design,agent,gemini-2.5-flash-lite hidden/human
+82TspMTkCIRc,behavior: mouse,all,0.9786981962954343,True,True,,test,agent,gpt-4o-mini hidden/direct
+01w-Ac6hcLL8,behavior: mouse,all,0.9786981962954343,True,True,,test,agent,gpt-5-nano plain/direct
+-SGww7SJVtHl,behavior: mouse,all,0.8807755099794216,True,True,,design,agent,claude-opus-5.5 hidden/human
+HbEwc_O9pDZA,behavior: mouse,all,0.01966113414680929,False,True,,design,human,human
+s5FZvMoq7YfY,behavior: mouse,all,0.8037331934107207,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/direct
+Muvzb0EXVCGo,behavior: mouse,all,0.8797587724524183,True,True,,design,agent,gemini-2.5-flash-lite hidden/human
+aMSL-21eOHgp,behavior: mouse,all,0.9800395740319741,True,True,,design,agent,gpt-4o-mini hidden/direct
+8Z3yKKmjARfv,behavior: mouse,all,0.8829609059202131,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+lwWb2svbClL8,behavior: mouse,all,0.8780650199266444,True,True,,test,agent,claude-opus-5.5 hidden/human
+hkelbZ1B3f_T,behavior: mouse,all,0.8823699746426095,True,True,,design,agent,claude-sonnet-5.5 hidden/human
+HccBNptoyyjK,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+EsazA_QyT9Fl,behavior: mouse,all,0.8822418847766192,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+5sPSDCPJ1Vla,behavior: mouse,all,0.97931089829941,True,True,,design,agent,qwen3-vl-8b-instruct plain/direct
+xBM7FIWWMyT-,behavior: mouse,all,0.9800395740319741,True,True,,design,agent,claude-sonnet-5.5 hidden/direct
+bG96GiJy5Q6h,behavior: mouse,all,0.8876900969671206,True,True,,test,agent,claude-sonnet-5.5 hidden/human
+jWCVHoPuwHCz,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,claude-opus-5.5 hidden/direct
+nX_c3vZjUslC,behavior: mouse,all,0.8877101363242903,True,True,,test,agent,claude-opus-5.5 hidden/human
+olheshZvGnhK,behavior: mouse,all,0.4807239874028857,False,True,,test,human,human
+dJkXiXCWB08x,behavior: mouse,all,0.931356464711779,True,True,,design,agent,gpt-4o-mini hidden/direct
+lvy7-24lP0al,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,gpt-4o-mini hidden/direct
+0mr3nROxntl5,behavior: mouse,all,0.884055794447061,True,True,,test,agent,gpt-4o-mini hidden/human
+9nOve97FCsTZ,behavior: mouse,all,0.7430245516281065,True,True,,design,agent,gpt-4o-mini hidden/human
+rhgKmkgI3NnP,behavior: mouse,all,0.7433983333290797,True,True,,test,agent,gpt-4o-mini hidden/human
+J9bSnXSoFTvZ,behavior: mouse,all,0.8758614347016965,True,True,,test,agent,gpt-4o-mini hidden/human
+mxeO1ygzgfZe,behavior: mouse,all,0.7464139032316405,True,True,,design,agent,gpt-4o-mini hidden/human
+7MSFW2e0qNAk,behavior: mouse,all,0.6949642928500989,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+bhXuK1iMNTsd,behavior: mouse,all,0.0015716207347927322,False,True,,design,human,human
+OVAtmS5K-2FD,behavior: mouse,all,0.8517352049967614,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/human
+XTfqLqz_u4qT,behavior: mouse,all,0.881109426029811,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/human
+T27SQqpXWurB,behavior: mouse,all,0.8856690603086945,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+G1keZ-XJASiY,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,gpt-5-nano hidden/direct
+4oY6MZUqw8_-,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,gpt-5-nano hidden/direct
+bDJ46H_b4zmv,behavior: mouse,all,0.9786981962954343,True,True,,design,agent,gpt-5-nano hidden/direct
+2PmomdsbkA8P,behavior: mouse,all,0.9800395740319741,True,True,,design,agent,gpt-5-nano hidden/direct
+WJSZi8LyFUS-,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,gpt-5-nano hidden/direct
+18OgHiV1n1Gr,behavior: mouse,all,0.8841144809941656,True,True,,design,agent,gpt-5-nano hidden/human
+XMXRqAksRQJs,behavior: mouse,all,0.9786981962954343,True,True,,design,agent,qwen3-vl-8b-instruct hidden/direct
+ilLnBsdw4L8u,behavior: mouse,all,0.9776980275208119,True,True,,design,agent,qwen3-vl-8b-instruct hidden/direct
+iip_Pbyij8W7,behavior: mouse,all,0.8709938074382533,True,True,,design,agent,gpt-5-nano hidden/human
+_3Yb0ynVgX_s,behavior: mouse,all,0.8756433486638718,True,True,,test,agent,gpt-5-nano hidden/human
+uDsCY6yEYx5N,behavior: mouse,all,0.9802159488790324,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
+sp9DBlCbLFe1,behavior: mouse,all,0.6514887066956364,True,True,,test,agent,gpt-5-nano hidden/human
+UiRb5rOFzPan,behavior: mouse,all,0.9689649415022472,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
+rD0s6P0K_WJA,behavior: mouse,all,0.8719516789545638,True,True,,test,agent,gpt-5-nano hidden/human
+4PCYyV4t8bIY,behavior: mouse,all,0.9800395740319741,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+knt1YsLrOj2Y,behavior: mouse,all,0.8628216872326128,True,True,,design,agent,claude-sonnet-5.5 hidden/human
+x7B-5Ce_U4kt,behavior: mouse,all,0.9391165694432773,True,True,,test,bot,bot plain/direct
+NdKckC72gwQ8,behavior: mouse,all,0.9427750418678651,True,True,,test,bot,bot plain/direct
+zAtl4TlChTP3,behavior: mouse,all,0.9391165694432773,True,True,,test,bot,bot plain/direct
+7Ep19SRaLRBz,behavior: mouse,all,0.9427750418678651,True,True,,test,bot,bot plain/direct
+JN9uhH84w-K4,behavior: mouse,all,0.9427750418678651,True,True,,test,bot,bot plain/direct
+ZajjTViiU-OS,behavior: mouse,all,0.9478478718416766,True,True,,test,bot,bot hidden/direct
+v7xQJHuDe5BH,behavior: mouse,all,0.9415639609999863,True,True,,test,bot,bot hidden/direct
+d3viCbN6IHll,behavior: mouse,all,0.8863652817896439,True,True,,test,bot,bot hidden/human
+FCPmKITFofaN,behavior: mouse,all,0.8813354900232961,True,True,,test,bot,bot hidden/human
+2vesPJr2v_2i,behavior: mouse,all,0.884123708865412,True,True,,test,bot,bot hidden/human
+B8Ojbzjil4YH,behavior: mouse,all,0.8871896844075297,True,True,,test,bot,bot hidden/human
+fsgNzlLGU_Tc,behavior: mouse,all,0.9415639609999863,True,True,,test,bot,bot hidden/direct
+r2LO4K2nGZFE,behavior: mouse,all,0.9478478718416766,True,True,,test,bot,bot hidden/direct
+hS1iSsYRpTfl,behavior: mouse,all,0.9501099788958199,True,True,,test,bot,bot hidden/direct
+2ClAcNGEN-hi,behavior: mouse,all,0.8797434191726035,True,True,,test,bot,bot hidden/human
+FWBFJi0uvpiQ,behavior: keys,test,0.2651191367467547,False,True,,test,human,human
+xARXaEwzhOQi,behavior: keys,test,0.8969923139429955,True,True,,test,agent,claude-haiku-5.5 plain/direct
+tcE30COjkxE5,behavior: keys,test,0.8965621340359091,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+dEcjrIrxrpq7,behavior: keys,test,0.8965621340359091,True,True,,test,agent,claude-haiku-5.5 plain/direct
+BxGt88vd1tyj,behavior: keys,test,0.8965621340359091,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+wlrox_B_6aeJ,behavior: keys,test,0.8965621340359091,True,True,,test,agent,claude-opus-5.5 plain/direct
+oYXCKdipJb-X,behavior: keys,test,0.8965621340359091,True,True,,test,agent,claude-haiku-5.5 plain/direct
+8nCjW7ftVyR5,behavior: keys,test,0.8965621340359091,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+uuZAJX0oy1JW,behavior: keys,test,0.8965621340359091,True,True,,test,agent,claude-opus-5.5 hidden/direct
+yNINH6KoCS2L,behavior: keys,test,0.9031168354073555,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+fqM-nTar47KV,behavior: keys,test,0.9192194856450147,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+AVHcXzParOmD,behavior: keys,test,0.9001612472927997,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+wF2McCjKdsc-,behavior: keys,test,0.9001612472927997,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+_MpdDM2J84pR,behavior: keys,test,0.3578094030566984,False,True,,test,agent,claude-opus-5.5 hidden/human
+JnfZqU_upfMS,behavior: keys,test,0.35050076077156994,False,True,,test,agent,claude-haiku-5.5 hidden/human
+ZpDJxRYPg7cA,behavior: keys,test,0.3556462552808623,False,True,,test,agent,claude-haiku-5.5 hidden/human
+14NE-exAoQMp,behavior: keys,test,0.37370608178043213,False,True,,test,agent,claude-sonnet-5.5 hidden/human
+9gsRbf8JJ9RA,behavior: keys,test,0.27453668226188566,False,True,,test,agent,claude-sonnet-5.5 hidden/human
+WovKjIsY_lyR,behavior: keys,test,0.7223176629154413,True,True,,test,agent,gpt-4o-mini plain/direct
+0vJ1vcZncV8x,behavior: keys,test,0.670281064133236,True,True,,test,agent,gpt-4o-mini plain/direct
+Gjs3aCGHlg2H,behavior: keys,test,0.7647458366798656,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+DhrDgLURKsRD,behavior: keys,test,0.8747613964454433,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+igudALoinOAu,behavior: keys,test,0.7223176629154413,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+K5Mi_L8QAFF6,behavior: keys,test,0.766503009145951,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+19FQqOW6r429,behavior: keys,test,0.8986624910032742,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+r1y2QT1dWRG-,behavior: keys,test,0.7223176629154413,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+aBPokHwVDEy9,behavior: keys,test,0.3647083379578677,False,True,,test,agent,claude-haiku-5.5 hidden/human
+gS3Jqpv3qCF1,behavior: keys,test,0.9000814974317622,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+7m13tfk7P2Ge,behavior: keys,test,0.9015936932788579,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+fBHQljwxUvoC,behavior: keys,test,0.9170062959739006,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+6r9mwh1ESfHE,behavior: keys,test,0.9082863450340124,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+fCKTGxHE7FH4,behavior: keys,test,0.839348221349217,True,True,,test,agent,gpt-5-nano plain/direct
+Gc23FFl9U12q,behavior: keys,test,0.9001612472927997,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+J8VB3QtfjOmd,behavior: keys,test,0.588749636398848,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+9lJ4Y71S5FH2,behavior: keys,test,0.7366705150334185,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+ofVQV5Mv1Fi2,behavior: keys,test,0.8992266457607223,True,True,,test,agent,claude-opus-5.5 plain/direct
+S-4-M71c3CJ5,behavior: keys,test,0.8965621340359091,True,True,,test,agent,claude-opus-5.5 plain/direct
+vqGQl6g3D1ES,behavior: keys,test,0.7543563515911889,True,True,,test,agent,gpt-4o-mini plain/direct
+fN8V6Jd7XUAg,behavior: keys,test,0.7757481964273629,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+RU6ycVtOsWWr,behavior: keys,test,0.849420480892663,True,True,,test,agent,gpt-5-nano plain/direct
+RwmMTx5RRqYz,behavior: keys,test,0.7695149248483945,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+bWKFWNuzlPwm,behavior: keys,test,0.8949046390140317,True,True,,test,agent,claude-opus-5.5 hidden/direct
+AoyQINtjpVDn,behavior: keys,test,0.2655418308299648,False,True,,test,human,human
+NV3qYe7NxuUl,behavior: keys,test,0.2602850424145529,False,True,,test,human,human
+vCorUrBKF5ct,behavior: keys,test,0.7223176629154413,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+r6Vqr9vAEtam,behavior: keys,test,0.7543563515911889,True,True,,test,agent,gpt-4o-mini hidden/direct
+G4CWJggy4sCQ,behavior: keys,test,0.3034426252145385,False,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+82TspMTkCIRc,behavior: keys,test,0.8685824495896075,True,True,,test,agent,gpt-4o-mini hidden/direct
+01w-Ac6hcLL8,behavior: keys,test,0.8454037680546596,True,True,,test,agent,gpt-5-nano plain/direct
+8Z3yKKmjARfv,behavior: keys,test,0.28188837309738285,False,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+lwWb2svbClL8,behavior: keys,test,0.2818392694672115,False,True,,test,agent,claude-opus-5.5 hidden/human
+HccBNptoyyjK,behavior: keys,test,0.8656466162352165,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+EsazA_QyT9Fl,behavior: keys,test,0.5912267543214643,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+bG96GiJy5Q6h,behavior: keys,test,0.38207887645347555,False,True,,test,agent,claude-sonnet-5.5 hidden/human
+jWCVHoPuwHCz,behavior: keys,test,0.8965621340359091,True,True,,test,agent,claude-opus-5.5 hidden/direct
+nX_c3vZjUslC,behavior: keys,test,0.4420582777812448,False,True,,test,agent,claude-opus-5.5 hidden/human
+olheshZvGnhK,behavior: keys,test,0.27353393056995,False,True,,test,human,human
+lvy7-24lP0al,behavior: keys,test,0.883542503889745,True,True,,test,agent,gpt-4o-mini hidden/direct
+0mr3nROxntl5,behavior: keys,test,0.3308234125589067,False,True,,test,agent,gpt-4o-mini hidden/human
+rhgKmkgI3NnP,behavior: keys,test,0.42563985618217265,False,True,,test,agent,gpt-4o-mini hidden/human
+J9bSnXSoFTvZ,behavior: keys,test,0.44952087393735696,False,True,,test,agent,gpt-4o-mini hidden/human
+7MSFW2e0qNAk,behavior: keys,test,0.8866885994572983,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+T27SQqpXWurB,behavior: keys,test,0.340324951224333,False,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+G1keZ-XJASiY,behavior: keys,test,0.8637044274573453,True,True,,test,agent,gpt-5-nano hidden/direct
+4oY6MZUqw8_-,behavior: keys,test,0.8747735715722792,True,True,,test,agent,gpt-5-nano hidden/direct
+WJSZi8LyFUS-,behavior: keys,test,0.857311119628275,True,True,,test,agent,gpt-5-nano hidden/direct
+_3Yb0ynVgX_s,behavior: keys,test,0.5747051271864259,True,True,,test,agent,gpt-5-nano hidden/human
+uDsCY6yEYx5N,behavior: keys,test,0.7223176629154413,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
+sp9DBlCbLFe1,behavior: keys,test,0.7223176629154413,True,True,,test,agent,gpt-5-nano hidden/human
+UiRb5rOFzPan,behavior: keys,test,0.7223176629154413,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
+rD0s6P0K_WJA,behavior: keys,test,0.5654042665428264,True,True,,test,agent,gpt-5-nano hidden/human
+4PCYyV4t8bIY,behavior: keys,test,0.9001612472927997,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+x7B-5Ce_U4kt,behavior: keys,test,0.9043211514258517,True,True,,test,bot,bot plain/direct
+NdKckC72gwQ8,behavior: keys,test,0.8782560170636953,True,True,,test,bot,bot plain/direct
+zAtl4TlChTP3,behavior: keys,test,0.9043211514258517,True,True,,test,bot,bot plain/direct
+7Ep19SRaLRBz,behavior: keys,test,0.9043211514258517,True,True,,test,bot,bot plain/direct
+JN9uhH84w-K4,behavior: keys,test,0.8782560170636953,True,True,,test,bot,bot plain/direct
+ZajjTViiU-OS,behavior: keys,test,0.9043211514258517,True,True,,test,bot,bot hidden/direct
+v7xQJHuDe5BH,behavior: keys,test,0.9043211514258517,True,True,,test,bot,bot hidden/direct
+d3viCbN6IHll,behavior: keys,test,0.3033027664471272,False,True,,test,bot,bot hidden/human
+FCPmKITFofaN,behavior: keys,test,0.24323304614177807,False,True,,test,bot,bot hidden/human
+2vesPJr2v_2i,behavior: keys,test,0.334258018982563,False,True,,test,bot,bot hidden/human
+B8Ojbzjil4YH,behavior: keys,test,0.2853776338842941,False,True,,test,bot,bot hidden/human
+fsgNzlLGU_Tc,behavior: keys,test,0.9043211514258517,True,True,,test,bot,bot hidden/direct
+r2LO4K2nGZFE,behavior: keys,test,0.9043211514258517,True,True,,test,bot,bot hidden/direct
+hS1iSsYRpTfl,behavior: keys,test,0.9043211514258517,True,True,,test,bot,bot hidden/direct
+2ClAcNGEN-hi,behavior: keys,test,0.2637683077215964,False,True,,test,bot,bot hidden/human
+FWBFJi0uvpiQ,behavior: keys,all,0.20711223536170761,False,True,,test,human,human
+0FlKt5fs715H,behavior: keys,all,0.07417237484032309,False,True,,design,human,human
+Wa-OA-rZMz34,behavior: keys,all,0.17632434890560236,False,True,,design,human,human
+gdj9m1Hdz9EP,behavior: keys,all,0.959014358189787,True,True,,design,agent,claude-sonnet-5.5 plain/direct
+xARXaEwzhOQi,behavior: keys,all,0.9573991693998125,True,True,,test,agent,claude-haiku-5.5 plain/direct
+tcE30COjkxE5,behavior: keys,all,0.9571793393912509,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+znpgVnNwqxm5,behavior: keys,all,0.9571793393912509,True,True,,design,agent,claude-opus-5.5 plain/direct
+dEcjrIrxrpq7,behavior: keys,all,0.9571793393912509,True,True,,test,agent,claude-haiku-5.5 plain/direct
+2etN2xx-bUek,behavior: keys,all,0.9571793393912509,True,True,,design,agent,claude-haiku-5.5 hidden/direct
+2PAlzE8xCVM7,behavior: keys,all,0.9571793393912509,True,True,,design,agent,claude-opus-5.5 plain/direct
+m1xYCiG_54QS,behavior: keys,all,0.9555101071399354,True,True,,design,agent,claude-haiku-5.5 plain/direct
+BxGt88vd1tyj,behavior: keys,all,0.9571793393912509,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+wlrox_B_6aeJ,behavior: keys,all,0.9571793393912509,True,True,,test,agent,claude-opus-5.5 plain/direct
+oYXCKdipJb-X,behavior: keys,all,0.9571793393912509,True,True,,test,agent,claude-haiku-5.5 plain/direct
+TFsBnUAIAxVl,behavior: keys,all,0.9585387406097016,True,True,,design,agent,claude-opus-5.5 hidden/direct
+8nCjW7ftVyR5,behavior: keys,all,0.9571793393912509,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+A1l9Gx636ODi,behavior: keys,all,0.9571793393912509,True,True,,design,agent,claude-haiku-5.5 plain/direct
+uuZAJX0oy1JW,behavior: keys,all,0.9571793393912509,True,True,,test,agent,claude-opus-5.5 hidden/direct
+3XM7wb5ZyDtJ,behavior: keys,all,0.9550900554017417,True,True,,design,agent,claude-haiku-5.5 hidden/direct
+yNINH6KoCS2L,behavior: keys,all,0.9605146640360408,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+B7PBwpuCYwhf,behavior: keys,all,0.9571793393912509,True,True,,design,agent,claude-opus-5.5 hidden/direct
+fqM-nTar47KV,behavior: keys,all,0.9686141503560071,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+AVHcXzParOmD,behavior: keys,all,0.959014358189787,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+LAfmWeDiz_wW,behavior: keys,all,0.2420923323434336,False,True,,design,agent,claude-opus-5.5 hidden/human
+BVkQtJuI414J,behavior: keys,all,0.9569097706838364,True,True,,design,agent,claude-sonnet-5.5 hidden/direct
+wF2McCjKdsc-,behavior: keys,all,0.959014358189787,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+_MpdDM2J84pR,behavior: keys,all,0.33548682605461533,False,True,,test,agent,claude-opus-5.5 hidden/human
+JnfZqU_upfMS,behavior: keys,all,0.32447005308822807,False,True,,test,agent,claude-haiku-5.5 hidden/human
+ZpDJxRYPg7cA,behavior: keys,all,0.33221946497462856,False,True,,test,agent,claude-haiku-5.5 hidden/human
+c293rs72zn81,behavior: keys,all,0.3186347926254323,False,True,,design,agent,claude-haiku-5.5 hidden/human
+14NE-exAoQMp,behavior: keys,all,0.3596524373194891,False,True,,test,agent,claude-sonnet-5.5 hidden/human
+9gsRbf8JJ9RA,behavior: keys,all,0.21525718236035699,False,True,,test,agent,claude-sonnet-5.5 hidden/human
+WovKjIsY_lyR,behavior: keys,all,0.8524087062702094,True,True,,test,agent,gpt-4o-mini plain/direct
+0vJ1vcZncV8x,behavior: keys,all,0.737586379108998,True,True,,test,agent,gpt-4o-mini plain/direct
+Gjs3aCGHlg2H,behavior: keys,all,0.881935401122385,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+nVQLd5XOJ7f9,behavior: keys,all,0.8840674915615799,True,True,,design,agent,gpt-4o-mini plain/direct
+DhrDgLURKsRD,behavior: keys,all,0.9460742420145374,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+P_IzxV3vIdAZ,behavior: keys,all,0.9431217217696526,True,True,,design,agent,gpt-5-nano plain/direct
+igudALoinOAu,behavior: keys,all,0.8524087062702094,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+N-YR1bjrl-vY,behavior: keys,all,0.9173791140047023,True,True,,design,agent,mistral-small-3.2-24b-instruct plain/direct
+K5Mi_L8QAFF6,behavior: keys,all,0.8478822726345175,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+19FQqOW6r429,behavior: keys,all,0.9585058888229674,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+KR8vikP4LvdX,behavior: keys,all,0.9540691999866947,True,True,,design,agent,gemini-2.5-flash-lite plain/direct
+VhbsrtmvK0Jz,behavior: keys,all,0.9358448618560691,True,True,,design,agent,qwen3-vl-8b-instruct plain/direct
+r1y2QT1dWRG-,behavior: keys,all,0.8524087062702094,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+aBPokHwVDEy9,behavior: keys,all,0.34594261111811603,False,True,,test,agent,claude-haiku-5.5 hidden/human
+QyapeFJsIBW8,behavior: keys,all,0.3270612831924674,False,True,,design,agent,claude-haiku-5.5 hidden/human
+bF2mXDxIP0iA,behavior: keys,all,0.9723800660321708,True,True,,design,agent,gemini-2.5-flash-lite plain/direct
+gS3Jqpv3qCF1,behavior: keys,all,0.9593299122994096,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+7m13tfk7P2Ge,behavior: keys,all,0.9599255180419606,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+xYt-qP11RKw8,behavior: keys,all,0.9607261391338093,True,True,,design,agent,gemini-2.5-flash-lite hidden/direct
+vpc2_XzgZ0_k,behavior: keys,all,0.9585661870619578,True,True,,design,agent,gemini-2.5-flash-lite hidden/direct
+fBHQljwxUvoC,behavior: keys,all,0.96785952081702,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+6r9mwh1ESfHE,behavior: keys,all,0.9635361132797438,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+fCKTGxHE7FH4,behavior: keys,all,0.9264640171130549,True,True,,test,agent,gpt-5-nano plain/direct
+Gc23FFl9U12q,behavior: keys,all,0.959014358189787,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+J8VB3QtfjOmd,behavior: keys,all,0.6827538258708395,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+OVnTEFx4Str5,behavior: keys,all,0.9686141503560071,True,True,,design,agent,claude-sonnet-5.5 plain/direct
+LS0AqPq3io-O,behavior: keys,all,0.9552030942750501,True,True,,design,agent,mistral-small-3.2-24b-instruct plain/direct
+9lJ4Y71S5FH2,behavior: keys,all,0.8217991436948653,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+ofVQV5Mv1Fi2,behavior: keys,all,0.9585387406097016,True,True,,test,agent,claude-opus-5.5 plain/direct
+S-4-M71c3CJ5,behavior: keys,all,0.9571793393912509,True,True,,test,agent,claude-opus-5.5 plain/direct
+vqGQl6g3D1ES,behavior: keys,all,0.8747565180932702,True,True,,test,agent,gpt-4o-mini plain/direct
+fN8V6Jd7XUAg,behavior: keys,all,0.854491517904349,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+-4UKcCjIGdD7,behavior: keys,all,0.9445287789752584,True,True,,design,agent,gpt-4o-mini plain/direct
+RU6ycVtOsWWr,behavior: keys,all,0.9319393815337893,True,True,,test,agent,gpt-5-nano plain/direct
+RwmMTx5RRqYz,behavior: keys,all,0.8532285441105176,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+f-GUuilRGN5J,behavior: keys,all,0.9283501872756816,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/direct
+bWKFWNuzlPwm,behavior: keys,all,0.9563787443808558,True,True,,test,agent,claude-opus-5.5 hidden/direct
+AoyQINtjpVDn,behavior: keys,all,0.20770726531038358,False,True,,test,human,human
+NV3qYe7NxuUl,behavior: keys,all,0.20035738674667705,False,True,,test,human,human
+vCorUrBKF5ct,behavior: keys,all,0.8524087062702094,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+K84muvWXwrMY,behavior: keys,all,0.9288759212317647,True,True,,design,agent,gpt-5-nano plain/direct
+r6Vqr9vAEtam,behavior: keys,all,0.8747565180932702,True,True,,test,agent,gpt-4o-mini hidden/direct
+G4CWJggy4sCQ,behavior: keys,all,0.2554630901183429,False,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+s5oHBZZTcJJp,behavior: keys,all,0.7059938431783243,True,True,,design,agent,gemini-2.5-flash-lite hidden/human
+82TspMTkCIRc,behavior: keys,all,0.9427258923288261,True,True,,test,agent,gpt-4o-mini hidden/direct
+01w-Ac6hcLL8,behavior: keys,all,0.9297301483880926,True,True,,test,agent,gpt-5-nano plain/direct
+-SGww7SJVtHl,behavior: keys,all,0.3665651901775665,False,True,,design,agent,claude-opus-5.5 hidden/human
+HbEwc_O9pDZA,behavior: keys,all,0.26851898990046486,False,True,,design,human,human
+s5FZvMoq7YfY,behavior: keys,all,0.8314348148555434,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/direct
+Muvzb0EXVCGo,behavior: keys,all,0.6819539291578068,True,True,,design,agent,gemini-2.5-flash-lite hidden/human
+aMSL-21eOHgp,behavior: keys,all,0.9456638313849558,True,True,,design,agent,gpt-4o-mini hidden/direct
+8Z3yKKmjARfv,behavior: keys,all,0.2252938041329504,False,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+lwWb2svbClL8,behavior: keys,all,0.22522631708998572,False,True,,test,agent,claude-opus-5.5 hidden/human
+hkelbZ1B3f_T,behavior: keys,all,0.3012957170589787,False,True,,design,agent,claude-sonnet-5.5 hidden/human
+HccBNptoyyjK,behavior: keys,all,0.9410628056171747,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+EsazA_QyT9Fl,behavior: keys,all,0.6861395055092736,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+5sPSDCPJ1Vla,behavior: keys,all,0.8524087062702094,True,True,,design,agent,qwen3-vl-8b-instruct plain/direct
+xBM7FIWWMyT-,behavior: keys,all,0.9584277876287823,True,True,,design,agent,claude-sonnet-5.5 hidden/direct
+bG96GiJy5Q6h,behavior: keys,all,0.3724744666290415,False,True,,test,agent,claude-sonnet-5.5 hidden/human
+jWCVHoPuwHCz,behavior: keys,all,0.9571793393912509,True,True,,test,agent,claude-opus-5.5 hidden/direct
+nX_c3vZjUslC,behavior: keys,all,0.4652678597398401,False,True,,test,agent,claude-opus-5.5 hidden/human
+olheshZvGnhK,behavior: keys,all,0.2190903011308959,False,True,,test,human,human
+dJkXiXCWB08x,behavior: keys,all,0.8693747603347891,True,True,,design,agent,gpt-4o-mini hidden/direct
+lvy7-24lP0al,behavior: keys,all,0.9504089114278451,True,True,,test,agent,gpt-4o-mini hidden/direct
+0mr3nROxntl5,behavior: keys,all,0.29516717452061025,False,True,,test,agent,gpt-4o-mini hidden/human
+9nOve97FCsTZ,behavior: keys,all,0.3122077590313018,False,True,,design,agent,gpt-4o-mini hidden/human
+rhgKmkgI3NnP,behavior: keys,all,0.4540702812810954,False,True,,test,agent,gpt-4o-mini hidden/human
+J9bSnXSoFTvZ,behavior: keys,all,0.47682627578339376,False,True,,test,agent,gpt-4o-mini hidden/human
+mxeO1ygzgfZe,behavior: keys,all,0.3405145170888903,False,True,,design,agent,gpt-4o-mini hidden/human
+7MSFW2e0qNAk,behavior: keys,all,0.9521873395873328,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+bhXuK1iMNTsd,behavior: keys,all,0.40179223358236404,False,True,,design,human,human
+OVAtmS5K-2FD,behavior: keys,all,0.8524087062702094,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/human
+XTfqLqz_u4qT,behavior: keys,all,0.25051665087282515,False,True,,design,agent,mistral-small-3.2-24b-instruct hidden/human
+T27SQqpXWurB,behavior: keys,all,0.3092465250367638,False,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+G1keZ-XJASiY,behavior: keys,all,0.9399341626428807,True,True,,test,agent,gpt-5-nano hidden/direct
+4oY6MZUqw8_-,behavior: keys,all,0.9457910935623447,True,True,,test,agent,gpt-5-nano hidden/direct
+bDJ46H_b4zmv,behavior: keys,all,0.9452127167065082,True,True,,design,agent,gpt-5-nano hidden/direct
+2PmomdsbkA8P,behavior: keys,all,0.9268644074835819,True,True,,design,agent,gpt-5-nano hidden/direct
+WJSZi8LyFUS-,behavior: keys,all,0.9363252458679124,True,True,,test,agent,gpt-5-nano hidden/direct
+18OgHiV1n1Gr,behavior: keys,all,0.679013291415593,True,True,,design,agent,gpt-5-nano hidden/human
+XMXRqAksRQJs,behavior: keys,all,0.8524087062702094,True,True,,design,agent,qwen3-vl-8b-instruct hidden/direct
+ilLnBsdw4L8u,behavior: keys,all,0.8524087062702094,True,True,,design,agent,qwen3-vl-8b-instruct hidden/direct
+iip_Pbyij8W7,behavior: keys,all,0.6681896635260824,True,True,,design,agent,gpt-5-nano hidden/human
+_3Yb0ynVgX_s,behavior: keys,all,0.6599115880800267,True,True,,test,agent,gpt-5-nano hidden/human
+uDsCY6yEYx5N,behavior: keys,all,0.8524087062702094,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
+sp9DBlCbLFe1,behavior: keys,all,0.8524087062702094,True,True,,test,agent,gpt-5-nano hidden/human
+UiRb5rOFzPan,behavior: keys,all,0.8524087062702094,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
+rD0s6P0K_WJA,behavior: keys,all,0.6502341571471046,True,True,,test,agent,gpt-5-nano hidden/human
+4PCYyV4t8bIY,behavior: keys,all,0.959014358189787,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+knt1YsLrOj2Y,behavior: keys,all,0.2898585381578204,False,True,,design,agent,claude-sonnet-5.5 hidden/human
+x7B-5Ce_U4kt,behavior: keys,all,0.9615553204169636,True,True,,test,bot,bot plain/direct
+NdKckC72gwQ8,behavior: keys,all,0.9483939361215302,True,True,,test,bot,bot plain/direct
+zAtl4TlChTP3,behavior: keys,all,0.9615553204169636,True,True,,test,bot,bot plain/direct
+7Ep19SRaLRBz,behavior: keys,all,0.9615553204169636,True,True,,test,bot,bot plain/direct
+JN9uhH84w-K4,behavior: keys,all,0.9483939361215302,True,True,,test,bot,bot plain/direct
+ZajjTViiU-OS,behavior: keys,all,0.9615553204169636,True,True,,test,bot,bot hidden/direct
+v7xQJHuDe5BH,behavior: keys,all,0.9615553204169636,True,True,,test,bot,bot hidden/direct
+d3viCbN6IHll,behavior: keys,all,0.2595791427353392,False,True,,test,bot,bot hidden/human
+FCPmKITFofaN,behavior: keys,all,0.1801218804373148,False,True,,test,bot,bot hidden/human
+2vesPJr2v_2i,behavior: keys,all,0.3039713797653657,False,True,,test,bot,bot hidden/human
+B8Ojbzjil4YH,behavior: keys,all,0.23485053201709916,False,True,,test,bot,bot hidden/human
+fsgNzlLGU_Tc,behavior: keys,all,0.9615553204169636,True,True,,test,bot,bot hidden/direct
+r2LO4K2nGZFE,behavior: keys,all,0.9615553204169636,True,True,,test,bot,bot hidden/direct
+hS1iSsYRpTfl,behavior: keys,all,0.9615553204169636,True,True,,test,bot,bot hidden/direct
+2ClAcNGEN-hi,behavior: keys,all,0.20614846603950504,False,True,,test,bot,bot hidden/human
+FWBFJi0uvpiQ,behavior: rhythm,test,0.04109689476673899,False,True,,test,human,human
+xARXaEwzhOQi,behavior: rhythm,test,0.9195593383495808,True,True,,test,agent,claude-haiku-5.5 plain/direct
+tcE30COjkxE5,behavior: rhythm,test,0.933414261498845,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+dEcjrIrxrpq7,behavior: rhythm,test,0.9099045480484108,True,True,,test,agent,claude-haiku-5.5 plain/direct
+BxGt88vd1tyj,behavior: rhythm,test,0.9153130190941144,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+wlrox_B_6aeJ,behavior: rhythm,test,0.8747774095240386,True,True,,test,agent,claude-opus-5.5 plain/direct
+oYXCKdipJb-X,behavior: rhythm,test,0.913914626018504,True,True,,test,agent,claude-haiku-5.5 plain/direct
+8nCjW7ftVyR5,behavior: rhythm,test,0.9322027260165212,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+uuZAJX0oy1JW,behavior: rhythm,test,0.8855083140363037,True,True,,test,agent,claude-opus-5.5 hidden/direct
+yNINH6KoCS2L,behavior: rhythm,test,0.8465651595584462,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+fqM-nTar47KV,behavior: rhythm,test,0.8344625937782421,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+AVHcXzParOmD,behavior: rhythm,test,0.8567309817984241,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+wF2McCjKdsc-,behavior: rhythm,test,0.8467860611869967,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+_MpdDM2J84pR,behavior: rhythm,test,0.41143056201468636,False,True,,test,agent,claude-opus-5.5 hidden/human
+JnfZqU_upfMS,behavior: rhythm,test,0.499813260860992,False,True,,test,agent,claude-haiku-5.5 hidden/human
+ZpDJxRYPg7cA,behavior: rhythm,test,0.5514002524645063,True,True,,test,agent,claude-haiku-5.5 hidden/human
+14NE-exAoQMp,behavior: rhythm,test,0.49719213701374115,False,True,,test,agent,claude-sonnet-5.5 hidden/human
+9gsRbf8JJ9RA,behavior: rhythm,test,0.42466744377108095,False,True,,test,agent,claude-sonnet-5.5 hidden/human
+WovKjIsY_lyR,behavior: rhythm,test,0.9460238121390854,True,True,,test,agent,gpt-4o-mini plain/direct
+0vJ1vcZncV8x,behavior: rhythm,test,0.8337522643049364,True,True,,test,agent,gpt-4o-mini plain/direct
+Gjs3aCGHlg2H,behavior: rhythm,test,0.9431209312441761,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+DhrDgLURKsRD,behavior: rhythm,test,0.8897189359190794,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+igudALoinOAu,behavior: rhythm,test,0.9441282517134859,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+K5Mi_L8QAFF6,behavior: rhythm,test,0.8416364319656069,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+19FQqOW6r429,behavior: rhythm,test,0.9018502040945837,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+r1y2QT1dWRG-,behavior: rhythm,test,0.9590185717323223,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+aBPokHwVDEy9,behavior: rhythm,test,0.5368745682106462,True,True,,test,agent,claude-haiku-5.5 hidden/human
+gS3Jqpv3qCF1,behavior: rhythm,test,0.8899866545998708,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+7m13tfk7P2Ge,behavior: rhythm,test,0.8927593975580976,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+fBHQljwxUvoC,behavior: rhythm,test,0.8829317741856753,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+6r9mwh1ESfHE,behavior: rhythm,test,0.8844917008619729,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+fCKTGxHE7FH4,behavior: rhythm,test,0.8764814977345353,True,True,,test,agent,gpt-5-nano plain/direct
+Gc23FFl9U12q,behavior: rhythm,test,0.8575412732979544,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+J8VB3QtfjOmd,behavior: rhythm,test,0.9007546662247997,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+9lJ4Y71S5FH2,behavior: rhythm,test,0.8442914579926625,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+ofVQV5Mv1Fi2,behavior: rhythm,test,0.888401987555059,True,True,,test,agent,claude-opus-5.5 plain/direct
+S-4-M71c3CJ5,behavior: rhythm,test,0.8924084519063862,True,True,,test,agent,claude-opus-5.5 plain/direct
+vqGQl6g3D1ES,behavior: rhythm,test,0.9287630088421253,True,True,,test,agent,gpt-4o-mini plain/direct
+fN8V6Jd7XUAg,behavior: rhythm,test,0.7580236410038373,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+RU6ycVtOsWWr,behavior: rhythm,test,0.8953552553528116,True,True,,test,agent,gpt-5-nano plain/direct
+RwmMTx5RRqYz,behavior: rhythm,test,0.8387891890040919,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+bWKFWNuzlPwm,behavior: rhythm,test,0.8859944574146296,True,True,,test,agent,claude-opus-5.5 hidden/direct
+AoyQINtjpVDn,behavior: rhythm,test,0.017767832891711532,False,True,,test,human,human
+NV3qYe7NxuUl,behavior: rhythm,test,0.4418884048571071,False,True,,test,human,human
+vCorUrBKF5ct,behavior: rhythm,test,0.8256480693699735,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+r6Vqr9vAEtam,behavior: rhythm,test,0.9474892798310223,True,True,,test,agent,gpt-4o-mini hidden/direct
+G4CWJggy4sCQ,behavior: rhythm,test,0.513621447097313,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+82TspMTkCIRc,behavior: rhythm,test,0.9288256050896996,True,True,,test,agent,gpt-4o-mini hidden/direct
+01w-Ac6hcLL8,behavior: rhythm,test,0.894940799857663,True,True,,test,agent,gpt-5-nano plain/direct
+8Z3yKKmjARfv,behavior: rhythm,test,0.6418739089282689,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+lwWb2svbClL8,behavior: rhythm,test,0.5932364137116426,True,True,,test,agent,claude-opus-5.5 hidden/human
+HccBNptoyyjK,behavior: rhythm,test,0.8811934068978745,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+EsazA_QyT9Fl,behavior: rhythm,test,0.7694855320391367,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+bG96GiJy5Q6h,behavior: rhythm,test,0.4272236274414902,False,True,,test,agent,claude-sonnet-5.5 hidden/human
+jWCVHoPuwHCz,behavior: rhythm,test,0.883331280078439,True,True,,test,agent,claude-opus-5.5 hidden/direct
+nX_c3vZjUslC,behavior: rhythm,test,0.3572550726708402,False,True,,test,agent,claude-opus-5.5 hidden/human
+olheshZvGnhK,behavior: rhythm,test,0.21168159255707092,False,True,,test,human,human
+lvy7-24lP0al,behavior: rhythm,test,0.9098374139648224,True,True,,test,agent,gpt-4o-mini hidden/direct
+0mr3nROxntl5,behavior: rhythm,test,0.6240602574516364,True,True,,test,agent,gpt-4o-mini hidden/human
+rhgKmkgI3NnP,behavior: rhythm,test,0.7596668609899516,True,True,,test,agent,gpt-4o-mini hidden/human
+J9bSnXSoFTvZ,behavior: rhythm,test,0.5540505501798335,True,True,,test,agent,gpt-4o-mini hidden/human
+7MSFW2e0qNAk,behavior: rhythm,test,0.8731611916997256,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+T27SQqpXWurB,behavior: rhythm,test,0.5232257461627866,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+G1keZ-XJASiY,behavior: rhythm,test,0.8956814323093069,True,True,,test,agent,gpt-5-nano hidden/direct
+4oY6MZUqw8_-,behavior: rhythm,test,0.8661120353745362,True,True,,test,agent,gpt-5-nano hidden/direct
+WJSZi8LyFUS-,behavior: rhythm,test,0.8752341867349396,True,True,,test,agent,gpt-5-nano hidden/direct
+_3Yb0ynVgX_s,behavior: rhythm,test,0.8527009046458643,True,True,,test,agent,gpt-5-nano hidden/human
+uDsCY6yEYx5N,behavior: rhythm,test,0.9441030233406233,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
+sp9DBlCbLFe1,behavior: rhythm,test,0.8986629449352801,True,True,,test,agent,gpt-5-nano hidden/human
+UiRb5rOFzPan,behavior: rhythm,test,0.9474975519310205,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
+rD0s6P0K_WJA,behavior: rhythm,test,0.8427023132469036,True,True,,test,agent,gpt-5-nano hidden/human
+4PCYyV4t8bIY,behavior: rhythm,test,0.861334491827367,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+x7B-5Ce_U4kt,behavior: rhythm,test,0.35348749967156584,False,True,,test,bot,bot plain/direct
+NdKckC72gwQ8,behavior: rhythm,test,0.4724910181586781,False,True,,test,bot,bot plain/direct
+zAtl4TlChTP3,behavior: rhythm,test,0.3730361582107888,False,True,,test,bot,bot plain/direct
+7Ep19SRaLRBz,behavior: rhythm,test,0.3687009621744528,False,True,,test,bot,bot plain/direct
+JN9uhH84w-K4,behavior: rhythm,test,0.4290286632646797,False,True,,test,bot,bot plain/direct
+ZajjTViiU-OS,behavior: rhythm,test,0.3664122840924997,False,True,,test,bot,bot hidden/direct
+v7xQJHuDe5BH,behavior: rhythm,test,0.3818167129456582,False,True,,test,bot,bot hidden/direct
+d3viCbN6IHll,behavior: rhythm,test,0.38556070319074753,False,True,,test,bot,bot hidden/human
+FCPmKITFofaN,behavior: rhythm,test,0.3621166708354988,False,True,,test,bot,bot hidden/human
+2vesPJr2v_2i,behavior: rhythm,test,0.3575001716359628,False,True,,test,bot,bot hidden/human
+B8Ojbzjil4YH,behavior: rhythm,test,0.3789557508134057,False,True,,test,bot,bot hidden/human
+fsgNzlLGU_Tc,behavior: rhythm,test,0.3762702802496054,False,True,,test,bot,bot hidden/direct
+r2LO4K2nGZFE,behavior: rhythm,test,0.3820958801918346,False,True,,test,bot,bot hidden/direct
+hS1iSsYRpTfl,behavior: rhythm,test,0.39568768331314397,False,True,,test,bot,bot hidden/direct
+2ClAcNGEN-hi,behavior: rhythm,test,0.37500631249759014,False,True,,test,bot,bot hidden/human
+FWBFJi0uvpiQ,behavior: rhythm,all,0.02635220702752065,False,True,,test,human,human
+0FlKt5fs715H,behavior: rhythm,all,0.07476531629428997,False,True,,design,human,human
+Wa-OA-rZMz34,behavior: rhythm,all,0.1455489146437648,False,True,,design,human,human
+gdj9m1Hdz9EP,behavior: rhythm,all,0.9246812978827598,True,True,,design,agent,claude-sonnet-5.5 plain/direct
+xARXaEwzhOQi,behavior: rhythm,all,0.9632496142571393,True,True,,test,agent,claude-haiku-5.5 plain/direct
+tcE30COjkxE5,behavior: rhythm,all,0.9702864883462529,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+znpgVnNwqxm5,behavior: rhythm,all,0.9471934576755943,True,True,,design,agent,claude-opus-5.5 plain/direct
+dEcjrIrxrpq7,behavior: rhythm,all,0.9566301297220444,True,True,,test,agent,claude-haiku-5.5 plain/direct
+2etN2xx-bUek,behavior: rhythm,all,0.968112810586297,True,True,,design,agent,claude-haiku-5.5 hidden/direct
+2PAlzE8xCVM7,behavior: rhythm,all,0.9293188440761205,True,True,,design,agent,claude-opus-5.5 plain/direct
+m1xYCiG_54QS,behavior: rhythm,all,0.9616061014383019,True,True,,design,agent,claude-haiku-5.5 plain/direct
+BxGt88vd1tyj,behavior: rhythm,all,0.9612027654625608,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+wlrox_B_6aeJ,behavior: rhythm,all,0.935410536790808,True,True,,test,agent,claude-opus-5.5 plain/direct
+oYXCKdipJb-X,behavior: rhythm,all,0.9591950305823066,True,True,,test,agent,claude-haiku-5.5 plain/direct
+TFsBnUAIAxVl,behavior: rhythm,all,0.9124954416932662,True,True,,design,agent,claude-opus-5.5 hidden/direct
+8nCjW7ftVyR5,behavior: rhythm,all,0.9692779566273753,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+A1l9Gx636ODi,behavior: rhythm,all,0.9645433776366436,True,True,,design,agent,claude-haiku-5.5 plain/direct
+uuZAJX0oy1JW,behavior: rhythm,all,0.9416589163353113,True,True,,test,agent,claude-opus-5.5 hidden/direct
+3XM7wb5ZyDtJ,behavior: rhythm,all,0.95675238587864,True,True,,design,agent,claude-haiku-5.5 hidden/direct
+yNINH6KoCS2L,behavior: rhythm,all,0.9108586660175276,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+B7PBwpuCYwhf,behavior: rhythm,all,0.9366601665469126,True,True,,design,agent,claude-opus-5.5 hidden/direct
+fqM-nTar47KV,behavior: rhythm,all,0.9036362446600957,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+AVHcXzParOmD,behavior: rhythm,all,0.9209750842044744,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+LAfmWeDiz_wW,behavior: rhythm,all,0.40676767423075844,False,True,,design,agent,claude-opus-5.5 hidden/human
+BVkQtJuI414J,behavior: rhythm,all,0.9227311561482313,True,True,,design,agent,claude-sonnet-5.5 hidden/direct
+wF2McCjKdsc-,behavior: rhythm,all,0.9124521903738121,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+_MpdDM2J84pR,behavior: rhythm,all,0.35633868908157357,False,True,,test,agent,claude-opus-5.5 hidden/human
+JnfZqU_upfMS,behavior: rhythm,all,0.4712635436650802,False,True,,test,agent,claude-haiku-5.5 hidden/human
+ZpDJxRYPg7cA,behavior: rhythm,all,0.5436815659735722,True,True,,test,agent,claude-haiku-5.5 hidden/human
+c293rs72zn81,behavior: rhythm,all,0.45019921032300153,False,True,,design,agent,claude-haiku-5.5 hidden/human
+14NE-exAoQMp,behavior: rhythm,all,0.4796859928775142,False,True,,test,agent,claude-sonnet-5.5 hidden/human
+9gsRbf8JJ9RA,behavior: rhythm,all,0.3768289417901287,False,True,,test,agent,claude-sonnet-5.5 hidden/human
+WovKjIsY_lyR,behavior: rhythm,all,0.9781192166492318,True,True,,test,agent,gpt-4o-mini plain/direct
+0vJ1vcZncV8x,behavior: rhythm,all,0.9099206253466764,True,True,,test,agent,gpt-4o-mini plain/direct
+Gjs3aCGHlg2H,behavior: rhythm,all,0.9772085836997964,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+nVQLd5XOJ7f9,behavior: rhythm,all,0.9743667146397164,True,True,,design,agent,gpt-4o-mini plain/direct
+DhrDgLURKsRD,behavior: rhythm,all,0.9493428617879176,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+P_IzxV3vIdAZ,behavior: rhythm,all,0.960697901875686,True,True,,design,agent,gpt-5-nano plain/direct
+igudALoinOAu,behavior: rhythm,all,0.9775367766080268,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+N-YR1bjrl-vY,behavior: rhythm,all,0.969234985037502,True,True,,design,agent,mistral-small-3.2-24b-instruct plain/direct
+K5Mi_L8QAFF6,behavior: rhythm,all,0.9161148786719396,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+19FQqOW6r429,behavior: rhythm,all,0.9553925167252874,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+KR8vikP4LvdX,behavior: rhythm,all,0.9600136419575132,True,True,,design,agent,gemini-2.5-flash-lite plain/direct
+VhbsrtmvK0Jz,behavior: rhythm,all,0.9510128523147691,True,True,,design,agent,qwen3-vl-8b-instruct plain/direct
+r1y2QT1dWRG-,behavior: rhythm,all,0.9841880940204387,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+aBPokHwVDEy9,behavior: rhythm,all,0.5348677559888205,True,True,,test,agent,claude-haiku-5.5 hidden/human
+QyapeFJsIBW8,behavior: rhythm,all,0.6592678860218999,True,True,,design,agent,claude-haiku-5.5 hidden/human
+bF2mXDxIP0iA,behavior: rhythm,all,0.9745873429960455,True,True,,design,agent,gemini-2.5-flash-lite plain/direct
+gS3Jqpv3qCF1,behavior: rhythm,all,0.9500406220827878,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+7m13tfk7P2Ge,behavior: rhythm,all,0.9507083703588871,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+xYt-qP11RKw8,behavior: rhythm,all,0.932008715113277,True,True,,design,agent,gemini-2.5-flash-lite hidden/direct
+vpc2_XzgZ0_k,behavior: rhythm,all,0.9194643239187051,True,True,,design,agent,gemini-2.5-flash-lite hidden/direct
+fBHQljwxUvoC,behavior: rhythm,all,0.9446036711268163,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+6r9mwh1ESfHE,behavior: rhythm,all,0.9464996963183261,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+fCKTGxHE7FH4,behavior: rhythm,all,0.9441187728929338,True,True,,test,agent,gpt-5-nano plain/direct
+Gc23FFl9U12q,behavior: rhythm,all,0.9213191461900408,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+J8VB3QtfjOmd,behavior: rhythm,all,0.9471664343583451,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+OVnTEFx4Str5,behavior: rhythm,all,0.8909733256630548,True,True,,design,agent,claude-sonnet-5.5 plain/direct
+LS0AqPq3io-O,behavior: rhythm,all,0.9431877576937897,True,True,,design,agent,mistral-small-3.2-24b-instruct plain/direct
+9lJ4Y71S5FH2,behavior: rhythm,all,0.9187557036461762,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+ofVQV5Mv1Fi2,behavior: rhythm,all,0.9443970783936644,True,True,,test,agent,claude-opus-5.5 plain/direct
+S-4-M71c3CJ5,behavior: rhythm,all,0.9465210657912536,True,True,,test,agent,claude-opus-5.5 plain/direct
+vqGQl6g3D1ES,behavior: rhythm,all,0.9686663912360534,True,True,,test,agent,gpt-4o-mini plain/direct
+fN8V6Jd7XUAg,behavior: rhythm,all,0.8553757941945919,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+-4UKcCjIGdD7,behavior: rhythm,all,0.94120872520891,True,True,,design,agent,gpt-4o-mini plain/direct
+RU6ycVtOsWWr,behavior: rhythm,all,0.9544057346065192,True,True,,test,agent,gpt-5-nano plain/direct
+RwmMTx5RRqYz,behavior: rhythm,all,0.9147217871924365,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+f-GUuilRGN5J,behavior: rhythm,all,0.9591982776958378,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/direct
+bWKFWNuzlPwm,behavior: rhythm,all,0.9421928910635762,True,True,,test,agent,claude-opus-5.5 hidden/direct
+AoyQINtjpVDn,behavior: rhythm,all,0.0068588400609045745,False,True,,test,human,human
+NV3qYe7NxuUl,behavior: rhythm,all,0.4755850713590166,False,True,,test,human,human
+vCorUrBKF5ct,behavior: rhythm,all,0.8742814244845412,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+K84muvWXwrMY,behavior: rhythm,all,0.9567911111694452,True,True,,design,agent,gpt-5-nano plain/direct
+r6Vqr9vAEtam,behavior: rhythm,all,0.9778622656055181,True,True,,test,agent,gpt-4o-mini hidden/direct
+G4CWJggy4sCQ,behavior: rhythm,all,0.582347259151764,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+s5oHBZZTcJJp,behavior: rhythm,all,0.8659002447265418,True,True,,design,agent,gemini-2.5-flash-lite hidden/human
+82TspMTkCIRc,behavior: rhythm,all,0.9672955844280968,True,True,,test,agent,gpt-4o-mini hidden/direct
+01w-Ac6hcLL8,behavior: rhythm,all,0.953979521894979,True,True,,test,agent,gpt-5-nano plain/direct
+-SGww7SJVtHl,behavior: rhythm,all,0.40883035099689324,False,True,,design,agent,claude-opus-5.5 hidden/human
+HbEwc_O9pDZA,behavior: rhythm,all,0.26400802584774713,False,True,,design,human,human
+s5FZvMoq7YfY,behavior: rhythm,all,0.9043967014084557,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/direct
+Muvzb0EXVCGo,behavior: rhythm,all,0.8120738191682717,True,True,,design,agent,gemini-2.5-flash-lite hidden/human
+aMSL-21eOHgp,behavior: rhythm,all,0.9487888111898849,True,True,,design,agent,gpt-4o-mini hidden/direct
+8Z3yKKmjARfv,behavior: rhythm,all,0.6989588977176279,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+lwWb2svbClL8,behavior: rhythm,all,0.6219878467365152,True,True,,test,agent,claude-opus-5.5 hidden/human
+hkelbZ1B3f_T,behavior: rhythm,all,0.43863772010389834,False,True,,design,agent,claude-sonnet-5.5 hidden/human
+HccBNptoyyjK,behavior: rhythm,all,0.9460565575587581,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+EsazA_QyT9Fl,behavior: rhythm,all,0.8168725922417945,True,True,,test,agent,gemini-2.5-flash-lite hidden/human
+5sPSDCPJ1Vla,behavior: rhythm,all,0.9759514447669801,True,True,,design,agent,qwen3-vl-8b-instruct plain/direct
+xBM7FIWWMyT-,behavior: rhythm,all,0.9252429419848607,True,True,,design,agent,claude-sonnet-5.5 hidden/direct
+bG96GiJy5Q6h,behavior: rhythm,all,0.40465823553043456,False,True,,test,agent,claude-sonnet-5.5 hidden/human
+jWCVHoPuwHCz,behavior: rhythm,all,0.9400967529198796,True,True,,test,agent,claude-opus-5.5 hidden/direct
+nX_c3vZjUslC,behavior: rhythm,all,0.3281786070133878,False,True,,test,agent,claude-opus-5.5 hidden/human
+olheshZvGnhK,behavior: rhythm,all,0.2155514323593949,False,True,,test,human,human
+dJkXiXCWB08x,behavior: rhythm,all,0.9703654178749399,True,True,,design,agent,gpt-4o-mini hidden/direct
+lvy7-24lP0al,behavior: rhythm,all,0.9549952608848377,True,True,,test,agent,gpt-4o-mini hidden/direct
+0mr3nROxntl5,behavior: rhythm,all,0.6207684824117395,True,True,,test,agent,gpt-4o-mini hidden/human
+9nOve97FCsTZ,behavior: rhythm,all,0.31560674199519484,False,True,,design,agent,gpt-4o-mini hidden/human
+rhgKmkgI3NnP,behavior: rhythm,all,0.7920071589020965,True,True,,test,agent,gpt-4o-mini hidden/human
+J9bSnXSoFTvZ,behavior: rhythm,all,0.6371900837047068,True,True,,test,agent,gpt-4o-mini hidden/human
+mxeO1ygzgfZe,behavior: rhythm,all,0.45502072605365546,False,True,,design,agent,gpt-4o-mini hidden/human
+7MSFW2e0qNAk,behavior: rhythm,all,0.9362206909038875,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+bhXuK1iMNTsd,behavior: rhythm,all,0.08756259502437422,False,True,,design,human,human
+OVAtmS5K-2FD,behavior: rhythm,all,0.9116966758753512,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/human
+XTfqLqz_u4qT,behavior: rhythm,all,0.6005944321367795,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/human
+T27SQqpXWurB,behavior: rhythm,all,0.5742258790456678,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+G1keZ-XJASiY,behavior: rhythm,all,0.954329724150673,True,True,,test,agent,gpt-5-nano hidden/direct
+4oY6MZUqw8_-,behavior: rhythm,all,0.9388664201055197,True,True,,test,agent,gpt-5-nano hidden/direct
+bDJ46H_b4zmv,behavior: rhythm,all,0.9798561075124153,True,True,,design,agent,gpt-5-nano hidden/direct
+2PmomdsbkA8P,behavior: rhythm,all,0.9756714994062958,True,True,,design,agent,gpt-5-nano hidden/direct
+WJSZi8LyFUS-,behavior: rhythm,all,0.9437568392910618,True,True,,test,agent,gpt-5-nano hidden/direct
+18OgHiV1n1Gr,behavior: rhythm,all,0.9586975234589608,True,True,,design,agent,gpt-5-nano hidden/human
+XMXRqAksRQJs,behavior: rhythm,all,0.9773216512393973,True,True,,design,agent,qwen3-vl-8b-instruct hidden/direct
+ilLnBsdw4L8u,behavior: rhythm,all,0.9843439149960117,True,True,,design,agent,qwen3-vl-8b-instruct hidden/direct
+iip_Pbyij8W7,behavior: rhythm,all,0.930685686908946,True,True,,design,agent,gpt-5-nano hidden/human
+_3Yb0ynVgX_s,behavior: rhythm,all,0.9249477006718486,True,True,,test,agent,gpt-5-nano hidden/human
+uDsCY6yEYx5N,behavior: rhythm,all,0.9762276849993643,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
+sp9DBlCbLFe1,behavior: rhythm,all,0.952602184733441,True,True,,test,agent,gpt-5-nano hidden/human
+UiRb5rOFzPan,behavior: rhythm,all,0.9787835242192263,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
+rD0s6P0K_WJA,behavior: rhythm,all,0.9132627291862074,True,True,,test,agent,gpt-5-nano hidden/human
+4PCYyV4t8bIY,behavior: rhythm,all,0.9238425822600665,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+knt1YsLrOj2Y,behavior: rhythm,all,0.2977576157789402,False,True,,design,agent,claude-sonnet-5.5 hidden/human
+x7B-5Ce_U4kt,behavior: rhythm,all,0.22331310876314267,False,True,,test,bot,bot plain/direct
+NdKckC72gwQ8,behavior: rhythm,all,0.3964085288433356,False,True,,test,bot,bot plain/direct
+zAtl4TlChTP3,behavior: rhythm,all,0.24258348637990526,False,True,,test,bot,bot plain/direct
+7Ep19SRaLRBz,behavior: rhythm,all,0.2381193974692906,False,True,,test,bot,bot plain/direct
+JN9uhH84w-K4,behavior: rhythm,all,0.325614412989419,False,True,,test,bot,bot plain/direct
+ZajjTViiU-OS,behavior: rhythm,all,0.23574048569231623,False,True,,test,bot,bot hidden/direct
+v7xQJHuDe5BH,behavior: rhythm,all,0.2503321853014218,False,True,,test,bot,bot hidden/direct
+d3viCbN6IHll,behavior: rhythm,all,0.2300511495330366,False,True,,test,bot,bot hidden/human
+FCPmKITFofaN,behavior: rhythm,all,0.2110905051247592,False,True,,test,bot,bot hidden/human
+2vesPJr2v_2i,behavior: rhythm,all,0.20763230871313829,False,True,,test,bot,bot hidden/human
+B8Ojbzjil4YH,behavior: rhythm,all,0.2245397852038357,False,True,,test,bot,bot hidden/human
+fsgNzlLGU_Tc,behavior: rhythm,all,0.2447401139415153,False,True,,test,bot,bot hidden/direct
+r2LO4K2nGZFE,behavior: rhythm,all,0.2491262565359375,False,True,,test,bot,bot hidden/direct
+hS1iSsYRpTfl,behavior: rhythm,all,0.2615320657926662,False,True,,test,bot,bot hidden/direct
+2ClAcNGEN-hi,behavior: rhythm,all,0.22106610921140663,False,True,,test,bot,bot hidden/human
+FWBFJi0uvpiQ,behavior: scroll,test,0.30596494590005635,False,True,,test,human,human
+xARXaEwzhOQi,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,claude-haiku-5.5 plain/direct
+tcE30COjkxE5,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+dEcjrIrxrpq7,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,claude-haiku-5.5 plain/direct
+BxGt88vd1tyj,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+wlrox_B_6aeJ,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,claude-opus-5.5 plain/direct
+oYXCKdipJb-X,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,claude-haiku-5.5 plain/direct
+8nCjW7ftVyR5,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+uuZAJX0oy1JW,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,claude-opus-5.5 hidden/direct
+yNINH6KoCS2L,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+fqM-nTar47KV,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+AVHcXzParOmD,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+wF2McCjKdsc-,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+_MpdDM2J84pR,behavior: scroll,test,0.4216267291892606,False,True,,test,agent,claude-opus-5.5 hidden/human
+JnfZqU_upfMS,behavior: scroll,test,0.4216267291892606,False,True,,test,agent,claude-haiku-5.5 hidden/human
+ZpDJxRYPg7cA,behavior: scroll,test,0.3636716384791035,False,True,,test,agent,claude-haiku-5.5 hidden/human
+14NE-exAoQMp,behavior: scroll,test,0.40632142771282287,False,True,,test,agent,claude-sonnet-5.5 hidden/human
+9gsRbf8JJ9RA,behavior: scroll,test,0.40198032910429293,False,True,,test,agent,claude-sonnet-5.5 hidden/human
+WovKjIsY_lyR,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,gpt-4o-mini plain/direct
+0vJ1vcZncV8x,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,gpt-4o-mini plain/direct
+Gjs3aCGHlg2H,behavior: scroll,test,0.562607421932933,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+DhrDgLURKsRD,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+igudALoinOAu,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+K5Mi_L8QAFF6,behavior: scroll,test,0.7260093962826852,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+19FQqOW6r429,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+r1y2QT1dWRG-,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+aBPokHwVDEy9,behavior: scroll,test,0.3471543376906998,False,True,,test,agent,claude-haiku-5.5 hidden/human
+gS3Jqpv3qCF1,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+7m13tfk7P2Ge,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+fBHQljwxUvoC,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+6r9mwh1ESfHE,behavior: scroll,test,0.77297878123639,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+fCKTGxHE7FH4,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,gpt-5-nano plain/direct
+Gc23FFl9U12q,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+J8VB3QtfjOmd,behavior: scroll,test,0.2923601026347287,False,True,,test,agent,gemini-2.5-flash-lite hidden/human
+9lJ4Y71S5FH2,behavior: scroll,test,0.7567739223912134,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+ofVQV5Mv1Fi2,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,claude-opus-5.5 plain/direct
+S-4-M71c3CJ5,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,claude-opus-5.5 plain/direct
+vqGQl6g3D1ES,behavior: scroll,test,0.7328017475445897,True,True,,test,agent,gpt-4o-mini plain/direct
+fN8V6Jd7XUAg,behavior: scroll,test,0.7328017475445897,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+RU6ycVtOsWWr,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,gpt-5-nano plain/direct
+RwmMTx5RRqYz,behavior: scroll,test,0.7509201821319779,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+bWKFWNuzlPwm,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,claude-opus-5.5 hidden/direct
+AoyQINtjpVDn,behavior: scroll,test,0.30695018276381747,False,True,,test,human,human
+NV3qYe7NxuUl,behavior: scroll,test,0.31815429389477234,False,True,,test,human,human
+vCorUrBKF5ct,behavior: scroll,test,0.3636716384791035,False,True,,test,agent,gemini-2.5-flash-lite hidden/human
+r6Vqr9vAEtam,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,gpt-4o-mini hidden/direct
+G4CWJggy4sCQ,behavior: scroll,test,0.30826657633480326,False,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+82TspMTkCIRc,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,gpt-4o-mini hidden/direct
+01w-Ac6hcLL8,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,gpt-5-nano plain/direct
+8Z3yKKmjARfv,behavior: scroll,test,0.40632142771282287,False,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+lwWb2svbClL8,behavior: scroll,test,0.3636716384791035,False,True,,test,agent,claude-opus-5.5 hidden/human
+HccBNptoyyjK,behavior: scroll,test,0.7567739223912134,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+EsazA_QyT9Fl,behavior: scroll,test,0.3636716384791035,False,True,,test,agent,gemini-2.5-flash-lite hidden/human
+bG96GiJy5Q6h,behavior: scroll,test,0.35868050410014557,False,True,,test,agent,claude-sonnet-5.5 hidden/human
+jWCVHoPuwHCz,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,claude-opus-5.5 hidden/direct
+nX_c3vZjUslC,behavior: scroll,test,0.33299596179398355,False,True,,test,agent,claude-opus-5.5 hidden/human
+olheshZvGnhK,behavior: scroll,test,0.7989974571046683,True,True,,test,human,human
+lvy7-24lP0al,behavior: scroll,test,0.6941516283421401,True,True,,test,agent,gpt-4o-mini hidden/direct
+0mr3nROxntl5,behavior: scroll,test,0.3636716384791035,False,True,,test,agent,gpt-4o-mini hidden/human
+rhgKmkgI3NnP,behavior: scroll,test,0.33682885064889206,False,True,,test,agent,gpt-4o-mini hidden/human
+J9bSnXSoFTvZ,behavior: scroll,test,0.562607421932933,True,True,,test,agent,gpt-4o-mini hidden/human
+7MSFW2e0qNAk,behavior: scroll,test,0.7073804637519026,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+T27SQqpXWurB,behavior: scroll,test,0.31231740221747933,False,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+G1keZ-XJASiY,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,gpt-5-nano hidden/direct
+4oY6MZUqw8_-,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,gpt-5-nano hidden/direct
+WJSZi8LyFUS-,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,gpt-5-nano hidden/direct
+_3Yb0ynVgX_s,behavior: scroll,test,0.3176913725822039,False,True,,test,agent,gpt-5-nano hidden/human
+uDsCY6yEYx5N,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
+sp9DBlCbLFe1,behavior: scroll,test,0.38666252766495535,False,True,,test,agent,gpt-5-nano hidden/human
+UiRb5rOFzPan,behavior: scroll,test,0.7177181618520047,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
+rD0s6P0K_WJA,behavior: scroll,test,0.36858284527431684,False,True,,test,agent,gpt-5-nano hidden/human
+4PCYyV4t8bIY,behavior: scroll,test,0.8001849933437557,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+x7B-5Ce_U4kt,behavior: scroll,test,0.8001849933437557,True,True,,test,bot,bot plain/direct
+NdKckC72gwQ8,behavior: scroll,test,0.8001849933437557,True,True,,test,bot,bot plain/direct
+zAtl4TlChTP3,behavior: scroll,test,0.8001849933437557,True,True,,test,bot,bot plain/direct
+7Ep19SRaLRBz,behavior: scroll,test,0.8001849933437557,True,True,,test,bot,bot plain/direct
+JN9uhH84w-K4,behavior: scroll,test,0.8001849933437557,True,True,,test,bot,bot plain/direct
+ZajjTViiU-OS,behavior: scroll,test,0.8001849933437557,True,True,,test,bot,bot hidden/direct
+v7xQJHuDe5BH,behavior: scroll,test,0.8001849933437557,True,True,,test,bot,bot hidden/direct
+d3viCbN6IHll,behavior: scroll,test,0.4370840991114449,False,True,,test,bot,bot hidden/human
+FCPmKITFofaN,behavior: scroll,test,0.4135031888525254,False,True,,test,bot,bot hidden/human
+2vesPJr2v_2i,behavior: scroll,test,0.4135031888525254,False,True,,test,bot,bot hidden/human
+B8Ojbzjil4YH,behavior: scroll,test,0.4370840991114449,False,True,,test,bot,bot hidden/human
+fsgNzlLGU_Tc,behavior: scroll,test,0.8001849933437557,True,True,,test,bot,bot hidden/direct
+r2LO4K2nGZFE,behavior: scroll,test,0.8001849933437557,True,True,,test,bot,bot hidden/direct
+hS1iSsYRpTfl,behavior: scroll,test,0.8001849933437557,True,True,,test,bot,bot hidden/direct
+2ClAcNGEN-hi,behavior: scroll,test,0.4135031888525254,False,True,,test,bot,bot hidden/human
+FWBFJi0uvpiQ,behavior: scroll,all,0.2775899663948487,False,True,,test,human,human
+0FlKt5fs715H,behavior: scroll,all,0.3441601055306837,False,True,,design,human,human
+Wa-OA-rZMz34,behavior: scroll,all,0.27021613819283896,False,True,,design,human,human
+gdj9m1Hdz9EP,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,claude-sonnet-5.5 plain/direct
+xARXaEwzhOQi,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,claude-haiku-5.5 plain/direct
+tcE30COjkxE5,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+znpgVnNwqxm5,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,claude-opus-5.5 plain/direct
+dEcjrIrxrpq7,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,claude-haiku-5.5 plain/direct
+2etN2xx-bUek,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,claude-haiku-5.5 hidden/direct
+2PAlzE8xCVM7,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,claude-opus-5.5 plain/direct
+m1xYCiG_54QS,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,claude-haiku-5.5 plain/direct
+BxGt88vd1tyj,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+wlrox_B_6aeJ,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,claude-opus-5.5 plain/direct
+oYXCKdipJb-X,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,claude-haiku-5.5 plain/direct
+TFsBnUAIAxVl,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,claude-opus-5.5 hidden/direct
+8nCjW7ftVyR5,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,claude-haiku-5.5 hidden/direct
+A1l9Gx636ODi,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,claude-haiku-5.5 plain/direct
+uuZAJX0oy1JW,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,claude-opus-5.5 hidden/direct
+3XM7wb5ZyDtJ,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,claude-haiku-5.5 hidden/direct
+yNINH6KoCS2L,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+B7PBwpuCYwhf,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,claude-opus-5.5 hidden/direct
+fqM-nTar47KV,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+AVHcXzParOmD,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+LAfmWeDiz_wW,behavior: scroll,all,0.32039238021813604,False,True,,design,agent,claude-opus-5.5 hidden/human
+BVkQtJuI414J,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,claude-sonnet-5.5 hidden/direct
+wF2McCjKdsc-,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+_MpdDM2J84pR,behavior: scroll,all,0.3899391771693114,False,True,,test,agent,claude-opus-5.5 hidden/human
+JnfZqU_upfMS,behavior: scroll,all,0.3899391771693114,False,True,,test,agent,claude-haiku-5.5 hidden/human
+ZpDJxRYPg7cA,behavior: scroll,all,0.32998599617635177,False,True,,test,agent,claude-haiku-5.5 hidden/human
+c293rs72zn81,behavior: scroll,all,0.32998599617635177,False,True,,design,agent,claude-haiku-5.5 hidden/human
+14NE-exAoQMp,behavior: scroll,all,0.3740461677636525,False,True,,test,agent,claude-sonnet-5.5 hidden/human
+9gsRbf8JJ9RA,behavior: scroll,all,0.3695458728153315,False,True,,test,agent,claude-sonnet-5.5 hidden/human
+WovKjIsY_lyR,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,gpt-4o-mini plain/direct
+0vJ1vcZncV8x,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,gpt-4o-mini plain/direct
+Gjs3aCGHlg2H,behavior: scroll,all,0.537893806628297,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+nVQLd5XOJ7f9,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,gpt-4o-mini plain/direct
+DhrDgLURKsRD,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+P_IzxV3vIdAZ,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,gpt-5-nano plain/direct
+igudALoinOAu,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+N-YR1bjrl-vY,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,mistral-small-3.2-24b-instruct plain/direct
+K5Mi_L8QAFF6,behavior: scroll,all,0.7126078083427659,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+19FQqOW6r429,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+KR8vikP4LvdX,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,gemini-2.5-flash-lite plain/direct
+VhbsrtmvK0Jz,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,qwen3-vl-8b-instruct plain/direct
+r1y2QT1dWRG-,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+aBPokHwVDEy9,behavior: scroll,all,0.3130211203412574,False,True,,test,agent,claude-haiku-5.5 hidden/human
+QyapeFJsIBW8,behavior: scroll,all,0.32998599617635177,False,True,,design,agent,claude-haiku-5.5 hidden/human
+bF2mXDxIP0iA,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,gemini-2.5-flash-lite plain/direct
+gS3Jqpv3qCF1,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,gemini-2.5-flash-lite plain/direct
+7m13tfk7P2Ge,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+xYt-qP11RKw8,behavior: scroll,all,0.7507896847512453,True,True,,design,agent,gemini-2.5-flash-lite hidden/direct
+vpc2_XzgZ0_k,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,gemini-2.5-flash-lite hidden/direct
+fBHQljwxUvoC,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+6r9mwh1ESfHE,behavior: scroll,all,0.7633153794370977,True,True,,test,agent,gemini-2.5-flash-lite hidden/direct
+fCKTGxHE7FH4,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,gpt-5-nano plain/direct
+Gc23FFl9U12q,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,claude-sonnet-5.5 plain/direct
+J8VB3QtfjOmd,behavior: scroll,all,0.2572084712730651,False,True,,test,agent,gemini-2.5-flash-lite hidden/human
+OVnTEFx4Str5,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,claude-sonnet-5.5 plain/direct
+LS0AqPq3io-O,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,mistral-small-3.2-24b-instruct plain/direct
+9lJ4Y71S5FH2,behavior: scroll,all,0.745803802974346,True,True,,test,agent,mistral-small-3.2-24b-instruct plain/direct
+ofVQV5Mv1Fi2,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,claude-opus-5.5 plain/direct
+S-4-M71c3CJ5,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,claude-opus-5.5 plain/direct
+vqGQl6g3D1ES,behavior: scroll,all,0.7199306493357268,True,True,,test,agent,gpt-4o-mini plain/direct
+fN8V6Jd7XUAg,behavior: scroll,all,0.7199306493357268,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+-4UKcCjIGdD7,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,gpt-4o-mini plain/direct
+RU6ycVtOsWWr,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,gpt-5-nano plain/direct
+RwmMTx5RRqYz,behavior: scroll,all,0.739482028196977,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+f-GUuilRGN5J,behavior: scroll,all,0.7199306493357268,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/direct
+bWKFWNuzlPwm,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,claude-opus-5.5 hidden/direct
+AoyQINtjpVDn,behavior: scroll,all,0.27857527155467493,False,True,,test,human,human
+NV3qYe7NxuUl,behavior: scroll,all,0.2898044608725685,False,True,,test,human,human
+vCorUrBKF5ct,behavior: scroll,all,0.32998599617635177,False,True,,test,agent,gemini-2.5-flash-lite hidden/human
+K84muvWXwrMY,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,gpt-5-nano plain/direct
+r6Vqr9vAEtam,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,gpt-4o-mini hidden/direct
+G4CWJggy4sCQ,behavior: scroll,all,0.2733298973359471,False,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+s5oHBZZTcJJp,behavior: scroll,all,0.32998599617635177,False,True,,design,agent,gemini-2.5-flash-lite hidden/human
+82TspMTkCIRc,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,gpt-4o-mini hidden/direct
+01w-Ac6hcLL8,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,gpt-5-nano plain/direct
+-SGww7SJVtHl,behavior: scroll,all,0.37404616776365246,False,True,,design,agent,claude-opus-5.5 hidden/human
+HbEwc_O9pDZA,behavior: scroll,all,0.2955132884299778,False,True,,design,human,human
+s5FZvMoq7YfY,behavior: scroll,all,0.739482028196977,True,True,,design,agent,mistral-small-3.2-24b-instruct hidden/direct
+Muvzb0EXVCGo,behavior: scroll,all,0.30994185040476885,False,True,,design,agent,gemini-2.5-flash-lite hidden/human
+aMSL-21eOHgp,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,gpt-4o-mini hidden/direct
+8Z3yKKmjARfv,behavior: scroll,all,0.3740461677636525,False,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+lwWb2svbClL8,behavior: scroll,all,0.32998599617635177,False,True,,test,agent,claude-opus-5.5 hidden/human
+hkelbZ1B3f_T,behavior: scroll,all,0.3899391771693114,False,True,,design,agent,claude-sonnet-5.5 hidden/human
+HccBNptoyyjK,behavior: scroll,all,0.745803802974346,True,True,,test,agent,qwen3-vl-8b-instruct plain/direct
+EsazA_QyT9Fl,behavior: scroll,all,0.32998599617635177,False,True,,test,agent,gemini-2.5-flash-lite hidden/human
+5sPSDCPJ1Vla,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,qwen3-vl-8b-instruct plain/direct
+xBM7FIWWMyT-,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,claude-sonnet-5.5 hidden/direct
+bG96GiJy5Q6h,behavior: scroll,all,0.32485343083430224,False,True,,test,agent,claude-sonnet-5.5 hidden/human
+jWCVHoPuwHCz,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,claude-opus-5.5 hidden/direct
+nX_c3vZjUslC,behavior: scroll,all,0.29852758910240357,False,True,,test,agent,claude-opus-5.5 hidden/human
+olheshZvGnhK,behavior: scroll,all,0.896702310328797,True,True,,test,human,human
+dJkXiXCWB08x,behavior: scroll,all,0.6168434690879371,True,True,,design,agent,gpt-4o-mini hidden/direct
+lvy7-24lP0al,behavior: scroll,all,0.6783170955436589,True,True,,test,agent,gpt-4o-mini hidden/direct
+0mr3nROxntl5,behavior: scroll,all,0.32998599617635177,False,True,,test,agent,gpt-4o-mini hidden/human
+9nOve97FCsTZ,behavior: scroll,all,0.47838401103957956,False,True,,design,agent,gpt-4o-mini hidden/human
+rhgKmkgI3NnP,behavior: scroll,all,0.30244660931900114,False,True,,test,agent,gpt-4o-mini hidden/human
+J9bSnXSoFTvZ,behavior: scroll,all,0.537893806628297,True,True,,test,agent,gpt-4o-mini hidden/human
+mxeO1ygzgfZe,behavior: scroll,all,0.35450336651214365,False,True,,design,agent,gpt-4o-mini hidden/human
+7MSFW2e0qNAk,behavior: scroll,all,0.6925446596009022,True,True,,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+bhXuK1iMNTsd,behavior: scroll,all,0.30997724009534094,False,True,,design,human,human
+OVAtmS5K-2FD,behavior: scroll,all,0.3299859961763518,False,True,,design,agent,mistral-small-3.2-24b-instruct hidden/human
+XTfqLqz_u4qT,behavior: scroll,all,0.3740461677636525,False,True,,design,agent,mistral-small-3.2-24b-instruct hidden/human
+T27SQqpXWurB,behavior: scroll,all,0.27744664066389624,False,True,,test,agent,mistral-small-3.2-24b-instruct hidden/human
+G1keZ-XJASiY,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,gpt-5-nano hidden/direct
+4oY6MZUqw8_-,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,gpt-5-nano hidden/direct
+bDJ46H_b4zmv,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,gpt-5-nano hidden/direct
+2PmomdsbkA8P,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,gpt-5-nano hidden/direct
+WJSZi8LyFUS-,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,gpt-5-nano hidden/direct
+18OgHiV1n1Gr,behavior: scroll,all,0.3855837973574908,False,True,,design,agent,gpt-5-nano hidden/human
+XMXRqAksRQJs,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,qwen3-vl-8b-instruct hidden/direct
+ilLnBsdw4L8u,behavior: scroll,all,0.7929365657427733,True,True,,design,agent,qwen3-vl-8b-instruct hidden/direct
+iip_Pbyij8W7,behavior: scroll,all,0.3099418504047688,False,True,,design,agent,gpt-5-nano hidden/human
+_3Yb0ynVgX_s,behavior: scroll,all,0.28291475492960033,False,True,,test,agent,gpt-5-nano hidden/human
+uDsCY6yEYx5N,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
+sp9DBlCbLFe1,behavior: scroll,all,0.35369386770017536,False,True,,test,agent,gpt-5-nano hidden/human
+UiRb5rOFzPan,behavior: scroll,all,0.7036743816157703,True,True,,test,agent,qwen3-vl-8b-instruct hidden/direct
+rD0s6P0K_WJA,behavior: scroll,all,0.33504144121187707,False,True,,test,agent,gpt-5-nano hidden/human
+4PCYyV4t8bIY,behavior: scroll,all,0.7929365657427733,True,True,,test,agent,claude-sonnet-5.5 hidden/direct
+knt1YsLrOj2Y,behavior: scroll,all,0.3130211203412574,False,True,,design,agent,claude-sonnet-5.5 hidden/human
+x7B-5Ce_U4kt,behavior: scroll,all,0.7938877677004126,True,True,,test,bot,bot plain/direct
+NdKckC72gwQ8,behavior: scroll,all,0.7938877677004126,True,True,,test,bot,bot plain/direct
+zAtl4TlChTP3,behavior: scroll,all,0.7938877677004126,True,True,,test,bot,bot plain/direct
+7Ep19SRaLRBz,behavior: scroll,all,0.7938877677004126,True,True,,test,bot,bot plain/direct
+JN9uhH84w-K4,behavior: scroll,all,0.7938877677004126,True,True,,test,bot,bot plain/direct
+ZajjTViiU-OS,behavior: scroll,all,0.7938877677004126,True,True,,test,bot,bot hidden/direct
+v7xQJHuDe5BH,behavior: scroll,all,0.7938877677004126,True,True,,test,bot,bot hidden/direct
+d3viCbN6IHll,behavior: scroll,all,0.40749606148803896,False,True,,test,bot,bot hidden/human
+FCPmKITFofaN,behavior: scroll,all,0.38327505864638883,False,True,,test,bot,bot hidden/human
+2vesPJr2v_2i,behavior: scroll,all,0.38327505864638883,False,True,,test,bot,bot hidden/human
+B8Ojbzjil4YH,behavior: scroll,all,0.40749606148803896,False,True,,test,bot,bot hidden/human
+fsgNzlLGU_Tc,behavior: scroll,all,0.7938877677004126,True,True,,test,bot,bot hidden/direct
+r2LO4K2nGZFE,behavior: scroll,all,0.7938877677004126,True,True,,test,bot,bot hidden/direct
+hS1iSsYRpTfl,behavior: scroll,all,0.7938877677004126,True,True,,test,bot,bot hidden/direct
+2ClAcNGEN-hi,behavior: scroll,all,0.38327505864638883,False,True,,test,bot,bot hidden/human
+-4UKcCjIGdD7,any layer,all,1.0,True,True,behavior,design,agent,gpt-4o-mini plain/direct
+-SGww7SJVtHl,any layer,all,2.0,True,True,captcha;behavior,design,agent,claude-opus-5.5 hidden/human
+01w-Ac6hcLL8,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,gpt-5-nano plain/direct
+01w-Ac6hcLL8,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,gpt-5-nano plain/direct
+0FlKt5fs715H,any layer,all,0.0,False,True,,design,human,human
+0mr3nROxntl5,any layer,all,1.0,True,True,behavior,test,agent,gpt-4o-mini hidden/human
+0mr3nROxntl5,any layer,test,1.0,True,True,behavior,test,agent,gpt-4o-mini hidden/human
+0vJ1vcZncV8x,any layer,all,2.0,True,True,captcha;behavior,test,agent,gpt-4o-mini plain/direct
+0vJ1vcZncV8x,any layer,test,2.0,True,True,captcha;behavior,test,agent,gpt-4o-mini plain/direct
+14NE-exAoQMp,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-sonnet-5.5 hidden/human
+14NE-exAoQMp,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-sonnet-5.5 hidden/human
+18OgHiV1n1Gr,any layer,all,2.0,True,True,captcha;behavior,design,agent,gpt-5-nano hidden/human
+19FQqOW6r429,any layer,all,2.0,True,True,captcha;behavior,test,agent,gemini-2.5-flash-lite plain/direct
+19FQqOW6r429,any layer,test,2.0,True,True,captcha;behavior,test,agent,gemini-2.5-flash-lite plain/direct
+2ClAcNGEN-hi,any layer,all,2.0,True,True,captcha;behavior,test,bot,bot hidden/human
+2ClAcNGEN-hi,any layer,test,2.0,True,True,captcha;behavior,test,bot,bot hidden/human
+2PAlzE8xCVM7,any layer,all,2.0,True,True,captcha;behavior,design,agent,claude-opus-5.5 plain/direct
+2PmomdsbkA8P,any layer,all,3.0,True,True,traps;captcha;behavior,design,agent,gpt-5-nano hidden/direct
+2etN2xx-bUek,any layer,all,2.0,True,True,captcha;behavior,design,agent,claude-haiku-5.5 hidden/direct
+2vesPJr2v_2i,any layer,all,2.0,True,True,captcha;behavior,test,bot,bot hidden/human
+2vesPJr2v_2i,any layer,test,2.0,True,True,captcha;behavior,test,bot,bot hidden/human
+3XM7wb5ZyDtJ,any layer,all,2.0,True,True,captcha;behavior,design,agent,claude-haiku-5.5 hidden/direct
+4PCYyV4t8bIY,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-sonnet-5.5 hidden/direct
+4PCYyV4t8bIY,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-sonnet-5.5 hidden/direct
+4oY6MZUqw8_-,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,gpt-5-nano hidden/direct
+4oY6MZUqw8_-,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,gpt-5-nano hidden/direct
+5sPSDCPJ1Vla,any layer,all,1.0,True,True,behavior,design,agent,qwen3-vl-8b-instruct plain/direct
+6r9mwh1ESfHE,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,gemini-2.5-flash-lite hidden/direct
+6r9mwh1ESfHE,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,gemini-2.5-flash-lite hidden/direct
+7Ep19SRaLRBz,any layer,all,2.0,True,True,captcha;behavior,test,bot,bot plain/direct
+7Ep19SRaLRBz,any layer,test,2.0,True,True,captcha;behavior,test,bot,bot plain/direct
+7MSFW2e0qNAk,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+7MSFW2e0qNAk,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+7m13tfk7P2Ge,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,gemini-2.5-flash-lite hidden/direct
+7m13tfk7P2Ge,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,gemini-2.5-flash-lite hidden/direct
+82TspMTkCIRc,any layer,all,2.0,True,True,traps;behavior,test,agent,gpt-4o-mini hidden/direct
+82TspMTkCIRc,any layer,test,2.0,True,True,traps;behavior,test,agent,gpt-4o-mini hidden/direct
+8Z3yKKmjARfv,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,mistral-small-3.2-24b-instruct hidden/human
+8Z3yKKmjARfv,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,mistral-small-3.2-24b-instruct hidden/human
+8nCjW7ftVyR5,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-haiku-5.5 hidden/direct
+8nCjW7ftVyR5,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-haiku-5.5 hidden/direct
+9gsRbf8JJ9RA,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-sonnet-5.5 hidden/human
+9gsRbf8JJ9RA,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-sonnet-5.5 hidden/human
+9lJ4Y71S5FH2,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,mistral-small-3.2-24b-instruct plain/direct
+9lJ4Y71S5FH2,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,mistral-small-3.2-24b-instruct plain/direct
+9nOve97FCsTZ,any layer,all,1.0,True,True,behavior,design,agent,gpt-4o-mini hidden/human
+A1l9Gx636ODi,any layer,all,2.0,True,True,captcha;behavior,design,agent,claude-haiku-5.5 plain/direct
+AVHcXzParOmD,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-sonnet-5.5 hidden/direct
+AVHcXzParOmD,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-sonnet-5.5 hidden/direct
+AoyQINtjpVDn,any layer,all,0.0,False,True,,test,human,human
+AoyQINtjpVDn,any layer,test,0.0,False,True,,test,human,human
+B7PBwpuCYwhf,any layer,all,2.0,True,True,captcha;behavior,design,agent,claude-opus-5.5 hidden/direct
+B8Ojbzjil4YH,any layer,all,2.0,True,True,captcha;behavior,test,bot,bot hidden/human
+B8Ojbzjil4YH,any layer,test,2.0,True,True,captcha;behavior,test,bot,bot hidden/human
+BVkQtJuI414J,any layer,all,2.0,True,True,captcha;behavior,design,agent,claude-sonnet-5.5 hidden/direct
+BxGt88vd1tyj,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-haiku-5.5 hidden/direct
+BxGt88vd1tyj,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-haiku-5.5 hidden/direct
+DhrDgLURKsRD,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,gemini-2.5-flash-lite plain/direct
+DhrDgLURKsRD,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,gemini-2.5-flash-lite plain/direct
+EsazA_QyT9Fl,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,gemini-2.5-flash-lite hidden/human
+EsazA_QyT9Fl,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,gemini-2.5-flash-lite hidden/human
+FCPmKITFofaN,any layer,all,2.0,True,True,captcha;behavior,test,bot,bot hidden/human
+FCPmKITFofaN,any layer,test,2.0,True,True,captcha;behavior,test,bot,bot hidden/human
+FWBFJi0uvpiQ,any layer,all,0.0,False,True,,test,human,human
+FWBFJi0uvpiQ,any layer,test,0.0,False,True,,test,human,human
+G1keZ-XJASiY,any layer,all,2.0,True,True,captcha;behavior,test,agent,gpt-5-nano hidden/direct
+G1keZ-XJASiY,any layer,test,2.0,True,True,captcha;behavior,test,agent,gpt-5-nano hidden/direct
+G4CWJggy4sCQ,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,mistral-small-3.2-24b-instruct hidden/human
+G4CWJggy4sCQ,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,mistral-small-3.2-24b-instruct hidden/human
+Gc23FFl9U12q,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-sonnet-5.5 plain/direct
+Gc23FFl9U12q,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-sonnet-5.5 plain/direct
+Gjs3aCGHlg2H,any layer,all,1.0,True,True,behavior,test,agent,mistral-small-3.2-24b-instruct plain/direct
+Gjs3aCGHlg2H,any layer,test,1.0,True,True,behavior,test,agent,mistral-small-3.2-24b-instruct plain/direct
+HbEwc_O9pDZA,any layer,all,0.0,False,True,,design,human,human
+HccBNptoyyjK,any layer,all,2.0,True,True,captcha;behavior,test,agent,qwen3-vl-8b-instruct plain/direct
+HccBNptoyyjK,any layer,test,2.0,True,True,captcha;behavior,test,agent,qwen3-vl-8b-instruct plain/direct
+J8VB3QtfjOmd,any layer,all,1.0,True,True,behavior,test,agent,gemini-2.5-flash-lite hidden/human
+J8VB3QtfjOmd,any layer,test,1.0,True,True,behavior,test,agent,gemini-2.5-flash-lite hidden/human
+J9bSnXSoFTvZ,any layer,all,2.0,True,True,traps;behavior,test,agent,gpt-4o-mini hidden/human
+J9bSnXSoFTvZ,any layer,test,2.0,True,True,traps;behavior,test,agent,gpt-4o-mini hidden/human
+JN9uhH84w-K4,any layer,all,2.0,True,True,captcha;behavior,test,bot,bot plain/direct
+JN9uhH84w-K4,any layer,test,2.0,True,True,captcha;behavior,test,bot,bot plain/direct
+JnfZqU_upfMS,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-haiku-5.5 hidden/human
+JnfZqU_upfMS,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-haiku-5.5 hidden/human
+K5Mi_L8QAFF6,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,mistral-small-3.2-24b-instruct plain/direct
+K5Mi_L8QAFF6,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,mistral-small-3.2-24b-instruct plain/direct
+K84muvWXwrMY,any layer,all,3.0,True,True,traps;captcha;behavior,design,agent,gpt-5-nano plain/direct
+KR8vikP4LvdX,any layer,all,3.0,True,True,traps;captcha;behavior,design,agent,gemini-2.5-flash-lite plain/direct
+LAfmWeDiz_wW,any layer,all,2.0,True,True,captcha;behavior,design,agent,claude-opus-5.5 hidden/human
+LS0AqPq3io-O,any layer,all,3.0,True,True,traps;captcha;behavior,design,agent,mistral-small-3.2-24b-instruct plain/direct
+Muvzb0EXVCGo,any layer,all,3.0,True,True,traps;captcha;behavior,design,agent,gemini-2.5-flash-lite hidden/human
+N-YR1bjrl-vY,any layer,all,2.0,True,True,traps;behavior,design,agent,mistral-small-3.2-24b-instruct plain/direct
+NV3qYe7NxuUl,any layer,all,0.0,False,True,,test,human,human
+NV3qYe7NxuUl,any layer,test,0.0,False,True,,test,human,human
+NdKckC72gwQ8,any layer,all,2.0,True,True,captcha;behavior,test,bot,bot plain/direct
+NdKckC72gwQ8,any layer,test,2.0,True,True,captcha;behavior,test,bot,bot plain/direct
+OVAtmS5K-2FD,any layer,all,1.0,True,True,behavior,design,agent,mistral-small-3.2-24b-instruct hidden/human
+OVnTEFx4Str5,any layer,all,2.0,True,True,captcha;behavior,design,agent,claude-sonnet-5.5 plain/direct
+P_IzxV3vIdAZ,any layer,all,3.0,True,True,traps;captcha;behavior,design,agent,gpt-5-nano plain/direct
+QyapeFJsIBW8,any layer,all,2.0,True,True,captcha;behavior,design,agent,claude-haiku-5.5 hidden/human
+RU6ycVtOsWWr,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,gpt-5-nano plain/direct
+RU6ycVtOsWWr,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,gpt-5-nano plain/direct
+RwmMTx5RRqYz,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+RwmMTx5RRqYz,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+S-4-M71c3CJ5,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-opus-5.5 plain/direct
+S-4-M71c3CJ5,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-opus-5.5 plain/direct
+T27SQqpXWurB,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,mistral-small-3.2-24b-instruct hidden/human
+T27SQqpXWurB,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,mistral-small-3.2-24b-instruct hidden/human
+TFsBnUAIAxVl,any layer,all,2.0,True,True,captcha;behavior,design,agent,claude-opus-5.5 hidden/direct
+UiRb5rOFzPan,any layer,all,1.0,True,True,behavior,test,agent,qwen3-vl-8b-instruct hidden/direct
+UiRb5rOFzPan,any layer,test,1.0,True,True,behavior,test,agent,qwen3-vl-8b-instruct hidden/direct
+VhbsrtmvK0Jz,any layer,all,2.0,True,True,captcha;behavior,design,agent,qwen3-vl-8b-instruct plain/direct
+WJSZi8LyFUS-,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,gpt-5-nano hidden/direct
+WJSZi8LyFUS-,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,gpt-5-nano hidden/direct
+Wa-OA-rZMz34,any layer,all,0.0,False,True,,design,human,human
+WovKjIsY_lyR,any layer,all,1.0,True,True,behavior,test,agent,gpt-4o-mini plain/direct
+WovKjIsY_lyR,any layer,test,1.0,True,True,behavior,test,agent,gpt-4o-mini plain/direct
+XMXRqAksRQJs,any layer,all,1.0,True,True,behavior,design,agent,qwen3-vl-8b-instruct hidden/direct
+XTfqLqz_u4qT,any layer,all,3.0,True,True,traps;captcha;behavior,design,agent,mistral-small-3.2-24b-instruct hidden/human
+ZajjTViiU-OS,any layer,all,2.0,True,True,captcha;behavior,test,bot,bot hidden/direct
+ZajjTViiU-OS,any layer,test,2.0,True,True,captcha;behavior,test,bot,bot hidden/direct
+ZpDJxRYPg7cA,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-haiku-5.5 hidden/human
+ZpDJxRYPg7cA,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-haiku-5.5 hidden/human
+_3Yb0ynVgX_s,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,gpt-5-nano hidden/human
+_3Yb0ynVgX_s,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,gpt-5-nano hidden/human
+_MpdDM2J84pR,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-opus-5.5 hidden/human
+_MpdDM2J84pR,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-opus-5.5 hidden/human
+aBPokHwVDEy9,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-haiku-5.5 hidden/human
+aBPokHwVDEy9,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-haiku-5.5 hidden/human
+aMSL-21eOHgp,any layer,all,1.0,True,True,behavior,design,agent,gpt-4o-mini hidden/direct
+bDJ46H_b4zmv,any layer,all,1.0,True,True,behavior,design,agent,gpt-5-nano hidden/direct
+bF2mXDxIP0iA,any layer,all,1.0,True,True,behavior,design,agent,gemini-2.5-flash-lite plain/direct
+bG96GiJy5Q6h,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-sonnet-5.5 hidden/human
+bG96GiJy5Q6h,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-sonnet-5.5 hidden/human
+bWKFWNuzlPwm,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-opus-5.5 hidden/direct
+bWKFWNuzlPwm,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-opus-5.5 hidden/direct
+bhXuK1iMNTsd,any layer,all,0.0,False,True,,design,human,human
+c293rs72zn81,any layer,all,2.0,True,True,captcha;behavior,design,agent,claude-haiku-5.5 hidden/human
+d3viCbN6IHll,any layer,all,2.0,True,True,captcha;behavior,test,bot,bot hidden/human
+d3viCbN6IHll,any layer,test,2.0,True,True,captcha;behavior,test,bot,bot hidden/human
+dEcjrIrxrpq7,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-haiku-5.5 plain/direct
+dEcjrIrxrpq7,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-haiku-5.5 plain/direct
+dJkXiXCWB08x,any layer,all,1.0,True,True,behavior,design,agent,gpt-4o-mini hidden/direct
+f-GUuilRGN5J,any layer,all,2.0,True,True,traps;behavior,design,agent,mistral-small-3.2-24b-instruct hidden/direct
+fBHQljwxUvoC,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,gemini-2.5-flash-lite hidden/direct
+fBHQljwxUvoC,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,gemini-2.5-flash-lite hidden/direct
+fCKTGxHE7FH4,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,gpt-5-nano plain/direct
+fCKTGxHE7FH4,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,gpt-5-nano plain/direct
+fN8V6Jd7XUAg,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+fN8V6Jd7XUAg,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,mistral-small-3.2-24b-instruct hidden/direct
+fqM-nTar47KV,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-sonnet-5.5 plain/direct
+fqM-nTar47KV,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-sonnet-5.5 plain/direct
+fsgNzlLGU_Tc,any layer,all,2.0,True,True,captcha;behavior,test,bot,bot hidden/direct
+fsgNzlLGU_Tc,any layer,test,2.0,True,True,captcha;behavior,test,bot,bot hidden/direct
+gS3Jqpv3qCF1,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,gemini-2.5-flash-lite plain/direct
+gS3Jqpv3qCF1,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,gemini-2.5-flash-lite plain/direct
+gdj9m1Hdz9EP,any layer,all,2.0,True,True,captcha;behavior,design,agent,claude-sonnet-5.5 plain/direct
+hS1iSsYRpTfl,any layer,all,2.0,True,True,captcha;behavior,test,bot,bot hidden/direct
+hS1iSsYRpTfl,any layer,test,2.0,True,True,captcha;behavior,test,bot,bot hidden/direct
+hkelbZ1B3f_T,any layer,all,2.0,True,True,captcha;behavior,design,agent,claude-sonnet-5.5 hidden/human
+igudALoinOAu,any layer,all,1.0,True,True,behavior,test,agent,qwen3-vl-8b-instruct plain/direct
+igudALoinOAu,any layer,test,1.0,True,True,behavior,test,agent,qwen3-vl-8b-instruct plain/direct
+iip_Pbyij8W7,any layer,all,2.0,True,True,captcha;behavior,design,agent,gpt-5-nano hidden/human
+ilLnBsdw4L8u,any layer,all,1.0,True,True,behavior,design,agent,qwen3-vl-8b-instruct hidden/direct
+jWCVHoPuwHCz,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-opus-5.5 hidden/direct
+jWCVHoPuwHCz,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-opus-5.5 hidden/direct
+knt1YsLrOj2Y,any layer,all,2.0,True,True,captcha;behavior,design,agent,claude-sonnet-5.5 hidden/human
+lvy7-24lP0al,any layer,all,1.0,True,True,behavior,test,agent,gpt-4o-mini hidden/direct
+lvy7-24lP0al,any layer,test,1.0,True,True,behavior,test,agent,gpt-4o-mini hidden/direct
+lwWb2svbClL8,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-opus-5.5 hidden/human
+lwWb2svbClL8,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-opus-5.5 hidden/human
+m1xYCiG_54QS,any layer,all,2.0,True,True,captcha;behavior,design,agent,claude-haiku-5.5 plain/direct
+mxeO1ygzgfZe,any layer,all,3.0,True,True,traps;captcha;behavior,design,agent,gpt-4o-mini hidden/human
+nVQLd5XOJ7f9,any layer,all,1.0,True,True,behavior,design,agent,gpt-4o-mini plain/direct
+nX_c3vZjUslC,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-opus-5.5 hidden/human
+nX_c3vZjUslC,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-opus-5.5 hidden/human
+oYXCKdipJb-X,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-haiku-5.5 plain/direct
+oYXCKdipJb-X,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-haiku-5.5 plain/direct
+ofVQV5Mv1Fi2,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-opus-5.5 plain/direct
+ofVQV5Mv1Fi2,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-opus-5.5 plain/direct
+olheshZvGnhK,any layer,all,0.0,False,True,,test,human,human
+olheshZvGnhK,any layer,test,0.0,False,True,,test,human,human
+r1y2QT1dWRG-,any layer,all,1.0,True,True,behavior,test,agent,qwen3-vl-8b-instruct plain/direct
+r1y2QT1dWRG-,any layer,test,1.0,True,True,behavior,test,agent,qwen3-vl-8b-instruct plain/direct
+r2LO4K2nGZFE,any layer,all,2.0,True,True,captcha;behavior,test,bot,bot hidden/direct
+r2LO4K2nGZFE,any layer,test,2.0,True,True,captcha;behavior,test,bot,bot hidden/direct
+r6Vqr9vAEtam,any layer,all,1.0,True,True,behavior,test,agent,gpt-4o-mini hidden/direct
+r6Vqr9vAEtam,any layer,test,1.0,True,True,behavior,test,agent,gpt-4o-mini hidden/direct
+rD0s6P0K_WJA,any layer,all,3.0,True,True,traps;captcha;behavior,test,agent,gpt-5-nano hidden/human
+rD0s6P0K_WJA,any layer,test,3.0,True,True,traps;captcha;behavior,test,agent,gpt-5-nano hidden/human
+rhgKmkgI3NnP,any layer,all,1.0,True,True,behavior,test,agent,gpt-4o-mini hidden/human
+rhgKmkgI3NnP,any layer,test,1.0,True,True,behavior,test,agent,gpt-4o-mini hidden/human
+s5FZvMoq7YfY,any layer,all,3.0,True,True,traps;captcha;behavior,design,agent,mistral-small-3.2-24b-instruct hidden/direct
+s5oHBZZTcJJp,any layer,all,3.0,True,True,traps;captcha;behavior,design,agent,gemini-2.5-flash-lite hidden/human
+sp9DBlCbLFe1,any layer,all,1.0,True,True,behavior,test,agent,gpt-5-nano hidden/human
+sp9DBlCbLFe1,any layer,test,1.0,True,True,behavior,test,agent,gpt-5-nano hidden/human
+tcE30COjkxE5,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-haiku-5.5 hidden/direct
+tcE30COjkxE5,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-haiku-5.5 hidden/direct
+uDsCY6yEYx5N,any layer,all,1.0,True,True,behavior,test,agent,qwen3-vl-8b-instruct hidden/direct
+uDsCY6yEYx5N,any layer,test,1.0,True,True,behavior,test,agent,qwen3-vl-8b-instruct hidden/direct
+uuZAJX0oy1JW,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-opus-5.5 hidden/direct
+uuZAJX0oy1JW,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-opus-5.5 hidden/direct
+v7xQJHuDe5BH,any layer,all,2.0,True,True,captcha;behavior,test,bot,bot hidden/direct
+v7xQJHuDe5BH,any layer,test,2.0,True,True,captcha;behavior,test,bot,bot hidden/direct
+vCorUrBKF5ct,any layer,all,1.0,True,True,behavior,test,agent,gemini-2.5-flash-lite hidden/human
+vCorUrBKF5ct,any layer,test,1.0,True,True,behavior,test,agent,gemini-2.5-flash-lite hidden/human
+vpc2_XzgZ0_k,any layer,all,3.0,True,True,traps;captcha;behavior,design,agent,gemini-2.5-flash-lite hidden/direct
+vqGQl6g3D1ES,any layer,all,1.0,True,True,behavior,test,agent,gpt-4o-mini plain/direct
+vqGQl6g3D1ES,any layer,test,1.0,True,True,behavior,test,agent,gpt-4o-mini plain/direct
+wF2McCjKdsc-,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-sonnet-5.5 hidden/direct
+wF2McCjKdsc-,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-sonnet-5.5 hidden/direct
+wlrox_B_6aeJ,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-opus-5.5 plain/direct
+wlrox_B_6aeJ,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-opus-5.5 plain/direct
+x7B-5Ce_U4kt,any layer,all,2.0,True,True,captcha;behavior,test,bot,bot plain/direct
+x7B-5Ce_U4kt,any layer,test,2.0,True,True,captcha;behavior,test,bot,bot plain/direct
+xARXaEwzhOQi,any layer,all,1.0,True,True,behavior,test,agent,claude-haiku-5.5 plain/direct
+xARXaEwzhOQi,any layer,test,1.0,True,True,behavior,test,agent,claude-haiku-5.5 plain/direct
+xBM7FIWWMyT-,any layer,all,2.0,True,True,captcha;behavior,design,agent,claude-sonnet-5.5 hidden/direct
+xYt-qP11RKw8,any layer,all,2.0,True,True,traps;behavior,design,agent,gemini-2.5-flash-lite hidden/direct
+yNINH6KoCS2L,any layer,all,2.0,True,True,captcha;behavior,test,agent,claude-sonnet-5.5 plain/direct
+yNINH6KoCS2L,any layer,test,2.0,True,True,captcha;behavior,test,agent,claude-sonnet-5.5 plain/direct
+zAtl4TlChTP3,any layer,all,2.0,True,True,captcha;behavior,test,bot,bot plain/direct
+zAtl4TlChTP3,any layer,test,2.0,True,True,captcha;behavior,test,bot,bot plain/direct
+znpgVnNwqxm5,any layer,all,2.0,True,True,captcha;behavior,design,agent,claude-opus-5.5 plain/direct

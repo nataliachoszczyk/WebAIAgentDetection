@@ -67,3 +67,27 @@ Do not use the laptop during runs with `--browser hidden`. The page records the 
 1. Download the private Kaggle dataset into `data/`: `bash jobs/kaggle.sh datasets download jeronimoo/wad-traces -p data --unzip` (see [`docs/traces.md`](docs/traces.md)).
 2. Run `.venv/bin/python -m src.traces`. The command writes `results/log_check.csv` and `results/session_summary.csv`.
 3. Make the videos of the sessions: `.venv/bin/python -m src.replay data/shop --out data/replay`
+
+## Detection of the agent
+
+Four methods find the agent from the logs: the webdriver baseline, the traps, the reverse CAPTCHA and the behavior. A scripted bot without a model is the control.
+
+- Methods, measurement and results: [`docs/detection.md`](docs/detection.md)
+- Code: [`src/detection/`](src/detection/), [`src/bot.py`](src/bot.py)
+- Results: [`results/detection/report.md`](results/detection/report.md) (tables, figures and captions) and [`notebooks/detection.ipynb`](notebooks/detection.ipynb)
+
+### Reproduce the results
+
+1. Download the private Kaggle dataset into `data/`: `bash jobs/kaggle.sh datasets download jeronimoo/wad-traces -p data --unzip`
+2. Check the logs: `.venv/bin/python -m src.traces`
+3. Run the full analysis: `.venv/bin/python -m src.detection data/shop`
+
+The command splits the sessions, computes the features, fits and measures the detectors, and writes all tables, figures and `report.md` into `results/detection/`. It takes some seconds on a laptop. After new sessions, download the new version of the dataset and run steps 2 and 3 again. On Windows, use `.venv\Scripts\python` and set `PYTHONUTF8=1`.
+
+### Run the scripted bot
+
+1. Start the public shop (see "Run the agent").
+2. Run 5 runs: `.venv/bin/python -m src.bot --sessions <data folder of the shop> --base-url https://<name>.trycloudflare.com --browser plain --motion direct --runs 5 --note wad-018`
+3. Stop the shop. Run `.venv/bin/python -m src.traces` and check the column `problems`.
+
+See "The scripted bot" in [`docs/detection.md`](docs/detection.md).

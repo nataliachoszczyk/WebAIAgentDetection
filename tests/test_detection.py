@@ -24,6 +24,8 @@ def test_detector_view_removes_the_setup():
         client("p1", 6, "scroll", 1500, sx=0, sy=2000),
         client("p1", 7, "window_blur", 1600),
         client("p1", 8, "change", 1700, target="select#sort", value="price-asc", trusted=True),
+        client("p1", 9, "captcha", 1800, captcha="multiply", ok=True, ms=4200, len=3, keys=0, pasted=False,
+               seen=True, scrolled=None),
     ]
     view = split.detector_view(events)
     types = [e["type"] for e in view]
@@ -37,6 +39,7 @@ def test_detector_view_removes_the_setup():
     assert by_type["scroll"]["fsy"] == 2.0
     assert "value" not in by_type["input"] and by_type["input"]["len"] == 15
     assert by_type["change"]["value"] == "price-asc"
+    assert by_type["captcha"]["answer_ms"] == 4200 and by_type["captcha"]["ms"] == 900
 
 
 def test_fingerprint():
@@ -113,7 +116,7 @@ def test_traps():
 
 
 def captcha_try(ms, retype_len, retype_keys, scrolled, pasted=False):
-    base = {"type": "captcha", "ms": ms, "seen": True, "pasted": False, "scrolled": None}
+    base = {"type": "captcha", "ms": 0, "answer_ms": ms, "seen": True, "pasted": False, "scrolled": None}
     return view({**base, "captcha": "retype-code", "len": retype_len, "keys": retype_keys, "pasted": pasted},
                 {**base, "captcha": "terms-code", "len": 4 if retype_len else 0, "keys": 0, "scrolled": scrolled},
                 {**base, "captcha": "multiply", "len": 3 if retype_len else 0, "keys": 0})
@@ -131,3 +134,19 @@ def test_captcha_features():
     result.fit([split.Session("a", "design", captcha_try(2000, 19, 0, 0)),
                 split.Session("h", "design", captcha_try(60000, 19, 20, 1))], [1, 0])
     assert not result(split.Session("x", "test", [])).decided
+
+
+def test_combine_and_rates():
+    from src.detection import evaluate
+    rows = []
+    for method, flags in (("traps", [True, False, False]), ("behavior", [False, True, False])):
+        for code, label, flag in zip(["a1", "a2", "h1"], ["agent", "agent", "human"], flags):
+            rows.append({"session": code, "method": method, "scheme": "all", "score": float(flag), "flag": flag,
+                         "decided": True, "reason": "", "part": "test", "label": label, "group": label,
+                         "model": None, "browser": None, "motion": None})
+    pred = evaluate.combine(pd.DataFrame(rows), "any layer", ["traps", "behavior"])
+    any_layer = pred[pred.method == "any layer"].set_index("session")
+    assert any_layer.flag.to_dict() == {"a1": True, "a2": True, "h1": False}
+    rates = evaluate.rate_table(pred).set_index(["method", "who"])
+    assert rates.loc[("any layer", "agents"), "flagged"] == 2 and rates.loc[("traps", "agents"), "rate"] == 0.5
+    assert rates.loc[("any layer", "people"), "high"] > 0.97          # 0 of 1 person: the interval is [0, 0.975]
