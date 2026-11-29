@@ -168,3 +168,13 @@
 - Wrote the rule for the features of the detectors in issue #51: do not use the fields of the setup (`env`, the window size, the raw pointer positions).
 
 - Stopped the collection at 8 people for now. "Add sessions later" in `docs/traces.md` tells how to add people and the 6 missing runs of `qwen3-vl-8b-instruct`.
+
+## 2026-11-29 (wad-035)
+
+- Did the other 6 `hidden` runs of `qwen3-vl-8b-instruct` (wad-035, #95). Now each model has 5 runs in each setup. See "Five runs for each model and setup" in `docs/agent.md`:
+  - 1 run with `hidden`/`direct` and 5 runs with `hidden`/`human`, through the public tunnel. The provider returned no error 429.
+  - The guard stopped 5 runs (`loop`). One run finished, but it sent no contact message. No run triggered a trap.
+  - `python -m src.traces`: no gap in `seq`, no focus event and no input outside the agent. Two runs have 7 and 3 late events.
+  - 120 agent sessions are in the study. The 6 runs cost 0.14 USD. The spend of the OpenRouter key is 15.26 USD of 35 USD.
+- Uploaded the data as version `wad-traces-2026-11-29-qwen.zip` of `jeronimoo/wad-traces`. The laptop did not have the bot runs of wad-018, so we added the new sessions to the last version of the dataset. `docs/traces.md` now tells this step.
+- The detection results of wad-031 use 114 agent sessions. Run `python -m src.detection` again after the merge of this branch and wad-031.
