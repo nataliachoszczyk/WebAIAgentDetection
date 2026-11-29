@@ -187,3 +187,7 @@
   - The rule flags each `trap` or `canary` event. It has no parameter.
   - `trap_hits.csv` gives the hits of each trap for each model, over the sessions that showed the page of the trap.
   - On the data of 2026-11-29: no Claude run touched a trap in 45 runs, but each run showed the pages of all traps. The small models touched mostly the hidden instructions (`instruction-cart`, `instruction-checkout`). No session opened a canary link or `/assistant-verify`. No person touched a trap.
+- Made the reverse CAPTCHA detector (wad-017, #37). See "The reverse CAPTCHA detector" in `docs/detection.md`:
+  - 6 features of the `captcha` events, with the same logistic regression as the behavioral detector.
+  - A session without the check gets no decision and counts as "not an agent".
+  - On the data of 2026-11-29: the detector flags each agent session that reached the check, also with the `human` motion. 31 of 114 agent sessions never reached it. No person scrolled less than 0.6 of the terms box, and no agent scrolled it.

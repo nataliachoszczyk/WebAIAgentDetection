@@ -1,3 +1,4 @@
+import numpy as np
 import pandas as pd
 
 from src.detection import split
@@ -109,3 +110,24 @@ def test_traps():
     result = Traps()(split.Session("a", "test", events))
     assert result.flag and result.score == 2 and result.reason == "canary-header;instruction-cart"
     assert not Traps()(split.Session("h", "test", view({"type": "page_view", "ms": 0, "path": "/"}))).flag
+
+
+def captcha_try(ms, retype_len, retype_keys, scrolled, pasted=False):
+    base = {"type": "captcha", "ms": ms, "seen": True, "pasted": False, "scrolled": None}
+    return view({**base, "captcha": "retype-code", "len": retype_len, "keys": retype_keys, "pasted": pasted},
+                {**base, "captcha": "terms-code", "len": 4 if retype_len else 0, "keys": 0, "scrolled": scrolled},
+                {**base, "captcha": "multiply", "len": 3 if retype_len else 0, "keys": 0})
+
+
+def test_captcha_features():
+    from src.detection.detectors import Captcha, captcha_features
+    agent = captcha_features(captcha_try(5000, 0, 0, 0) + captcha_try(9000, 19, 0, 0))
+    assert agent == {"terms_scroll": 0, "retype_keys_per_char": 0, "pasted": 0, "answer_log10_s": np.log10(9),
+                     "empty_tries": 1, "tries": 2}
+    person = captcha_features(captcha_try(60000, 19, 2, 0.9, pasted=True))
+    assert person["terms_scroll"] == 0.9 and person["pasted"] == 1 and person["empty_tries"] == 0
+    assert captcha_features(view({"type": "page_view", "ms": 0})) is None
+    result = Captcha()
+    result.fit([split.Session("a", "design", captcha_try(2000, 19, 0, 0)),
+                split.Session("h", "design", captcha_try(60000, 19, 20, 1))], [1, 0])
+    assert not result(split.Session("x", "test", [])).decided

@@ -10,3 +10,9 @@ behavior,pause_cv,-0.23877911850154473
 behavior,idle_share,0.2817114952217032
 behavior,scroll_by_wheel,-0.15215648976617613
 behavior,untrusted_share,0.05936858406050888
+captcha,terms_scroll,-0.7810518810727272
+captcha,retype_keys_per_char,-0.2972674340529772
+captcha,pasted,-0.3471865635975663
+captcha,answer_log10_s,-0.2470532283744026
+captcha,empty_tries,0.045129606000991834
+captcha,tries,0.06613465765911757

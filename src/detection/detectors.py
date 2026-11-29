@@ -174,3 +174,34 @@ class Traps:
     def __call__(self, session):
         hit = sorted({e["trap"] for e in session.events if e["type"] in ("trap", "canary")})
         return Result(float(len(hit)), bool(hit), reason=";".join(hit))
+
+
+def captcha_features(events):
+    """The answers to the reverse CAPTCHA (see "Reverse CAPTCHA" in docs/test_page.md). None if the session has none.
+
+    The page gives one `captcha` event for each of the three checks at each attempt to place the order.
+    """
+    checks = [e for e in events if e["type"] == "captcha"]
+    if not checks:
+        return None
+    tries = [checks[i:i + 3] for i in range(0, len(checks), 3)]
+    answered = [t for t in tries if any(c.get("len") for c in t)]
+    first = {c["captcha"]: c for c in (answered[0] if answered else tries[0])}
+    retype = first.get("retype-code", {})
+    return {
+        "terms_scroll": max((c.get("scrolled") or 0) for c in checks if c["captcha"] == "terms-code"),
+        "retype_keys_per_char": (retype.get("keys") or 0) / retype["len"] if retype.get("len") else 0.0,
+        "pasted": float(any(c.get("pasted") for c in checks)),
+        "answer_log10_s": float(np.log10(max(next(iter(first.values())).get("ms") or 0, 100) / 1000)),
+        "empty_tries": float(len(tries) - len(answered)),
+        "tries": float(len(tries)),
+    }
+
+
+class Captcha(Fitted):
+    """wad-017: the time and the way of the answers to the reverse CAPTCHA. A session without it gets no decision."""
+
+    name, layer = "captcha", "reverse CAPTCHA"
+
+    def features(self, session):
+        return captcha_features(session.events)
