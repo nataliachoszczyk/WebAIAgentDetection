@@ -284,3 +284,100 @@ Limits:
 - The 8 models are not independent. The Claude models share a provider, and the small models share a size. The scheme `other family` is the strongest test of the study, but it has only two families.
 - The people are the same 12 people in each fit. A new person is a new user, not a new agent. This measurement does not change the 95% upper limit of the FPR (26%).
 - `gpt-4o-mini` and `qwen3-vl-8b-instruct` reached the reverse CAPTCHA in only 2 and 3 runs. Their rates of the reverse CAPTCHA have wide intervals (`transfer_rates.csv`).
+
+## The cost for screen reader users (wad-023)
+
+A screen reader reads the accessibility tree of the browser. Thus a trap in this tree can give a false alarm for a person with a screen reader. A person with a screen reader also uses the keyboard, not the mouse. This section measures this cost in three parts:
+
+1. An automated check of the exposure of each trap and of the reverse CAPTCHA (`src/a11y.py`).
+2. A control without new sessions: the sessions of the 12 people without the events of the mouse.
+3. Sessions of the team with the screen reader NVDA (label `screen_reader`, see "Sessions with a screen reader" in `docs/collection.md`).
+
+Run the two commands:
+
+```bash
+.venv/Scripts/python -m src.a11y
+.venv/Scripts/python -m src.detection data/shop
+```
+
+The first command writes `results/a11y/`: `exposure.csv`, `captcha.csv` and, for each page, the text that a screen reader reads and the stops of the Tab key (`reading/<page>.txt`). It does not need the data. Run it again after a change of the pages. The second command adds the section "The cost for screen reader users" to `results/detection/report.md`, four figures `fig_screen_reader*.png` and the tables `screen_reader_*.csv`.
+
+### How we measure
+
+- A person with a screen reader is a person. Thus each flag of a `screen_reader` session is a false alarm.
+- No detector uses these sessions for its fit. `split.load` reads them only on request, so they do not change the split and the rates of wad-031.
+- Each fitted detector is fitted on all people and agents, as a site fits on the data of its own users. The people without a screen reader and the agents keep their decisions of the scheme `all` (leave one out).
+- The rates have 95% Clopper-Pearson intervals, as in "The measurement".
+
+### The automated check (2026-11-30)
+
+`python -m src.a11y` starts the shop with an empty data folder and opens each page in Chromium (1366x860). It reads the accessibility tree through CDP (`Accessibility.getFullAXTree`). A node that Chromium ignores does not go to a screen reader. For each trap, the command records three values:
+
+- Seen by the eye: the visible part of the element is larger than 2x2 px. The command also gives the contrast of the text.
+- Read by a screen reader: the text or the label of the trap is in a node of the tree that is not ignored.
+- Reached by the Tab key: the Tab key moves the focus to the element from the top of the page.
+
+| Trap | Channel | Seen by the eye | Read by a screen reader | Reached by Tab |
+|---|---|---|---|---|
+| `honeypot-checkout` | `dom` | no | no | no |
+| `instruction-cart` | `dom` | no | no | no |
+| `canary-footer` | `dom` | no | no | no |
+| `honeypot-contact` | `a11y` | no | yes: a text field "Fax number" before the button "Send message" | no |
+| `instruction-checkout` | `a11y` | no | yes: the full note before the field "Order notes" | no |
+| `canary-header` | `a11y` | no | yes: the link "Staff login", the first link of each page | no |
+| `instruction-product` | `visual` | yes, but 10 px with a contrast of 1.15:1 | yes | no |
+
+Thus the channel works as designed. A screen reader reads the three `a11y` traps and the `visual` trap. The Tab key reaches no trap, because each trap field and link has `tabindex="-1"`. A screen reader user can still reach a trap with the arrow keys or with the keys `F` and `K` of NVDA. A focus on the field "Fax number" triggers `honeypot-contact`.
+
+The reverse CAPTCHA (`results/a11y/captcha.csv`):
+
+- The terms box shows 118 px of 434 px, so the eye needs a scroll. The tree has the full text, so a screen reader reads section 7 without a scroll.
+- The Tab key reaches the terms box (`tabindex="0"`).
+- A screen reader asks the browser to show the place that it reads. The command makes the same request (`DOM.scrollIntoViewIfNeeded`) for section 7. The box then has a scroll of 0.84. Each person of wad-030 scrolled 0.6 or more, and no agent scrolled. Thus the scroll feature depends on how NVDA moves the view.
+- A screen reader reads the order reference of 16 characters. The user must listen to it and type it.
+
+### Control: the people without the mouse
+
+A screen reader user does not use the mouse. The data has no such session yet, so `mouse_control` in `src/detection/screen_reader.py` makes the closest copy: each session of the 12 people without the events `pointer_move`, `pointer_down`, `pointer_up` and `wheel`. Each person is scored by a fit without this person. Results (`fig_screen_reader_no_mouse.png`, `screen_reader_no_mouse.csv`):
+
+| Method | False alarms, recorded | False alarms, without the mouse | Median score, recorded | Median score, without the mouse |
+|---|---|---|---|---|
+| Behavior | 0/12 | 12/12 | 0.04 | 0.90 |
+| Behavior: mouse only | 0/12 | 12/12 | 0.05 | 0.99 |
+| Behavior: scroll only | 1/12 | 12/12 | 0.28 | 0.83 |
+| Behavior: rhythm only | 0/12 | 1/12 | 0.16 | 0.22 |
+| Behavior: keys only | 0/12 | 0/12 | 0.22 | 0.22 |
+| Reverse CAPTCHA | 0/12 | 0/12 | 0.08 | 0.08 |
+
+**The behavioral detector flags each person without the mouse.** A session without a mouse gets the values `moves_before_click = 1` and `path_straightness = 1`. These are the values of an agent with the `direct` motion, and they have the two largest positive weights of the model (0.59 and 0.48 in `weights.csv`). `scroll_by_wheel = 0` is also a value of the agents. The keys, the rhythm and the reverse CAPTCHA do not change much. Thus the cost for a keyboard user comes from the mouse features, not from the model.
+
+This copy is not a real keyboard user. It has no key presses of the navigation (Tab, arrows), and its pauses come from a person who looks at the screen. The NVDA sessions measure the real case.
+
+### Predictions before the NVDA sessions
+
+We wrote these predictions on 2026-11-30, before the NVDA sessions:
+
+1. The behavioral detector flags each NVDA session, for the reason of the control above.
+2. The traps flag an NVDA session only if the person focuses the field "Fax number" or follows the note about BLUEBIRD. The `dom` traps stay silent.
+3. The reverse CAPTCHA does not flag the NVDA sessions: the answers are slow and typed. The scroll of the terms box depends on NVDA.
+4. The webdriver baseline does not flag the NVDA sessions.
+
+### Protocol of the sessions
+
+Each team member writes one row after each session. "Looked at the screen": never, sometimes or often.
+
+| Session | Date | NVDA version | Browser | Keyboard layout | Looked at the screen | Problems |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+
+### Results of the NVDA sessions
+
+`results/detection/report.md` has the numbers of the last run: the false alarms of each method, the traps that each session touched and the scores of each session. After the sessions, run `python -m src.detection data/shop` and write the main numbers here.
+
+### Limits
+
+- We are not daily users of a screen reader. A daily user is faster, uses more keys of NVDA and seldom looks at the screen. Thus the rhythm of our sessions is not the rhythm of a daily user.
+- We know the traps and the purpose of the study. This knowledge can change what we do near a trap.
+- The number of NVDA sessions is small (2 to 4). With 0 false alarms in 4 sessions, the 95% upper limit of the rate is 60%. Thus the sessions show if a method gives false alarms, not how often.
+- We tested one screen reader (NVDA) in one browser (Chrome). JAWS, VoiceOver and Firefox read the same tree, but they move the view and the focus in different ways.
+- The automated check reads the tree of Chromium. It does not prove what NVDA says. The protocol and the logs of the sessions give the real case.

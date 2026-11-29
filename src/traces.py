@@ -39,8 +39,9 @@ EXCLUDED.update({code: "the bot did not find an element: the page came late thro
     "ghMBQcjwxaJr", "jUokNnuQ-jXl")})
 # The versions of the agent (AGENT_VERSION in src/agent/agent.py) in the study. Older versions were tests.
 STUDY_AGENT_VERSIONS = {"2"}
-# The labels of the study: people, the LLM agent, and the scripted bot of wad-018 as a control.
-LABELS = ("human", "agent", "bot")
+# The labels of the study: people, the LLM agent, the scripted bot of wad-018 as a control,
+# and people with a screen reader (wad-023). The checks of the people apply to the label `screen_reader`.
+LABELS = ("human", "agent", "bot", "screen_reader")
 # The bot writes a step log in the format of the agent, so the same checks apply to it.
 AUTOMATED = ("agent", "bot")
 # Notes of sessions that only tested the setup.
@@ -257,8 +258,9 @@ def main():
     groups.to_csv(Path(args.out).with_name("session_summary.csv"), index=False)
     print("\n" + groups.astype(object).fillna("").to_string(index=False))
     study = table[table.in_study]
-    print(f"\nIn the study: {(study.label == 'human').sum()} human, {(study.label == 'agent').sum()} agent and"
-          f" {(study.label == 'bot').sum()} bot sessions. Not in the study: {(~table.in_study).sum()}. Written: {args.out}")
+    print(f"\nIn the study: {(study.label == 'human').sum()} human, {(study.label == 'agent').sum()} agent,"
+          f" {(study.label == 'bot').sum()} bot and {(study.label == 'screen_reader').sum()} screen reader sessions."
+          f" Not in the study: {(~table.in_study).sum()}. Written: {args.out}")
 
 
 if __name__ == "__main__":

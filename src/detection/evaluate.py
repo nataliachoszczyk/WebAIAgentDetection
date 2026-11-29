@@ -54,7 +54,7 @@ def predict(detectors, sessions, labels):
 
 
 def who(label):
-    return {"human": "people", "agent": "agents", "bot": "bot"}[label]
+    return {"human": "people", "agent": "agents", "bot": "bot", "screen_reader": "screen reader"}[label]
 
 
 def rate_table(pred, by=()):

@@ -1,0 +1,28 @@
+method,kind,flagged,sessions,rate,low,high
+webdriver,people,0,12,0.0,0.0,0.2646484693970512
+webdriver,screen reader,0,0,,,
+webdriver,agents,40,120,0.3333333333333333,0.24993508930271457,0.42517828783635164
+traps,people,0,12,0.0,0.0,0.2646484693970512
+traps,screen reader,0,0,,,
+traps,agents,37,120,0.30833333333333335,0.22725511963383174,0.3991367645319521
+captcha,people,0,12,0.0,0.0,0.2646484693970512
+captcha,screen reader,0,0,,,
+captcha,agents,84,120,0.7,0.6096038905778616,0.7802435007594767
+behavior,people,0,12,0.0,0.0,0.2646484693970512
+behavior,screen reader,0,0,,,
+behavior,agents,120,120,1.0,0.9697270274225799,1.0
+behavior: mouse,people,0,12,0.0,0.0,0.2646484693970512
+behavior: mouse,screen reader,0,0,,,
+behavior: mouse,agents,119,120,0.9916666666666667,0.954444486766407,0.9997890405218783
+behavior: keys,people,0,12,0.0,0.0,0.2646484693970512
+behavior: keys,screen reader,0,0,,,
+behavior: keys,agents,96,120,0.8,0.7171901091020599,0.8674524324552813
+behavior: rhythm,people,0,12,0.0,0.0,0.2646484693970512
+behavior: rhythm,screen reader,0,0,,,
+behavior: rhythm,agents,107,120,0.8916666666666667,0.8218725616110574,0.941041693770915
+behavior: scroll,people,1,12,0.08333333333333333,0.0021075932318602286,0.38479616515094406
+behavior: scroll,screen reader,0,0,,,
+behavior: scroll,agents,84,120,0.7,0.6096038905778616,0.7802435007594767
+any layer,people,0,12,0.0,0.0,0.2646484693970512
+any layer,screen reader,0,0,,,
+any layer,agents,120,120,1.0,0.9697270274225799,1.0

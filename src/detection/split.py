@@ -37,10 +37,14 @@ class Session:
 
 def group_of(s):
     """The group of a session for the split and the tables: people, or the model with the browser and the motion."""
-    if s["label"] == "human":
-        return "human"
+    if s["label"] in ("human", "screen_reader"):
+        return s["label"]
     name = s["label"] if s["label"] == "bot" else s["model"].split("/")[-1]
     return f"{name} {s['browser']}/{s['motion']}"
+
+
+# The labels that no detector uses for a fit.
+CONTROLS = ("bot", "screen_reader")
 
 
 def _rank_key(code):
@@ -51,13 +55,13 @@ def assign_parts(table):
     """Each session is one person or one agent run, so the split by session is a split by person and by run.
 
     In each group, the sessions in the order of a hash of the code go to `test` and `design` in turn.
-    Thus each group has sessions in both parts. The bot is a control and goes only to `test`.
+    Thus each group has sessions in both parts. The bot and the screen reader sessions are controls and go only to `test`.
     """
     parts = {}
     for _, rows in table.groupby("group"):
         codes = sorted(rows.session, key=_rank_key)
         for i, code in enumerate(codes):
-            parts[code] = "test" if rows.label.iloc[0] == "bot" or i % 2 == 0 else "design"
+            parts[code] = "test" if rows.label.iloc[0] in CONTROLS or i % 2 == 0 else "design"
     return table.session.map(parts)
 
 
@@ -105,14 +109,22 @@ def fingerprint(events):
             "headless_ua": any("HeadlessChrome" in (ua or "") for ua in agents)}
 
 
-def load(data_dir="data/shop"):
+# The labels of the main measurement. The screen reader sessions of wad-023 have their own measurement
+# (src/detection/screen_reader.py), so that they do not change the split and the rates of wad-031.
+MAIN_LABELS = ("human", "agent", "bot")
+
+
+def load(data_dir="data/shop", labels=MAIN_LABELS):
     """Return the sessions for the detectors (code -> Session) and the label table (one row for each session)."""
-    table = pd.DataFrame(study_sessions(data_dir))
+    columns = ["session", "part", "label", "group", "model", "browser", "motion"]
+    table = pd.DataFrame([s for s in study_sessions(data_dir) if s["label"] in labels])
+    if table.empty:
+        return {}, pd.DataFrame(columns=columns)
     table["group"] = table.apply(group_of, axis=1)
     table["part"] = assign_parts(table)
     sessions = {}
     for code, part in zip(table.session, table.part):
         events = read_jsonl(Path(data_dir) / "events" / f"{code}.jsonl")
         sessions[code] = Session(code, part, detector_view(events), fingerprint(events))
-    labels = table[["session", "part", "label", "group", "model", "browser", "motion"]].reset_index(drop=True)
+    labels = table[columns].reset_index(drop=True)
     return sessions, labels

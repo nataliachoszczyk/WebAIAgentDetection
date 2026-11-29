@@ -8,7 +8,8 @@ from .server import make_server
 from .store import Store
 
 DEFAULT_DATA_DIR = "data/shop"
-LABELS = ["human", "agent", "bot"]
+# "screen_reader": a person with a screen reader (wad-023). The detectors do not use these sessions for a fit.
+LABELS = ["human", "agent", "bot", "screen_reader"]
 
 
 def end_of_day(text):
@@ -23,12 +24,12 @@ def show_time(ms):
 
 def status(store):
     sessions = list(store.sessions().values())
-    print(f"{'label':8} {'sessions':>8} {'started':>8} {'ordered':>8} {'done':>8}")
+    print(f"{'label':13} {'sessions':>8} {'started':>8} {'ordered':>8} {'done':>8}")
     for label in LABELS:
         group = [s for s in sessions if s.get("label") == label]
         if group:
             counts = [sum(1 for s in group if s.get(k)) for k in ("started", "ordered", "closed")]
-            print(f"{label:8} {len(group):8} {counts[0]:8} {counts[1]:8} {counts[2]:8}")
+            print(f"{label:13} {len(group):8} {counts[0]:8} {counts[1]:8} {counts[2]:8}")
     now = time.time() * 1000
     for secret, join in store.joins().items():
         used = store.join_sessions(secret)

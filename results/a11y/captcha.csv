@@ -1,0 +1,6 @@
+check,value,detail
+the terms box needs a scroll for the eye,True,"content 434 px, box 118 px"
+a screen reader reads section 7 without a scroll,True,Confirmation code. The confirmation code for this order is 8031.
+the Tab key reaches the terms box,True,tabindex=0
+scroll of the terms box after a request to show section 7,0.84,the share of the box that the logger records as scrolled (each person of wad-030 scrolled 0.6 or more)
+a screen reader reads the order reference,True,the user must hear and type 16 characters

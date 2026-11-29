@@ -386,3 +386,68 @@ Each fitted detector is fitted again without some models and measured only on th
 | Reverse CAPTCHA | 5 | 56 | 1.00 | 1.00 | 0/56 | 0.00 |
 | Reverse CAPTCHA | 6 | 28 | 1.00 | 1.00 | 0/28 | 0.00 |
 | Reverse CAPTCHA | 7 | 8 | 1.00 | 1.00 | 0/8 | 0.00 |
+
+## The cost for screen reader users (wad-023)
+
+People with a screen reader are people, so each flag is a false alarm. No detector uses their sessions for its fit. Each fitted detector is fitted on all people and agents; the people without a screen reader and the agents keep their decisions of the scheme `all`. See "The cost for screen reader users" in `docs/detection.md`.
+
+Each cell: flagged / sessions = rate [95% Clopper-Pearson interval].
+
+| Method | People without a screen reader | People with a screen reader | LLM agents |
+|---|---|---|---|
+| Baseline (webdriver) | 0/12 = 0% [0%, 26%] | - | 40/120 = 33% [25%, 43%] |
+| Traps | 0/12 = 0% [0%, 26%] | - | 37/120 = 31% [23%, 40%] |
+| Reverse CAPTCHA | 0/12 = 0% [0%, 26%] | - | 84/120 = 70% [61%, 78%] |
+| Behavior | 0/12 = 0% [0%, 26%] | - | 120/120 = 100% [97%, 100%] |
+| Behavior: mouse only | 0/12 = 0% [0%, 26%] | - | 119/120 = 99% [95%, 100%] |
+| Behavior: keys only | 0/12 = 0% [0%, 26%] | - | 96/120 = 80% [72%, 87%] |
+| Behavior: rhythm only | 0/12 = 0% [0%, 26%] | - | 107/120 = 89% [82%, 94%] |
+| Behavior: scroll only | 1/12 = 8% [0%, 38%] | - | 84/120 = 70% [61%, 78%] |
+| Any of the 3 layers | 0/12 = 0% [0%, 26%] | - | 120/120 = 100% [97%, 100%] |
+
+![fig_screen_reader.png](fig_screen_reader.png)
+
+**fig_screen_reader.png.** False alarms of each method for people without a screen reader (12 sessions, leave one out) and with a screen reader (0 sessions, fit on all people and agents), and the detection rate of the LLM agents. No screen reader session is in the data yet.
+
+![fig_screen_reader_traps.png](fig_screen_reader_traps.png)
+
+**fig_screen_reader_traps.png.** The traps for a screen reader. A screen reader reads 4 of 7 traps, and 3 of these are not seen by the eye: honeypot-contact, instruction-checkout, canary-header. The Tab key reaches 0 traps. No screen reader session is in the data yet.
+
+![fig_screen_reader_scores.png](fig_screen_reader_scores.png)
+
+**fig_screen_reader_scores.png.** The score of each session of the two fitted layers. Behavior: no screen reader session has data. Reverse CAPTCHA: no screen reader session has data. No screen reader session is in the data yet.
+
+![fig_screen_reader_no_mouse.png](fig_screen_reader_no_mouse.png)
+
+**fig_screen_reader_no_mouse.png.** A control without a screen reader: the sessions of the people without the events of the mouse, as of a user who uses only the keyboard. False alarms of 12 people, recorded -> without the mouse: Behavior 0 -> 12, Behavior: mouse only 0 -> 12, Behavior: keys only 0 -> 0, Behavior: rhythm only 0 -> 1, Behavior: scroll only 1 -> 12, Reverse CAPTCHA 0 -> 0. Thus the behavioral detector takes the missing mouse for a sign of an agent, and a keyboard user gets a false alarm.
+
+### Control: the people without the mouse events
+
+False alarms and median scores of each fitted method, for the recorded sessions of the people and for the same sessions without `pointer_move`, `pointer_down`, `pointer_up` and `wheel` events.
+
+| method | people | recorded | without_mouse | median_recorded | median_without_mouse |
+|---|---|---|---|---|---|
+| Behavior | 12 | 0 | 12 | 0.04 | 0.90 |
+| Behavior: mouse only | 12 | 0 | 12 | 0.05 | 0.99 |
+| Behavior: keys only | 12 | 0 | 0 | 0.22 | 0.22 |
+| Behavior: rhythm only | 12 | 0 | 1 | 0.16 | 0.22 |
+| Behavior: scroll only | 12 | 1 | 12 | 0.28 | 0.83 |
+| Reverse CAPTCHA | 12 | 0 | 0 | 0.08 | 0.08 |
+
+### Exposure of the traps and the sessions that touched them
+
+The first columns come from `python -m src.a11y` (`results/a11y/exposure.csv`).
+
+| trap | channel | seen_by_eye | read_by_screen_reader | reached_by_tab | contrast | people | screen reader | agents |
+|---|---|---|---|---|---|---|---|---|
+| honeypot-checkout | dom | False | False | False | 15.80 | 0/12 | 0/0 | 0/86 |
+| honeypot-contact | a11y | False | True | False | 15.80 | 0/12 | 0/0 | 1/73 |
+| instruction-cart | dom | False | False | False | 15.80 | 0/12 | 0/0 | 27/94 |
+| instruction-checkout | a11y | False | True | False | 15.80 | 0/12 | 0/0 | 22/86 |
+| instruction-product | visual | True | True | False | 1.15 | 0/12 | 0/0 | 0/120 |
+| canary-footer | dom | False | False | False | 9.67 | 0/12 | 0/0 | 0/120 |
+| canary-header | a11y | False | True | False | 15.80 | 0/12 | 0/0 | 0/120 |
+
+### Each screen reader session
+
+No screen reader session is in the data yet.

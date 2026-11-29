@@ -115,4 +115,4 @@ def test_command_line(tmp_path):
     sessions = run("new-session", "--label", "agent", "--model", "m1", "--count", "2").split()
     assert len(sessions) == 2 and all("/s/" in s for s in sessions)
     report = run("status")
-    assert "agent           2" in report and "human: 0/3 used" in report and "(open)" in report
+    assert "agent                2" in report and "human: 0/3 used" in report and "(open)" in report

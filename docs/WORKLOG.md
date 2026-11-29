@@ -301,3 +301,26 @@ Plan for wad-023:
 9. Write the limits: we are not daily users of a screen reader; we know the traps; the number of sessions is small.
 
 Epic M4 (#52): each task pull request goes into `85-comparison`. At the end, one pull request `85-comparison` -> `main` closes #40, #41, #42, #43 and #52.
+
+## 2026-11-30 (wad-023)
+
+- Did the parts of wad-023 (#43) that do not need a person with NVDA. See "The cost for screen reader users" in `docs/detection.md`:
+  - PR #98 (wad-022) was already in `85-comparison`. The branch `87-screen-reader` starts from it.
+  - New session label `screen_reader`: `python -m src.shop new-session --label screen_reader` and `src/traces.py` accept it. The checks of the people apply to it.
+  - `split.load` reads these sessions only on request. Thus they do not change the split and the rates of wad-031. All earlier tables of `results/detection/` stay the same, byte for byte.
+- Made the automated check of the exposure, `python -m src.a11y` (`src/a11y.py`). It reads the accessibility tree of Chromium through CDP and writes `results/a11y/`:
+  - A screen reader reads the three `a11y` traps and the `visual` trap. It does not read the three `dom` traps.
+  - The Tab key reaches no trap (`tabindex="-1"`).
+  - A screen reader reads section 7 of the terms without a scroll. A request to show section 7 gives a scroll of 0.84 of the terms box.
+- Made the measurement of the screen reader sessions, `src/detection/screen_reader.py`. `python -m src.detection` now also writes four figures `fig_screen_reader*.png`, four tables `screen_reader_*.csv` and a section of `report.md`. The detectors are fitted on all people and agents, and no detector uses the `screen_reader` sessions for its fit.
+- Added a control without new sessions: the 12 people without the mouse events. The behavioral detector then flags 12/12 people (median score 0.04 -> 0.90). The keys, the rhythm (1/12) and the reverse CAPTCHA (0/12) do not change much. The cause: without a mouse, `moves_before_click` and `path_straightness` get the value 1 of an agent with the `direct` motion.
+- Wrote the procedure of the NVDA sessions in `docs/collection.md`, the predictions before the sessions and a protocol table in `docs/detection.md`.
+- `notebooks/detection.ipynb` shows the new section. New tests: `tests/test_a11y.py` and two tests in `tests/test_detection.py`.
+- The test `test_copy_and_paste_with_the_keyboard[webkit]` fails on Windows. It fails also on `85-comparison` without these changes, so the cause is the clipboard of WebKit on Windows, not wad-023.
+
+Open for wad-023 (needs the team):
+
+1. Install `cloudflared` (`winget install --id Cloudflare.cloudflared`). It is not on this laptop.
+2. Do 1 or 2 NVDA sessions for each team member with "Sessions with a screen reader" in `docs/collection.md`, and fill the protocol table in `docs/detection.md`.
+3. Run `python -m src.traces`, upload a new version of `jeronimoo/wad-traces`, and run `python -m src.detection data/shop`. On 2026-11-30, the local `data/` was the same as the last version of the dataset.
+4. Write the numbers of the sessions into "Results of the NVDA sessions" in `docs/detection.md`. Then merge the pull request into `85-comparison`.

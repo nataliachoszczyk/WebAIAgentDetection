@@ -1,6 +1,6 @@
-"""Run the full analysis of wad-031 on the data folder. See docs/detection.md.
+"""Run the full analysis of wad-031, wad-022 and wad-023 on the data folder. See docs/detection.md.
 
-Run: python -m src.detection [data folder] [--out results/detection]
+Run: python -m src.detection [data folder] [--out results/detection] [--a11y results/a11y]
 """
 
 import argparse
@@ -8,7 +8,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from src.detection import detectors, evaluate, report, split, transfer
+from src.detection import detectors, evaluate, report, screen_reader, split, transfer
 
 
 def methods():
@@ -30,6 +30,7 @@ def main():
     parser = argparse.ArgumentParser(prog="python -m src.detection")
     parser.add_argument("data", nargs="?", default="data/shop")
     parser.add_argument("--out", default="results/detection")
+    parser.add_argument("--a11y", default="results/a11y", help="the output folder of python -m src.a11y")
     args = parser.parse_args()
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
@@ -56,6 +57,7 @@ def main():
     missed.to_csv(out / "missed.csv", index=False)
     captions = report.write(out, labels, pred, rates, group_rates, hits, features, weights, people, missed)
     captions.update(transfer.write(out, sessions, labels, pred))
+    captions.update(screen_reader.write(out, args.data, args.a11y, detectors_, sessions, labels, pred, LAYERS))
 
     with pd.option_context("display.width", 250, "display.max_columns", 20):
         print(show(rates).to_string())

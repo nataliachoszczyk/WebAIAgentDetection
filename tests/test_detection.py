@@ -228,3 +228,39 @@ def test_transfer_predict_and_figures(tmp_path):
     captions = transfer.write(tmp_path, sessions, labels, pred)
     assert len(captions) == 5 and all((tmp_path / name).exists() for name in captions)
     assert "## Transfer to new models (wad-022)" in (tmp_path / "report.md").read_text(encoding="utf-8")
+
+
+def test_screen_reader_sessions_are_scored_but_not_fitted(tmp_path):
+    from src.detection import evaluate, screen_reader
+    from src.detection.__main__ import LAYERS, methods
+    sessions, labels = transfer_data()
+    pred = evaluate.combine(evaluate.predict(methods(), sessions, labels), "any layer", LAYERS)
+    # A keyboard user: no mouse, slow keys, a scroll of the terms box and a touch of the a11y honeypot.
+    keys = [{"type": "key_down", "ms": 1000 + 400 * i + 90 * (i % 3), "key": "char"} for i in range(20)]
+    events = view(*keys, {"type": "page_view", "ms": 0, "path": "/contact.html"},
+                  {"type": "trap", "ms": 9000, "trap": "honeypot-contact", "action": "focus"})
+    events += captcha_try(90000, 19, 25, 0.8)
+    sr_sessions = {"sr0": split.Session("sr0", "test", events)}
+    sr_labels = pd.DataFrame([{"session": "sr0", "part": "test", "label": "screen_reader", "group": "screen_reader",
+                               "model": None, "browser": None, "motion": None}])
+    sp = screen_reader.predict(methods(), sessions, labels, sr_sessions, sr_labels, pred, LAYERS)
+    own = sp[sp.kind == "screen reader"].set_index("method")
+    assert own.loc["traps", "flag"] and own.loc["any layer", "flag"]       # a false alarm of the trap layer
+    assert set(sp.kind) == {"people", "agents", "screen reader"}
+    assert len(sp[sp.kind == "people"]) == len(screen_reader.RATE_METHODS) * 3 - 3 + 3   # scheme `all` of each person
+    rates = screen_reader.rate_table(sp).set_index(["method", "kind"])
+    assert rates.loc[("traps", "screen reader"), "flagged"] == 1 and rates.loc[("traps", "people"), "flagged"] == 0
+    traps = screen_reader.trap_table(sp, sessions, sr_sessions, None).set_index("trap")
+    assert traps.loc["honeypot-contact", "screen reader"] == "1/1"
+    assert "honeypot-contact" in screen_reader.caption_traps(traps.reset_index())
+    screen_reader.fig_rates(rates.reset_index(), tmp_path / "rates.png")
+    screen_reader.fig_traps(traps.reset_index(), tmp_path / "traps.png")
+    screen_reader.fig_scores(sp, tmp_path / "scores.png")
+    assert all((tmp_path / f).exists() for f in ("rates.png", "traps.png", "scores.png"))
+
+
+def test_screen_reader_captions_without_sessions():
+    from src.detection import screen_reader
+    rows = [{"method": m, "kind": k, "flagged": 0, "sessions": 0 if k == "screen reader" else 5, "rate": np.nan,
+             "low": np.nan, "high": np.nan} for m in screen_reader.RATE_METHODS for k in screen_reader.KINDS]
+    assert screen_reader.NONE_YET in screen_reader.caption_rates(pd.DataFrame(rows))
