@@ -57,16 +57,27 @@ There are two schemes:
 | `test` | on the `design` part | on the `test` part. This is the main result. |
 | `all` | a fitted detector is fitted on all other sessions (leave one out) | on all sessions. This scheme uses all people, so its intervals are smaller. |
 
-A detector without parameters gives the same decisions in both schemes.
+A detector without parameters gives the same decisions in both schemes. The bot sessions are only in the `test` part. No detector uses them for its fit.
 
-The command writes these files:
+The method `any layer` flags a session if the trap detector, the reverse CAPTCHA detector or the behavioral detector flags it. It does not use the baseline, because the baseline reads the browser fingerprint.
+
+The command writes these files into `results/detection/`:
 
 | File | Content |
 |---|---|
 | `split.csv` | The part, the label and the group of each session |
 | `predictions.csv` | The score and the decision of each detector for each session and scheme |
-| `rates.csv` | The rates for each detector, scheme and kind of user (people, agents) |
+| `rates.csv` | The rates for each detector, scheme and kind of user (people, agents, bot) |
 | `rates_by_group.csv` | The same rates for each group (each model with each browser and motion) |
+| `features_behavior.csv`, `features_captcha.csv` | The features of each session |
+| `weights.csv` | The weights of the fitted models of the `test` scheme |
+| `trap_hits.csv` | The hits of each trap for each model |
+| `people.csv` | The score and the decision of each method for each person: the false alarms |
+| `missed.csv` | The agent and bot sessions that each method did not flag, for each group |
+| `fig_*.png` | The figures |
+| `report.md` | All tables and figures, with captions made from the numbers of the run. Use it for the appendix. |
+
+`notebooks/detection.ipynb` only shows these files. It does not compute results.
 
 ## The baseline (wad-014)
 
@@ -96,6 +107,19 @@ The model is small because there are few people: the features have a standard sc
 
 The command writes the features of each session into `features_behavior.csv` and the weights of the model of the `test` scheme into `weights.csv`.
 
+### Ablation
+
+The command also fits the same model on one group of features only (`BEHAVIOR_GROUPS` in `src/detection/detectors.py`):
+
+| Group | Features |
+|---|---|
+| `mouse` | `hold_ms`, `hold_spread_ms`, `moves_per_click`, `moves_before_click`, `path_straightness` |
+| `keys` | `chars_per_input`, `key_gap_cv`, `untrusted_share` |
+| `rhythm` | `pause_cv`, `idle_share` |
+| `scroll` | `scroll_by_wheel` |
+
+The ablation shows which kind of behavior finds the agent. The bot has the same mouse and keys as the agent, but no pause for a model. Thus a group that flags the agents but not the bot finds a sign of the model, not of the automation.
+
 Limits:
 
 - The features use positions in window shares, not in pixels. Thus a different window size does not change them. A touch screen still changes them: a person on a phone has few `pointer_move` events and no wheel.
@@ -117,7 +141,7 @@ The command writes `trap_hits.csv`: for each model and for the people, the numbe
 | `terms_scroll` | The largest part of the terms box that the user scrolled (0 to 1) | The code is in section 7, at the end of a small box. An agent reads the full text in the tree and does not scroll the box. |
 | `retype_keys_per_char` | Key presses in the field of the order reference, for each character of the answer | `fill` gives no key press. |
 | `pasted` | A paste into a field of the check | People copy the reference. |
-| `answer_log10_s` | The time from the first view of the check to the first attempt with an answer (log10 of seconds) | A model answers all three checks in one step. |
+| `answer_log10_s` | The time from the first view of the check to the first attempt with an answer (log10 of seconds, at least 0.1 s) | A model answers all three checks in one step. |
 | `empty_tries` | Attempts with no answer in the three fields | Some small models press "Place order" before they fill the check. |
 | `tries` | All attempts | |
 
@@ -159,3 +183,32 @@ Limits:
 
 - The bot ran on a different laptop (Windows) than the agents (Linux). The detectors do not read the fields of the setup, but the speed of the laptop can change the times between events a little.
 - The bot knows the shop. A general bot that fills all fields and follows all links triggers the traps (see the test in `docs/test_page.md`).
+
+## Results (2026-11-29)
+
+The data: 8 people, 114 agent sessions of 8 models and 15 bot runs. `results/detection/report.md` has all tables and figures. The numbers below come from that run. After a run on new data, update this section.
+
+| Method | Agents, `test` part | People, `test` part | Agents, all | People, all | Bot |
+|---|---|---|---|---|---|
+| Baseline (webdriver) | 24/68 | 0/4 | 40/114 | 0/8 | 5/15 |
+| Traps | 23/68 | 0/4 | 37/114 | 0/8 | 0/15 |
+| Reverse CAPTCHA | 51/68 | 0/4 | 83/114 | 0/8 | 15/15 |
+| Behavior | 68/68 | 0/4 | 114/114 | 0/8 | 15/15 |
+| Behavior: rhythm only | 62/68 | 0/4 | 101/114 | 0/8 | 0/15 |
+| Any of the 3 layers | 68/68 | 0/4 | 114/114 | 0/8 | 15/15 |
+
+What the numbers show (each point has its figure or table in `report.md`):
+
+- **No method gave a false alarm, but the data cannot show a low FPR.** 0 of 8 people gives a 95% upper limit of 37% (0 of 4 in the `test` part: 60%). Thus the FPR claims are weak until more people come.
+- **The baseline finds only the `plain` browser** (40/40 `plain` agent runs, 0/74 `hidden` runs). The `hidden` browser hides both values.
+- **The traps find only some small models.** No Claude run touched a trap (0/45). Each Claude model showed the page of each trap in at least 14 of its 15 runs. The small models touched mostly the two hidden instructions (`fig_traps.png`). The bot touched no trap, because it does not read the text of the page.
+- **The reverse CAPTCHA flags each session that reaches it.** No agent or bot scrolled the terms box. Each person scrolled at least 0.6 of it (`fig_captcha.png`). 31 of 114 agent runs never reached the checkout, so the detector gave them no decision.
+- **The behavioral detector flags all agents, also with the `human` motion (35/35), but the margin is small.** The highest score of a person is 0.37 (the only session on a touch screen). The lowest score of an agent is 0.51 (`fig_behavior.png`).
+- **The rhythm is the sign of the model.** The rhythm features alone flag 101/114 agent sessions and 0/15 bot runs. The mouse features alone flag 113/114 agents and also 15/15 bot runs. Thus the mouse finds any script, and the rhythm finds the pauses of the model.
+
+Limits:
+
+- 8 people, mostly on a laptop with a mouse. One person used a phone, and the scroll features alone gave this person a false alarm (`behavior: scroll`).
+- Our `human` motion is simple: it moves the mouse only before a click. A better imitation can hide the mouse signals. The rhythm of the model stays.
+- We chose the features and the rules after a look at the summary of the logs (wad-030). The `test` part guards the fit, not this choice.
+- The agents ran on one Linux laptop and the bot on one Windows laptop. The detectors do not read the setup fields, but the network and the speed of the laptop can change the times a little.

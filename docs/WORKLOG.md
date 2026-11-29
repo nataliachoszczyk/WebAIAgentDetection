@@ -198,3 +198,11 @@
   - Docker was not available on this laptop. The shop ran on localhost behind `cloudflared` with HTTP/2, and we stopped both after the runs.
   - Uploaded the new data as version `wad-traces-2026-11-29.zip` of `jeronimoo/wad-traces`.
   - On the data of 2026-11-29, the behavioral and the reverse CAPTCHA detectors flag all 15 bot runs, and the traps flag none. Thus the traps find only the LLM agent, and the other two layers find any automated browser.
+- Measured TPR and FPR for all methods (wad-019, #39). See "The measurement" and "Results (2026-11-29)" in `docs/detection.md`:
+  - `python -m src.detection` now writes all tables, 5 figures and `results/detection/report.md` with captions made from the numbers. A caption gives a conclusion only if the numbers support it.
+  - New tables of the failures: `people.csv` (the score of each method for each person) and `missed.csv` (the missed agent and bot sessions).
+  - The method `any layer` combines the three layers. An ablation fits the behavioral model on each group of features.
+  - Fixed a fault of `detector_view`: the session time `ms` replaced the field `ms` of the `captcha` events. The field is now `answer_ms`. The decisions did not change, because the scroll of the terms box separates the groups.
+  - `notebooks/detection.ipynb` shows the results and only imports from `src/`.
+  - The rhythm features alone flag 101/114 agent sessions and 0/15 bot runs. Thus the pauses of the model are a sign of the LLM agent, and the mouse features find any script.
+  - No method gave a false alarm in 8 people, but the 95% upper limit of the FPR is 37%. More people are necessary for a low FPR claim.

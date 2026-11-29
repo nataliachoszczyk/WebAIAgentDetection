@@ -66,6 +66,7 @@ def detector_view(events):
 
     - The setup events and the window focus events are removed.
     - `ts` becomes `ms`, the time from the first event of the session. Thus the clock time of a run is not visible.
+      The field `ms` of a `captcha` event becomes `answer_ms`.
     - The pointer position becomes `fx`, `fy`: the share of the window width and height (0 to 1).
     - The scroll position becomes `fsy`: the scroll in window heights.
     - The text of fields and forms is removed. `len` stays.
@@ -84,6 +85,8 @@ def detector_view(events):
         if e["type"] in SETUP_EVENTS or e["type"] in EXCLUDED_BY_RULE:
             continue
         out = {k: v for k, v in e.items() if k not in DROPPED_FIELDS or (k == "value" and e["type"] in KEPT_VALUE_EVENTS)}
+        if "ms" in out:      # the time of the answer of a `captcha` event; `ms` is now the session time
+            out["answer_ms"] = out.pop("ms")
         out["ms"] = out.pop("ts") - t0
         w, h = sizes.get(e.get("page"), last)
         if "x" in e and w:

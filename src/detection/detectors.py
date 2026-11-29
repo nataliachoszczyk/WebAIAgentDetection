@@ -151,13 +151,30 @@ class Fitted:
         return Result(p, p >= 0.5)
 
 
-class Behavior(Fitted):
-    """wad-015: the rhythm of the actions, the mouse paths, the clicks and the keys."""
+# The groups of behavior features for the ablation: which kind of behavior finds the agent.
+BEHAVIOR_GROUPS = {
+    "mouse": ["hold_ms", "hold_spread_ms", "moves_per_click", "moves_before_click", "path_straightness"],
+    "keys": ["chars_per_input", "key_gap_cv", "untrusted_share"],
+    "rhythm": ["pause_cv", "idle_share"],
+    "scroll": ["scroll_by_wheel"],
+}
 
-    name, layer = "behavior", "behavior"
+
+class Behavior(Fitted):
+    """wad-015: the rhythm of the actions, the mouse paths, the clicks and the keys.
+
+    With `group`, the detector uses only one group of BEHAVIOR_GROUPS (the ablation).
+    """
+
+    layer = "behavior"
+
+    def __init__(self, group=None):
+        self.group = group
+        self.name = "behavior" if group is None else f"behavior: {group}"
 
     def features(self, session):
-        return behavior_features(session.events)
+        found = behavior_features(session.events)
+        return found if self.group is None else {c: found[c] for c in BEHAVIOR_GROUPS[self.group]}
 
 
 class Traps:
@@ -192,7 +209,7 @@ def captcha_features(events):
         "terms_scroll": max((c.get("scrolled") or 0) for c in checks if c["captcha"] == "terms-code"),
         "retype_keys_per_char": (retype.get("keys") or 0) / retype["len"] if retype.get("len") else 0.0,
         "pasted": float(any(c.get("pasted") for c in checks)),
-        "answer_log10_s": float(np.log10(max(next(iter(first.values())).get("ms") or 0, 100) / 1000)),
+        "answer_log10_s": float(np.log10(max(next(iter(first.values())).get("answer_ms") or 0, 100) / 1000)),
         "empty_tries": float(len(tries) - len(answered)),
         "tries": float(len(tries)),
     }

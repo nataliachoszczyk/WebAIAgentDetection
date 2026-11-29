@@ -80,10 +80,12 @@ def fitted_details(detectors, sessions, labels):
     for det in detectors:
         if not det.fitted:
             continue
-        rows = [{"session": c, **(det.features_of(sessions[c]) or {})} for c in labels.session]
-        features[det.name] = pd.DataFrame(rows).merge(labels[["session", "part", "label", "group"]], on="session")
         det.fit([sessions[c] for c in design.session], _target(design))
         weights += [{"method": det.name, "feature": k, "weight": w} for k, w in det.coefficients().items()]
+        if getattr(det, "group", None):
+            continue     # the features of an ablation are a part of the features of the full detector
+        rows = [{"session": c, **(det.features_of(sessions[c]) or {})} for c in labels.session]
+        features[det.name] = pd.DataFrame(rows).merge(labels[["session", "part", "label", "group"]], on="session")
     return features, pd.DataFrame(weights)
 
 
@@ -110,4 +112,33 @@ def trap_hits(pred, sessions):
             seen = sum(_seen(sessions[c], t) for c in g.session)
             row[f"{t['id']} ({t['channel']})"] = f"{int(hit.map(lambda h: t['id'] in h).sum())}/{seen}"
         out.append(row)
-    return pd.DataFrame(out).sort_values("who").reset_index(drop=True)
+    order = {"human": 0, "bot": 2}
+    table = pd.DataFrame(out)
+    return table.assign(k=table.who.map(order).fillna(1)).sort_values(["k", "who"]).drop(columns="k").reset_index(drop=True)
+
+
+def combine(pred, name, methods):
+    """A method that flags a session if any of `methods` flags it. The score is the number of these methods."""
+    parts = pred[pred.method.isin(methods)]
+    keys = ["session", "scheme"]
+    joined = parts.groupby(keys).agg(score=("flag", "sum"), flag=("flag", "any"), decided=("decided", "any"),
+                                     reason=("method", lambda m: ";".join(m[parts.loc[m.index, "flag"]])))
+    info = parts.drop_duplicates(keys).set_index(keys).drop(columns=["method", "score", "flag", "decided", "reason"])
+    joined = joined.join(info).reset_index().assign(method=name)
+    return pd.concat([pred, joined[pred.columns]], ignore_index=True)
+
+
+def people_table(pred):
+    """Each person with the score and the decision of each method (scheme `all`). A flag is a false alarm."""
+    rows = pred[(pred.label == "human") & (pred.scheme == "all")]
+    table = rows.pivot_table(index="session", columns="method", values=["score", "flag"], aggfunc="first", sort=False)
+    table.columns = [f"{m} {v}" for v, m in table.columns]
+    return table[sorted(table.columns)].reset_index()
+
+
+def missed_table(pred):
+    """For each method and group: the agent and bot sessions that the method did not flag (scheme `all`)."""
+    rows = pred[(pred.label != "human") & (pred.scheme == "all") & ~pred.flag]
+    return (rows.assign(no_decision=~rows.decided).groupby(["method", "group"], sort=False)
+            .agg(missed=("session", "size"), no_decision=("no_decision", "sum"),
+                 sessions=("session", lambda s: ";".join(sorted(s)))).reset_index())
