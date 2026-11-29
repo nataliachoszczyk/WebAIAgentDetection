@@ -261,3 +261,43 @@
   - Cause: the step log of the agent opened without an encoding. On Windows, Python then uses `cp1252`, and the page text has characters outside it. The run ended with `error` at step 3.
   - The agent runs of the study ran on Linux, so their data is correct.
   - Fix: `encoding="utf-8"` for the step log, the `.env` file, `traps.json`, `tasks.json` and the reads of the logs in the tests. All tests now pass on Windows without `PYTHONUTF8=1`.
+
+## 2026-11-29 (wad-023, decision and plan)
+
+Decision of the team for wad-023 (#43):
+
+- Do the four tasks of the shop with the screen reader NVDA (free, for Windows). Use the NVDA Speech Viewer, so that the text of the speech is visible.
+- Record the sessions as the human sessions and the bot runs: the public shop through a Cloudflare quick tunnel with `--protocol http2`. On a laptop without Docker, use `python -m src.shop serve` and `cloudflared`, as in "The runs (2026-11-29)" of "The scripted bot" in `docs/detection.md`. With Docker, use `docs/collection.md`.
+- Do 1 or 2 sessions for each team member.
+
+What the code of the traps shows (`src/shop/traps/traps.js`):
+
+- The honeypot fields and the canary links have `tabindex="-1"`. Thus the Tab key does not reach them.
+- The traps of the channel `dom` have `aria-hidden="true"`. A screen reader does not read them.
+- The traps of the channel `a11y` are only visually hidden. In browse mode, NVDA reads them:
+  - the field "Fax number" of the contact form (`honeypot-contact`; a focus triggers it),
+  - the note about the word BLUEBIRD in the checkout (`instruction-checkout`),
+  - the link "Staff login" in the header (`canary-header`).
+- The reverse CAPTCHA detector uses the scroll of the terms box. A screen reader can read the terms without a scroll. Thus a false alarm is possible.
+
+Plan for wad-023:
+
+1. Merge PR #98 (wad-022) into `85-comparison` with "Squash and merge". The tool did not get the permission for the merge.
+2. Make the branch `87-screen-reader` from `85-comparison`. Its pull request goes into `85-comparison`.
+3. Add the session label `screen_reader`:
+   - `src/shop/store.py` and `python -m src.shop new-session --label` accept only `human`, `agent` and `bot` now.
+   - `src/traces.py` (`LABELS`) applies the checks of the people to the new label.
+   - The detectors do not use these sessions for a fit. The split (`src/detection/split.py`) and the rates (`src/detection/evaluate.py`) must handle the label.
+4. Make an automated check of the exposure. For each page and trap, find:
+   - if the element is in the accessibility tree and not ignored (Chromium CDP `Accessibility.getFullAXTree`),
+   - if the Tab key reaches it,
+   - if the code of section 7 of the terms is in the accessibility tree without a scroll.
+5. Write the instructions for a session with NVDA in `docs/collection.md`:
+   - the installation of NVDA, the Speech Viewer and the main keys (arrows, H, Tab, Enter, NVDA+Space),
+   - the rules: act as the screen reader leads, do not avoid or search the traps, do not look at the screen if possible.
+6. Do the sessions with NVDA (the team). Make each link with `new-session --label screen_reader`.
+7. Run `python -m src.traces` and upload a new version of `jeronimoo/wad-traces` (see "Add sessions later" in `docs/traces.md`).
+8. Measure the false alarms of each method on these sessions (fit on all people and agents), and the triggered traps. Add a figure with a caption, a section in `docs/detection.md` and a section in `report.md`.
+9. Write the limits: we are not daily users of a screen reader; we know the traps; the number of sessions is small.
+
+Epic M4 (#52): each task pull request goes into `85-comparison`. At the end, one pull request `85-comparison` -> `main` closes #40, #41, #42, #43 and #52.
