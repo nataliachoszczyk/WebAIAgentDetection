@@ -12,7 +12,7 @@ from src.detection import detectors, evaluate, split
 
 
 def methods():
-    return [detectors.Baseline(), detectors.Behavior()]
+    return [detectors.Baseline(), detectors.Behavior(), detectors.Traps()]
 
 
 def show(table):
@@ -41,6 +41,7 @@ def main():
     for name, table in features.items():
         table.to_csv(out / f"features_{name}.csv", index=False)
     weights.to_csv(out / "weights.csv", index=False)
+    evaluate.trap_hits(pred, sessions).to_csv(out / "trap_hits.csv", index=False)
 
     with pd.option_context("display.width", 250, "display.max_columns", 20):
         print(show(rates).to_string())
