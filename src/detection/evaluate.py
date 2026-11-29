@@ -68,3 +68,17 @@ def rate_table(pred, by=()):
         rows.append({**dict(zip(keys, key)), "flagged": k, "sessions": n, "rate": k / n, "low": low, "high": high,
                      "decided": int(g.decided.sum())})
     return pd.DataFrame(rows)
+
+
+def fitted_details(detectors, sessions, labels):
+    """The features of each session and the weights of the `test` model, for each fitted detector."""
+    design = labels[labels.label.isin(["human", "agent"]) & (labels.part == "design")]
+    features, weights = {}, []
+    for det in detectors:
+        if not det.fitted:
+            continue
+        rows = [{"session": c, **(det.features_of(sessions[c]) or {})} for c in labels.session]
+        features[det.name] = pd.DataFrame(rows).merge(labels[["session", "part", "label", "group"]], on="session")
+        det.fit([sessions[c] for c in design.session], _target(design))
+        weights += [{"method": det.name, "feature": k, "weight": w} for k, w in det.coefficients().items()]
+    return features, pd.DataFrame(weights)

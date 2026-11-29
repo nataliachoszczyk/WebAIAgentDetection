@@ -73,3 +73,31 @@ The command writes these files:
 `Baseline` in `src/detection/detectors.py` flags a session if `navigator.webdriver` is `true` or the user agent has `HeadlessChrome`. Simple bot protection does this check. It is the only detector that reads the browser fingerprint (see the comment on issue #34).
 
 The `plain` browser of our agent shows both values. The `hidden` browser hides both. Thus the baseline finds only the `plain` runs. This result is expected: it shows the limit of the baseline, not a fault of the measurement.
+
+## The behavioral detector (wad-015)
+
+`Behavior` in `src/detection/detectors.py` computes 11 features of each session from `detector_view` (`behavior_features`). Then a logistic regression gives the probability of an agent. The decision is "agent" if the probability is 0.5 or more.
+
+| Feature | What it measures | Why an agent can differ |
+|---|---|---|
+| `hold_ms` | The median time from `pointer_down` to `pointer_up` | Playwright `click` releases the button after about 1 ms. A person holds it for about 100 ms. |
+| `hold_spread_ms` | The interquartile range of the same time | A script uses one fixed delay or a narrow random range. |
+| `moves_per_click` | `pointer_move` events for each `pointer_down` | The `direct` motion jumps to the element in one step. |
+| `moves_before_click` | The share of `pointer_move` events in the 1.5 s before a `pointer_down` | An agent moves the mouse only to click. A person also moves it while it reads. |
+| `path_straightness` | Straight distance / path length of the mouse path to a click (in window shares) | A generated curve is smooth. A person corrects the path. |
+| `chars_per_input` | The median number of new characters in one `input` event | `fill` puts the full text into a field at once. A person types one character at a time or pastes. |
+| `key_gap_cv` | The coefficient of variation of the times between key presses | Random delays from one range have a smaller spread than a person. |
+| `pause_cv` | The coefficient of variation of the pauses (more than 300 ms) between actions | The model needs a similar time for each step. |
+| `idle_share` | The share of the session time in gaps of more than 1.5 s without an event | During the answer of the model, the page gets no event. |
+| `scroll_by_wheel` | The share of `scroll` events that come after a wheel or key event (300 ms) | The tool `scroll` of the `direct` motion scrolls with a script. |
+| `untrusted_share` | The share of events with `trusted` = `false` | `select_option` of Playwright sets the value with a script. |
+
+The model is small because there are few people: the features have a standard scale, the L2 penalty is strong (`C` = 0.1), and the class weights are balanced. `hold_ms`, `hold_spread_ms`, `moves_per_click` and `chars_per_input` have a log scale, because their values have long tails.
+
+The command writes the features of each session into `features_behavior.csv` and the weights of the model of the `test` scheme into `weights.csv`.
+
+Limits:
+
+- The features use positions in window shares, not in pixels. Thus a different window size does not change them. A touch screen still changes them: a person on a phone has few `pointer_move` events and no wheel.
+- The `human` motion of our agent moves the mouse only before a click. A tool that also moves the mouse while the model thinks can hide this signal.
+- We chose the features before the measurement, from the known differences between scripts and people. We saw the summary of the logs in wad-030 before this choice (see `docs/agent.md`). Thus the choice is not fully blind.
