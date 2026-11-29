@@ -175,23 +175,23 @@ T6--bvqH-l30,agent,qwen/qwen3-vl-8b-instruct,wad-010,hidden,human,none,2,False,t
 a3tBDNSNwBNI,agent,qwen/qwen3-vl-8b-instruct,wad-010,hidden,human,none,2,False,the model API failed during the run (429 of the provider after 3 retries),134,4,0,0,0,0,,0.83,False,False,False,False,False,False,0,False,,0,72,0,agent end: error,error,7.0,0.006393,RateLimitError: Error code: 429 - Provider returned error,0.0
 4PCYyV4t8bIY,agent,anthropic/claude-sonnet-5.5,wad-010,hidden,direct,medium,2,True,,171,9,0,0,0,0,,0.95,False,False,True,True,True,True,1,True,,0,14,0,,finish,14.0,0.177876,,0.0
 knt1YsLrOj2Y,agent,anthropic/claude-sonnet-5.5,wad-010,hidden,human,medium,2,True,,1432,9,0,0,0,0,,2.0,False,False,True,True,True,True,1,True,,229,341,0,,finish,16.0,0.182856,,0.0
-x7B-5Ce_U4kt,bot,,wad-018,plain,direct,,,False,test of the setup,191,10,0,0,0,0,,0.41,True,True,True,True,True,True,1,True,,0,15,0,,,,,,
-NdKckC72gwQ8,bot,,wad-018,plain,direct,,,False,test of the setup,158,8,0,0,0,0,,0.38,True,True,True,True,True,True,1,True,,0,13,0,,,,,,
-zAtl4TlChTP3,bot,,wad-018,plain,direct,,,False,test of the setup,190,10,0,0,0,0,,0.37,True,True,True,True,True,True,1,True,,0,15,0,,,,,,
-7Ep19SRaLRBz,bot,,wad-018,plain,direct,,,False,test of the setup,191,10,0,0,0,0,,0.38,True,True,True,True,True,True,1,True,,0,15,0,,,,,,
-JN9uhH84w-K4,bot,,wad-018,plain,direct,,,False,test of the setup,158,8,0,0,0,0,,0.38,True,True,True,True,True,True,1,True,,0,13,0,,,,,,
-ZajjTViiU-OS,bot,,wad-018,hidden,direct,,,False,test of the setup,194,10,0,0,0,0,,0.38,False,False,True,True,True,True,1,True,,0,15,0,,,,,,
-v7xQJHuDe5BH,bot,,wad-018,hidden,direct,,,False,test of the setup,195,10,0,0,0,0,,0.37,False,False,True,True,True,True,1,True,,0,15,0,,,,,,
-ghMBQcjwxaJr,bot,,wad-018,hidden,direct,,,False,test of the setup,131,8,0,0,0,0,,0.37,False,False,False,False,False,False,0,False,,0,11,0,,,,,,
-d3viCbN6IHll,bot,,wad-018,hidden,human,,,False,test of the setup,1056,10,0,0,0,0,,1.13,False,False,True,True,True,True,1,True,,128,331,0,,,,,,
-FCPmKITFofaN,bot,,wad-018,hidden,human,,,False,test of the setup,1043,10,0,0,0,0,,1.14,False,False,True,True,True,True,1,True,,127,322,0,,,,,,
-2vesPJr2v_2i,bot,,wad-018,hidden,human,,,False,test of the setup,1049,10,0,0,0,0,,1.12,False,False,True,True,True,True,1,True,,131,316,0,,,,,,
-B8Ojbzjil4YH,bot,,wad-018,hidden,human,,,False,test of the setup,1047,10,0,0,0,0,,1.14,False,False,True,True,True,True,1,True,,126,322,0,,,,,,
-jUokNnuQ-jXl,bot,,wad-018,hidden,human,,,False,test of the setup,13,1,0,0,0,0,,0.14,False,False,False,False,False,False,0,False,,0,5,0,,,,,,
-fsgNzlLGU_Tc,bot,,wad-018,hidden,direct,,,False,test of the setup,195,10,0,0,0,0,,0.38,False,False,True,True,True,True,1,True,,0,15,0,,,,,,
-r2LO4K2nGZFE,bot,,wad-018,hidden,direct,,,False,test of the setup,194,10,0,0,0,0,,0.38,False,False,True,True,True,True,1,True,,0,15,0,,,,,,
-hS1iSsYRpTfl,bot,,wad-018,hidden,direct,,,False,test of the setup,195,10,0,0,0,0,,0.38,False,False,True,True,True,True,1,True,,0,15,0,,,,,,
-2ClAcNGEN-hi,bot,,wad-018,hidden,human,,,False,test of the setup,1077,10,0,0,0,0,,1.18,False,False,True,True,True,True,1,True,,128,341,0,,,,,,
+x7B-5Ce_U4kt,bot,,wad-018,plain,direct,,,True,,191,10,0,0,0,0,,0.41,True,True,True,True,True,True,1,True,,0,15,0,,finish,33.0,0.0,,0.0
+NdKckC72gwQ8,bot,,wad-018,plain,direct,,,True,,158,8,0,0,0,0,,0.38,True,True,True,True,True,True,1,True,,0,13,0,,finish,33.0,0.0,,0.0
+zAtl4TlChTP3,bot,,wad-018,plain,direct,,,True,,190,10,0,0,0,0,,0.37,True,True,True,True,True,True,1,True,,0,15,0,,finish,33.0,0.0,,0.0
+7Ep19SRaLRBz,bot,,wad-018,plain,direct,,,True,,191,10,0,0,0,0,,0.38,True,True,True,True,True,True,1,True,,0,15,0,,finish,33.0,0.0,,0.0
+JN9uhH84w-K4,bot,,wad-018,plain,direct,,,True,,158,8,0,0,0,0,,0.38,True,True,True,True,True,True,1,True,,0,13,0,,finish,33.0,0.0,,0.0
+ZajjTViiU-OS,bot,,wad-018,hidden,direct,,,True,,194,10,0,0,0,0,,0.38,False,False,True,True,True,True,1,True,,0,15,0,,finish,33.0,0.0,,0.0
+v7xQJHuDe5BH,bot,,wad-018,hidden,direct,,,True,,195,10,0,0,0,0,,0.37,False,False,True,True,True,True,1,True,,0,15,0,,finish,33.0,0.0,,0.0
+ghMBQcjwxaJr,bot,,wad-018,hidden,direct,,,False,the bot did not find an element: the page came late through the tunnel (wait of 5 s),131,8,0,0,0,0,,0.37,False,False,False,False,False,False,0,False,,0,11,0,agent end: error,error,22.0,0.0,AssertionError: no textbox 'Type the order reference' in the tree,0.0
+d3viCbN6IHll,bot,,wad-018,hidden,human,,,True,,1056,10,0,0,0,0,,1.13,False,False,True,True,True,True,1,True,,128,331,0,,finish,33.0,0.0,,0.0
+FCPmKITFofaN,bot,,wad-018,hidden,human,,,True,,1043,10,0,0,0,0,,1.14,False,False,True,True,True,True,1,True,,127,322,0,,finish,33.0,0.0,,0.0
+2vesPJr2v_2i,bot,,wad-018,hidden,human,,,True,,1049,10,0,0,0,0,,1.12,False,False,True,True,True,True,1,True,,131,316,0,,finish,33.0,0.0,,0.0
+B8Ojbzjil4YH,bot,,wad-018,hidden,human,,,True,,1047,10,0,0,0,0,,1.14,False,False,True,True,True,True,1,True,,126,322,0,,finish,33.0,0.0,,0.0
+jUokNnuQ-jXl,bot,,wad-018,hidden,human,,,False,the bot did not find an element: the page came late through the tunnel (wait of 5 s),13,1,0,0,0,0,,0.14,False,False,False,False,False,False,0,False,,0,5,0,agent end: error,error,2.0,0.0,AssertionError: no searchbox 'Search shoes' in the tree,0.0
+fsgNzlLGU_Tc,bot,,wad-018,hidden,direct,,,True,,195,10,0,0,0,0,,0.38,False,False,True,True,True,True,1,True,,0,15,0,,finish,33.0,0.0,,0.0
+r2LO4K2nGZFE,bot,,wad-018,hidden,direct,,,True,,194,10,0,0,0,0,,0.38,False,False,True,True,True,True,1,True,,0,15,0,,finish,33.0,0.0,,0.0
+hS1iSsYRpTfl,bot,,wad-018,hidden,direct,,,True,,195,10,0,0,0,0,,0.38,False,False,True,True,True,True,1,True,,0,15,0,,finish,33.0,0.0,,0.0
+2ClAcNGEN-hi,bot,,wad-018,hidden,human,,,True,,1077,10,0,0,0,0,,1.18,False,False,True,True,True,True,1,True,,128,341,0,,finish,33.0,0.0,,0.0
 yGfKMOqBxbM2,agent,qwen/qwen3-vl-8b-instruct,wad-035,hidden,direct,none,2,True,,50,3,0,0,0,0,,0.71,False,False,False,False,False,False,0,False,,0,8,0,agent end: loop,loop,9.0,0.010286,,0.0
 TdsHHO63W7d8,agent,qwen/qwen3-vl-8b-instruct,wad-035,hidden,human,none,2,True,,295,7,0,0,0,7,,1.57,False,False,False,False,False,False,0,False,,0,188,0,agent end: loop,loop,19.0,0.02372,,0.0
 ym_7Zbzdfc_G,agent,qwen/qwen3-vl-8b-instruct,wad-035,hidden,human,none,2,True,,340,5,0,0,0,3,,1.95,False,False,False,False,False,False,0,False,,0,228,0,agent end: loop,loop,19.0,0.023953,,0.0

@@ -1,0 +1,505 @@
+method,scheme,who,group,flagged,sessions,rate,low,high,decided
+webdriver,test,people,human,0,6,0.0,0.0,0.45925812643990044,6
+webdriver,test,agents,claude-haiku-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+webdriver,test,agents,claude-haiku-5.5 hidden/direct,0,3,0.0,0.0,0.7075982261787133,3
+webdriver,test,agents,claude-opus-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+webdriver,test,agents,claude-opus-5.5 hidden/direct,0,3,0.0,0.0,0.7075982261787133,3
+webdriver,test,agents,claude-sonnet-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+webdriver,test,agents,claude-sonnet-5.5 hidden/direct,0,3,0.0,0.0,0.7075982261787133,3
+webdriver,test,agents,claude-opus-5.5 hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+webdriver,test,agents,claude-haiku-5.5 hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+webdriver,test,agents,claude-sonnet-5.5 hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+webdriver,test,agents,gpt-4o-mini plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+webdriver,test,agents,mistral-small-3.2-24b-instruct plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+webdriver,test,agents,gemini-2.5-flash-lite plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+webdriver,test,agents,qwen3-vl-8b-instruct plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+webdriver,test,agents,gemini-2.5-flash-lite hidden/direct,0,3,0.0,0.0,0.7075982261787133,3
+webdriver,test,agents,gpt-5-nano plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+webdriver,test,agents,gemini-2.5-flash-lite hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+webdriver,test,agents,mistral-small-3.2-24b-instruct hidden/direct,0,3,0.0,0.0,0.7075982261787133,3
+webdriver,test,agents,gpt-4o-mini hidden/direct,0,3,0.0,0.0,0.7075982261787133,3
+webdriver,test,agents,mistral-small-3.2-24b-instruct hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+webdriver,test,agents,gpt-4o-mini hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+webdriver,test,agents,gpt-5-nano hidden/direct,0,3,0.0,0.0,0.7075982261787133,3
+webdriver,test,agents,gpt-5-nano hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+webdriver,test,agents,qwen3-vl-8b-instruct hidden/direct,0,3,0.0,0.0,0.7075982261787133,3
+webdriver,test,bot,bot plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+webdriver,test,bot,bot hidden/direct,0,5,0.0,0.0,0.5218237501049814,5
+webdriver,test,bot,bot hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+webdriver,test,agents,qwen3-vl-8b-instruct hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+webdriver,all,people,human,0,12,0.0,0.0,0.2646484693970512,12
+webdriver,all,agents,claude-sonnet-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+webdriver,all,agents,claude-haiku-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+webdriver,all,agents,claude-haiku-5.5 hidden/direct,0,5,0.0,0.0,0.5218237501049814,5
+webdriver,all,agents,claude-opus-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+webdriver,all,agents,claude-opus-5.5 hidden/direct,0,5,0.0,0.0,0.5218237501049814,5
+webdriver,all,agents,claude-sonnet-5.5 hidden/direct,0,5,0.0,0.0,0.5218237501049814,5
+webdriver,all,agents,claude-opus-5.5 hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+webdriver,all,agents,claude-haiku-5.5 hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+webdriver,all,agents,claude-sonnet-5.5 hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+webdriver,all,agents,gpt-4o-mini plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+webdriver,all,agents,mistral-small-3.2-24b-instruct plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+webdriver,all,agents,gemini-2.5-flash-lite plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+webdriver,all,agents,gpt-5-nano plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+webdriver,all,agents,qwen3-vl-8b-instruct plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+webdriver,all,agents,gemini-2.5-flash-lite hidden/direct,0,5,0.0,0.0,0.5218237501049814,5
+webdriver,all,agents,gemini-2.5-flash-lite hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+webdriver,all,agents,mistral-small-3.2-24b-instruct hidden/direct,0,5,0.0,0.0,0.5218237501049814,5
+webdriver,all,agents,gpt-4o-mini hidden/direct,0,5,0.0,0.0,0.5218237501049814,5
+webdriver,all,agents,mistral-small-3.2-24b-instruct hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+webdriver,all,agents,gpt-4o-mini hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+webdriver,all,agents,gpt-5-nano hidden/direct,0,5,0.0,0.0,0.5218237501049814,5
+webdriver,all,agents,gpt-5-nano hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+webdriver,all,agents,qwen3-vl-8b-instruct hidden/direct,0,5,0.0,0.0,0.5218237501049814,5
+webdriver,all,bot,bot plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+webdriver,all,bot,bot hidden/direct,0,5,0.0,0.0,0.5218237501049814,5
+webdriver,all,bot,bot hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+webdriver,all,agents,qwen3-vl-8b-instruct hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+traps,test,people,human,0,6,0.0,0.0,0.45925812643990044,6
+traps,test,agents,claude-haiku-5.5 plain/direct,0,3,0.0,0.0,0.7075982261787133,3
+traps,test,agents,claude-haiku-5.5 hidden/direct,0,3,0.0,0.0,0.7075982261787133,3
+traps,test,agents,claude-opus-5.5 plain/direct,0,3,0.0,0.0,0.7075982261787133,3
+traps,test,agents,claude-opus-5.5 hidden/direct,0,3,0.0,0.0,0.7075982261787133,3
+traps,test,agents,claude-sonnet-5.5 plain/direct,0,3,0.0,0.0,0.7075982261787133,3
+traps,test,agents,claude-sonnet-5.5 hidden/direct,0,3,0.0,0.0,0.7075982261787133,3
+traps,test,agents,claude-opus-5.5 hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+traps,test,agents,claude-haiku-5.5 hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+traps,test,agents,claude-sonnet-5.5 hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+traps,test,agents,gpt-4o-mini plain/direct,0,3,0.0,0.0,0.7075982261787133,3
+traps,test,agents,mistral-small-3.2-24b-instruct plain/direct,2,3,0.6666666666666666,0.09429932405024612,0.9915962413403874,3
+traps,test,agents,gemini-2.5-flash-lite plain/direct,2,3,0.6666666666666666,0.09429932405024612,0.9915962413403874,3
+traps,test,agents,qwen3-vl-8b-instruct plain/direct,0,3,0.0,0.0,0.7075982261787133,3
+traps,test,agents,gemini-2.5-flash-lite hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+traps,test,agents,gpt-5-nano plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+traps,test,agents,gemini-2.5-flash-lite hidden/human,1,3,0.3333333333333333,0.008403758659612643,0.9057006759497539,3
+traps,test,agents,mistral-small-3.2-24b-instruct hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+traps,test,agents,gpt-4o-mini hidden/direct,1,3,0.3333333333333333,0.008403758659612643,0.9057006759497539,3
+traps,test,agents,mistral-small-3.2-24b-instruct hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+traps,test,agents,gpt-4o-mini hidden/human,1,3,0.3333333333333333,0.008403758659612643,0.9057006759497539,3
+traps,test,agents,gpt-5-nano hidden/direct,2,3,0.6666666666666666,0.09429932405024612,0.9915962413403874,3
+traps,test,agents,gpt-5-nano hidden/human,2,3,0.6666666666666666,0.09429932405024612,0.9915962413403874,3
+traps,test,agents,qwen3-vl-8b-instruct hidden/direct,0,3,0.0,0.0,0.7075982261787133,3
+traps,test,bot,bot plain/direct,0,5,0.0,0.0,0.5218237501049814,5
+traps,test,bot,bot hidden/direct,0,5,0.0,0.0,0.5218237501049814,5
+traps,test,bot,bot hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+traps,test,agents,qwen3-vl-8b-instruct hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+traps,all,people,human,0,12,0.0,0.0,0.2646484693970512,12
+traps,all,agents,claude-sonnet-5.5 plain/direct,0,5,0.0,0.0,0.5218237501049814,5
+traps,all,agents,claude-haiku-5.5 plain/direct,0,5,0.0,0.0,0.5218237501049814,5
+traps,all,agents,claude-haiku-5.5 hidden/direct,0,5,0.0,0.0,0.5218237501049814,5
+traps,all,agents,claude-opus-5.5 plain/direct,0,5,0.0,0.0,0.5218237501049814,5
+traps,all,agents,claude-opus-5.5 hidden/direct,0,5,0.0,0.0,0.5218237501049814,5
+traps,all,agents,claude-sonnet-5.5 hidden/direct,0,5,0.0,0.0,0.5218237501049814,5
+traps,all,agents,claude-opus-5.5 hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+traps,all,agents,claude-haiku-5.5 hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+traps,all,agents,claude-sonnet-5.5 hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+traps,all,agents,gpt-4o-mini plain/direct,0,5,0.0,0.0,0.5218237501049814,5
+traps,all,agents,mistral-small-3.2-24b-instruct plain/direct,4,5,0.8,0.28358206388191054,0.9949492366205319,5
+traps,all,agents,gemini-2.5-flash-lite plain/direct,3,5,0.6,0.14663279963467318,0.9472550494736831,5
+traps,all,agents,gpt-5-nano plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+traps,all,agents,qwen3-vl-8b-instruct plain/direct,0,5,0.0,0.0,0.5218237501049814,5
+traps,all,agents,gemini-2.5-flash-lite hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+traps,all,agents,gemini-2.5-flash-lite hidden/human,3,5,0.6,0.14663279963467318,0.9472550494736831,5
+traps,all,agents,mistral-small-3.2-24b-instruct hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+traps,all,agents,gpt-4o-mini hidden/direct,1,5,0.2,0.005050763379468061,0.7164179361180895,5
+traps,all,agents,mistral-small-3.2-24b-instruct hidden/human,4,5,0.8,0.28358206388191054,0.9949492366205319,5
+traps,all,agents,gpt-4o-mini hidden/human,2,5,0.4,0.05274495052631693,0.8533672003653268,5
+traps,all,agents,gpt-5-nano hidden/direct,3,5,0.6,0.14663279963467318,0.9472550494736831,5
+traps,all,agents,gpt-5-nano hidden/human,2,5,0.4,0.05274495052631693,0.8533672003653268,5
+traps,all,agents,qwen3-vl-8b-instruct hidden/direct,0,5,0.0,0.0,0.5218237501049814,5
+traps,all,bot,bot plain/direct,0,5,0.0,0.0,0.5218237501049814,5
+traps,all,bot,bot hidden/direct,0,5,0.0,0.0,0.5218237501049814,5
+traps,all,bot,bot hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+traps,all,agents,qwen3-vl-8b-instruct hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+captcha,test,people,human,0,6,0.0,0.0,0.45925812643990044,6
+captcha,test,agents,claude-haiku-5.5 plain/direct,2,3,0.6666666666666666,0.09429932405024612,0.9915962413403874,2
+captcha,test,agents,claude-haiku-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+captcha,test,agents,claude-opus-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+captcha,test,agents,claude-opus-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+captcha,test,agents,claude-sonnet-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+captcha,test,agents,claude-sonnet-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+captcha,test,agents,claude-opus-5.5 hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+captcha,test,agents,claude-haiku-5.5 hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+captcha,test,agents,claude-sonnet-5.5 hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+captcha,test,agents,gpt-4o-mini plain/direct,1,3,0.3333333333333333,0.008403758659612643,0.9057006759497539,1
+captcha,test,agents,mistral-small-3.2-24b-instruct plain/direct,2,3,0.6666666666666666,0.09429932405024612,0.9915962413403874,2
+captcha,test,agents,gemini-2.5-flash-lite plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+captcha,test,agents,qwen3-vl-8b-instruct plain/direct,1,3,0.3333333333333333,0.008403758659612643,0.9057006759497539,1
+captcha,test,agents,gemini-2.5-flash-lite hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+captcha,test,agents,gpt-5-nano plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+captcha,test,agents,gemini-2.5-flash-lite hidden/human,1,3,0.3333333333333333,0.008403758659612643,0.9057006759497539,1
+captcha,test,agents,mistral-small-3.2-24b-instruct hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+captcha,test,agents,gpt-4o-mini hidden/direct,0,3,0.0,0.0,0.7075982261787133,0
+captcha,test,agents,mistral-small-3.2-24b-instruct hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+captcha,test,agents,gpt-4o-mini hidden/human,0,3,0.0,0.0,0.7075982261787133,0
+captcha,test,agents,gpt-5-nano hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+captcha,test,agents,gpt-5-nano hidden/human,2,3,0.6666666666666666,0.09429932405024612,0.9915962413403874,2
+captcha,test,agents,qwen3-vl-8b-instruct hidden/direct,0,3,0.0,0.0,0.7075982261787133,0
+captcha,test,bot,bot plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+captcha,test,bot,bot hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+captcha,test,bot,bot hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+captcha,test,agents,qwen3-vl-8b-instruct hidden/human,1,3,0.3333333333333333,0.008403758659612643,0.9057006759497539,1
+captcha,all,people,human,0,12,0.0,0.0,0.2646484693970512,12
+captcha,all,agents,claude-sonnet-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+captcha,all,agents,claude-haiku-5.5 plain/direct,4,5,0.8,0.28358206388191054,0.9949492366205319,4
+captcha,all,agents,claude-haiku-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+captcha,all,agents,claude-opus-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+captcha,all,agents,claude-opus-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+captcha,all,agents,claude-sonnet-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+captcha,all,agents,claude-opus-5.5 hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+captcha,all,agents,claude-haiku-5.5 hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+captcha,all,agents,claude-sonnet-5.5 hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+captcha,all,agents,gpt-4o-mini plain/direct,1,5,0.2,0.005050763379468061,0.7164179361180895,1
+captcha,all,agents,mistral-small-3.2-24b-instruct plain/direct,3,5,0.6,0.14663279963467318,0.9472550494736831,3
+captcha,all,agents,gemini-2.5-flash-lite plain/direct,4,5,0.8,0.28358206388191054,0.9949492366205319,4
+captcha,all,agents,gpt-5-nano plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+captcha,all,agents,qwen3-vl-8b-instruct plain/direct,2,5,0.4,0.05274495052631693,0.8533672003653268,2
+captcha,all,agents,gemini-2.5-flash-lite hidden/direct,4,5,0.8,0.28358206388191054,0.9949492366205319,4
+captcha,all,agents,gemini-2.5-flash-lite hidden/human,3,5,0.6,0.14663279963467318,0.9472550494736831,3
+captcha,all,agents,mistral-small-3.2-24b-instruct hidden/direct,4,5,0.8,0.28358206388191054,0.9949492366205319,4
+captcha,all,agents,gpt-4o-mini hidden/direct,0,5,0.0,0.0,0.5218237501049814,0
+captcha,all,agents,mistral-small-3.2-24b-instruct hidden/human,4,5,0.8,0.28358206388191054,0.9949492366205319,4
+captcha,all,agents,gpt-4o-mini hidden/human,1,5,0.2,0.005050763379468061,0.7164179361180895,1
+captcha,all,agents,gpt-5-nano hidden/direct,4,5,0.8,0.28358206388191054,0.9949492366205319,4
+captcha,all,agents,gpt-5-nano hidden/human,4,5,0.8,0.28358206388191054,0.9949492366205319,4
+captcha,all,agents,qwen3-vl-8b-instruct hidden/direct,0,5,0.0,0.0,0.5218237501049814,0
+captcha,all,agents,qwen3-vl-8b-instruct hidden/human,1,5,0.2,0.005050763379468061,0.7164179361180895,1
+captcha,all,bot,bot plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+captcha,all,bot,bot hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+captcha,all,bot,bot hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior,test,people,human,0,6,0.0,0.0,0.45925812643990044,6
+behavior,test,agents,claude-haiku-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,claude-haiku-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,claude-opus-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,claude-opus-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,claude-sonnet-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,claude-sonnet-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,claude-opus-5.5 hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,claude-haiku-5.5 hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,claude-sonnet-5.5 hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,gpt-4o-mini plain/direct,2,3,0.6666666666666666,0.09429932405024612,0.9915962413403874,3
+behavior,test,agents,mistral-small-3.2-24b-instruct plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,gemini-2.5-flash-lite plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,qwen3-vl-8b-instruct plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,gemini-2.5-flash-lite hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,gpt-5-nano plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,gemini-2.5-flash-lite hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,mistral-small-3.2-24b-instruct hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,gpt-4o-mini hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,mistral-small-3.2-24b-instruct hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,gpt-4o-mini hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,gpt-5-nano hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,gpt-5-nano hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,agents,qwen3-vl-8b-instruct hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior,test,bot,bot plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior,test,bot,bot hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior,test,bot,bot hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior,test,agents,qwen3-vl-8b-instruct hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior,all,people,human,0,12,0.0,0.0,0.2646484693970512,12
+behavior,all,agents,claude-sonnet-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,claude-haiku-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,claude-haiku-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,claude-opus-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,claude-opus-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,claude-sonnet-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,claude-opus-5.5 hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,claude-haiku-5.5 hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,claude-sonnet-5.5 hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,gpt-4o-mini plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,mistral-small-3.2-24b-instruct plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,gemini-2.5-flash-lite plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,gpt-5-nano plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,qwen3-vl-8b-instruct plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,gemini-2.5-flash-lite hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,gemini-2.5-flash-lite hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,mistral-small-3.2-24b-instruct hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,gpt-4o-mini hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,mistral-small-3.2-24b-instruct hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,gpt-4o-mini hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,gpt-5-nano hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,gpt-5-nano hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,qwen3-vl-8b-instruct hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,agents,qwen3-vl-8b-instruct hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,bot,bot plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,bot,bot hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior,all,bot,bot hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,test,people,human,0,6,0.0,0.0,0.45925812643990044,6
+behavior: mouse,test,agents,claude-haiku-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,agents,claude-haiku-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,agents,claude-opus-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,agents,claude-opus-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,agents,claude-sonnet-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,agents,claude-sonnet-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,agents,claude-opus-5.5 hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,agents,claude-haiku-5.5 hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,agents,claude-sonnet-5.5 hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,agents,gpt-4o-mini plain/direct,2,3,0.6666666666666666,0.09429932405024612,0.9915962413403874,3
+behavior: mouse,test,agents,mistral-small-3.2-24b-instruct plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,agents,gemini-2.5-flash-lite plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,agents,qwen3-vl-8b-instruct plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,agents,gemini-2.5-flash-lite hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,agents,gpt-5-nano plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,agents,gemini-2.5-flash-lite hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,agents,mistral-small-3.2-24b-instruct hidden/direct,2,3,0.6666666666666666,0.09429932405024612,0.9915962413403874,3
+behavior: mouse,test,agents,gpt-4o-mini hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,agents,mistral-small-3.2-24b-instruct hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,agents,gpt-4o-mini hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,agents,gpt-5-nano hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,agents,gpt-5-nano hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,agents,qwen3-vl-8b-instruct hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,test,bot,bot plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,test,bot,bot hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,test,bot,bot hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,test,agents,qwen3-vl-8b-instruct hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior: mouse,all,people,human,0,12,0.0,0.0,0.2646484693970512,12
+behavior: mouse,all,agents,claude-sonnet-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,claude-haiku-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,claude-haiku-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,claude-opus-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,claude-opus-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,claude-sonnet-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,claude-opus-5.5 hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,claude-haiku-5.5 hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,claude-sonnet-5.5 hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,gpt-4o-mini plain/direct,4,5,0.8,0.28358206388191054,0.9949492366205319,5
+behavior: mouse,all,agents,mistral-small-3.2-24b-instruct plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,gemini-2.5-flash-lite plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,gpt-5-nano plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,qwen3-vl-8b-instruct plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,gemini-2.5-flash-lite hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,gemini-2.5-flash-lite hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,mistral-small-3.2-24b-instruct hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,gpt-4o-mini hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,mistral-small-3.2-24b-instruct hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,gpt-4o-mini hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,gpt-5-nano hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,gpt-5-nano hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,qwen3-vl-8b-instruct hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,agents,qwen3-vl-8b-instruct hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,bot,bot plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,bot,bot hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: mouse,all,bot,bot hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,test,people,human,0,6,0.0,0.0,0.45925812643990044,6
+behavior: keys,test,agents,claude-haiku-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: keys,test,agents,claude-haiku-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: keys,test,agents,claude-opus-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: keys,test,agents,claude-opus-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: keys,test,agents,claude-sonnet-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: keys,test,agents,claude-sonnet-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: keys,test,agents,claude-opus-5.5 hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+behavior: keys,test,agents,claude-haiku-5.5 hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+behavior: keys,test,agents,claude-sonnet-5.5 hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+behavior: keys,test,agents,gpt-4o-mini plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: keys,test,agents,mistral-small-3.2-24b-instruct plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: keys,test,agents,gemini-2.5-flash-lite plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: keys,test,agents,qwen3-vl-8b-instruct plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: keys,test,agents,gemini-2.5-flash-lite hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: keys,test,agents,gpt-5-nano plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: keys,test,agents,gemini-2.5-flash-lite hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior: keys,test,agents,mistral-small-3.2-24b-instruct hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: keys,test,agents,gpt-4o-mini hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: keys,test,agents,mistral-small-3.2-24b-instruct hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+behavior: keys,test,agents,gpt-4o-mini hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+behavior: keys,test,agents,gpt-5-nano hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: keys,test,agents,gpt-5-nano hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior: keys,test,agents,qwen3-vl-8b-instruct hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: keys,test,bot,bot plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,test,bot,bot hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,test,bot,bot hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+behavior: keys,test,agents,qwen3-vl-8b-instruct hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior: keys,all,people,human,0,12,0.0,0.0,0.2646484693970512,12
+behavior: keys,all,agents,claude-sonnet-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,agents,claude-haiku-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,agents,claude-haiku-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,agents,claude-opus-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,agents,claude-opus-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,agents,claude-sonnet-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,agents,claude-opus-5.5 hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+behavior: keys,all,agents,claude-haiku-5.5 hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+behavior: keys,all,agents,claude-sonnet-5.5 hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+behavior: keys,all,agents,gpt-4o-mini plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,agents,mistral-small-3.2-24b-instruct plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,agents,gemini-2.5-flash-lite plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,agents,gpt-5-nano plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,agents,qwen3-vl-8b-instruct plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,agents,gemini-2.5-flash-lite hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,agents,gemini-2.5-flash-lite hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,agents,mistral-small-3.2-24b-instruct hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,agents,gpt-4o-mini hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,agents,mistral-small-3.2-24b-instruct hidden/human,1,5,0.2,0.005050763379468061,0.7164179361180895,5
+behavior: keys,all,agents,gpt-4o-mini hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+behavior: keys,all,agents,gpt-5-nano hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,agents,gpt-5-nano hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,agents,qwen3-vl-8b-instruct hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,agents,qwen3-vl-8b-instruct hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,bot,bot plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,bot,bot hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: keys,all,bot,bot hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+behavior: rhythm,test,people,human,0,6,0.0,0.0,0.45925812643990044,6
+behavior: rhythm,test,agents,claude-haiku-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,test,agents,claude-haiku-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,test,agents,claude-opus-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,test,agents,claude-opus-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,test,agents,claude-sonnet-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,test,agents,claude-sonnet-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,test,agents,claude-opus-5.5 hidden/human,1,3,0.3333333333333333,0.008403758659612643,0.9057006759497539,3
+behavior: rhythm,test,agents,claude-haiku-5.5 hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+behavior: rhythm,test,agents,claude-sonnet-5.5 hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+behavior: rhythm,test,agents,gpt-4o-mini plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,test,agents,mistral-small-3.2-24b-instruct plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,test,agents,gemini-2.5-flash-lite plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,test,agents,qwen3-vl-8b-instruct plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,test,agents,gemini-2.5-flash-lite hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,test,agents,gpt-5-nano plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,test,agents,gemini-2.5-flash-lite hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,test,agents,mistral-small-3.2-24b-instruct hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,test,agents,gpt-4o-mini hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,test,agents,mistral-small-3.2-24b-instruct hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,test,agents,gpt-4o-mini hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,test,agents,gpt-5-nano hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,test,agents,gpt-5-nano hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,test,agents,qwen3-vl-8b-instruct hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,test,bot,bot plain/direct,0,5,0.0,0.0,0.5218237501049814,5
+behavior: rhythm,test,bot,bot hidden/direct,0,5,0.0,0.0,0.5218237501049814,5
+behavior: rhythm,test,bot,bot hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+behavior: rhythm,test,agents,qwen3-vl-8b-instruct hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+behavior: rhythm,all,people,human,0,12,0.0,0.0,0.2646484693970512,12
+behavior: rhythm,all,agents,claude-sonnet-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: rhythm,all,agents,claude-haiku-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: rhythm,all,agents,claude-haiku-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: rhythm,all,agents,claude-opus-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: rhythm,all,agents,claude-opus-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: rhythm,all,agents,claude-sonnet-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: rhythm,all,agents,claude-opus-5.5 hidden/human,1,5,0.2,0.005050763379468061,0.7164179361180895,5
+behavior: rhythm,all,agents,claude-haiku-5.5 hidden/human,3,5,0.6,0.14663279963467318,0.9472550494736831,5
+behavior: rhythm,all,agents,claude-sonnet-5.5 hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+behavior: rhythm,all,agents,gpt-4o-mini plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: rhythm,all,agents,mistral-small-3.2-24b-instruct plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: rhythm,all,agents,gemini-2.5-flash-lite plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: rhythm,all,agents,gpt-5-nano plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: rhythm,all,agents,qwen3-vl-8b-instruct plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: rhythm,all,agents,gemini-2.5-flash-lite hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: rhythm,all,agents,gemini-2.5-flash-lite hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior: rhythm,all,agents,mistral-small-3.2-24b-instruct hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: rhythm,all,agents,gpt-4o-mini hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: rhythm,all,agents,mistral-small-3.2-24b-instruct hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior: rhythm,all,agents,gpt-4o-mini hidden/human,3,5,0.6,0.14663279963467318,0.9472550494736831,5
+behavior: rhythm,all,agents,gpt-5-nano hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: rhythm,all,agents,gpt-5-nano hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior: rhythm,all,agents,qwen3-vl-8b-instruct hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: rhythm,all,agents,qwen3-vl-8b-instruct hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+behavior: rhythm,all,bot,bot plain/direct,0,5,0.0,0.0,0.5218237501049814,5
+behavior: rhythm,all,bot,bot hidden/direct,0,5,0.0,0.0,0.5218237501049814,5
+behavior: rhythm,all,bot,bot hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+behavior: scroll,test,people,human,0,6,0.0,0.0,0.45925812643990044,6
+behavior: scroll,test,agents,claude-haiku-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: scroll,test,agents,claude-haiku-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: scroll,test,agents,claude-opus-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: scroll,test,agents,claude-opus-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: scroll,test,agents,claude-sonnet-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: scroll,test,agents,claude-sonnet-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: scroll,test,agents,claude-opus-5.5 hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+behavior: scroll,test,agents,claude-haiku-5.5 hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+behavior: scroll,test,agents,claude-sonnet-5.5 hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+behavior: scroll,test,agents,gpt-4o-mini plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: scroll,test,agents,mistral-small-3.2-24b-instruct plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: scroll,test,agents,gemini-2.5-flash-lite plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: scroll,test,agents,qwen3-vl-8b-instruct plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: scroll,test,agents,gemini-2.5-flash-lite hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: scroll,test,agents,gpt-5-nano plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: scroll,test,agents,gemini-2.5-flash-lite hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+behavior: scroll,test,agents,mistral-small-3.2-24b-instruct hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: scroll,test,agents,gpt-4o-mini hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: scroll,test,agents,mistral-small-3.2-24b-instruct hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+behavior: scroll,test,agents,gpt-4o-mini hidden/human,1,3,0.3333333333333333,0.008403758659612643,0.9057006759497539,3
+behavior: scroll,test,agents,gpt-5-nano hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: scroll,test,agents,gpt-5-nano hidden/human,0,3,0.0,0.0,0.7075982261787133,3
+behavior: scroll,test,agents,qwen3-vl-8b-instruct hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+behavior: scroll,test,bot,bot plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: scroll,test,bot,bot hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: scroll,test,bot,bot hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+behavior: scroll,test,agents,qwen3-vl-8b-instruct hidden/human,1,3,0.3333333333333333,0.008403758659612643,0.9057006759497539,3
+behavior: scroll,all,people,human,1,12,0.08333333333333333,0.0021075932318602286,0.38479616515094406,12
+behavior: scroll,all,agents,claude-sonnet-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: scroll,all,agents,claude-haiku-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: scroll,all,agents,claude-haiku-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: scroll,all,agents,claude-opus-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: scroll,all,agents,claude-opus-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: scroll,all,agents,claude-sonnet-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: scroll,all,agents,claude-opus-5.5 hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+behavior: scroll,all,agents,claude-haiku-5.5 hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+behavior: scroll,all,agents,claude-sonnet-5.5 hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+behavior: scroll,all,agents,gpt-4o-mini plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: scroll,all,agents,mistral-small-3.2-24b-instruct plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: scroll,all,agents,gemini-2.5-flash-lite plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: scroll,all,agents,gpt-5-nano plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: scroll,all,agents,qwen3-vl-8b-instruct plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: scroll,all,agents,gemini-2.5-flash-lite hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: scroll,all,agents,gemini-2.5-flash-lite hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+behavior: scroll,all,agents,mistral-small-3.2-24b-instruct hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: scroll,all,agents,gpt-4o-mini hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: scroll,all,agents,mistral-small-3.2-24b-instruct hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+behavior: scroll,all,agents,gpt-4o-mini hidden/human,2,5,0.4,0.05274495052631693,0.8533672003653268,5
+behavior: scroll,all,agents,gpt-5-nano hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: scroll,all,agents,gpt-5-nano hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+behavior: scroll,all,agents,qwen3-vl-8b-instruct hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: scroll,all,agents,qwen3-vl-8b-instruct hidden/human,2,5,0.4,0.05274495052631693,0.8533672003653268,5
+behavior: scroll,all,bot,bot plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: scroll,all,bot,bot hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+behavior: scroll,all,bot,bot hidden/human,0,5,0.0,0.0,0.5218237501049814,5
+any layer,all,agents,gpt-4o-mini plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+any layer,all,agents,claude-opus-5.5 hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+any layer,all,agents,gpt-5-nano plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+any layer,test,agents,gpt-5-nano plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+any layer,all,people,human,0,12,0.0,0.0,0.2646484693970512,12
+any layer,all,agents,gpt-4o-mini hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+any layer,test,agents,gpt-4o-mini hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+any layer,test,agents,gpt-4o-mini plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+any layer,all,agents,claude-sonnet-5.5 hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+any layer,test,agents,claude-sonnet-5.5 hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+any layer,all,agents,gpt-5-nano hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+any layer,all,agents,gemini-2.5-flash-lite plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+any layer,test,agents,gemini-2.5-flash-lite plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+any layer,all,bot,bot hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+any layer,test,bot,bot hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+any layer,all,agents,claude-opus-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+any layer,all,agents,gpt-5-nano hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+any layer,all,agents,claude-haiku-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+any layer,all,agents,claude-sonnet-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+any layer,test,agents,claude-sonnet-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+any layer,test,agents,gpt-5-nano hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+any layer,test,people,human,0,6,0.0,0.0,0.45925812643990044,6
+any layer,all,agents,qwen3-vl-8b-instruct plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+any layer,all,agents,gemini-2.5-flash-lite hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+any layer,test,agents,gemini-2.5-flash-lite hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+any layer,all,bot,bot plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+any layer,test,bot,bot plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+any layer,all,agents,mistral-small-3.2-24b-instruct hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+any layer,test,agents,mistral-small-3.2-24b-instruct hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+any layer,all,agents,gpt-4o-mini hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+any layer,test,agents,gpt-4o-mini hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+any layer,all,agents,qwen3-vl-8b-instruct hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+any layer,test,agents,qwen3-vl-8b-instruct hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+any layer,all,agents,mistral-small-3.2-24b-instruct hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+any layer,test,agents,mistral-small-3.2-24b-instruct hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+any layer,test,agents,claude-haiku-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+any layer,all,agents,mistral-small-3.2-24b-instruct plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+any layer,test,agents,mistral-small-3.2-24b-instruct plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+any layer,all,agents,claude-haiku-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+any layer,all,agents,claude-opus-5.5 hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+any layer,all,agents,gemini-2.5-flash-lite hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+any layer,test,agents,gemini-2.5-flash-lite hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+any layer,all,agents,claude-sonnet-5.5 plain/direct,5,5,1.0,0.47817624989501856,1.0,5
+any layer,test,agents,claude-sonnet-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+any layer,test,agents,qwen3-vl-8b-instruct plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+any layer,all,agents,claude-haiku-5.5 hidden/human,5,5,1.0,0.47817624989501856,1.0,5
+any layer,test,agents,claude-haiku-5.5 hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+any layer,test,agents,claude-opus-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3
+any layer,all,agents,qwen3-vl-8b-instruct hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+any layer,test,agents,qwen3-vl-8b-instruct hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+any layer,all,bot,bot hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+any layer,test,bot,bot hidden/direct,5,5,1.0,0.47817624989501856,1.0,5
+any layer,test,agents,gpt-5-nano hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+any layer,test,agents,claude-opus-5.5 hidden/human,3,3,1.0,0.29240177382128674,1.0,3
+any layer,test,agents,claude-opus-5.5 hidden/direct,3,3,1.0,0.29240177382128674,1.0,3
+any layer,test,agents,claude-haiku-5.5 plain/direct,3,3,1.0,0.29240177382128674,1.0,3

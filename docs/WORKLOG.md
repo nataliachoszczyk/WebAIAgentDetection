@@ -188,3 +188,61 @@
 - `docker compose cp` replaced the local `sessions.jsonl` with the file of the container, without the bot runs. We added the new lines to the last version of the dataset again, and `docs/traces.md` now tells about this problem.
 - Uploaded the data as version `wad-traces-2026-11-29-people.zip` of `jeronimoo/wad-traces`.
 - Made one replay video with the `human` motion for each model that had none (in `data/replay/`, not in git).
+
+## 2026-11-29 (wad-031)
+
+- Split the sessions for the design and the test of the detectors (wad-013, #33). See "The split" in `docs/detection.md`:
+  - `python -m src.detection` reads the sessions through `study_sessions` and writes `results/detection/split.csv`.
+  - In each group (people, or one model with one browser and motion), the sessions go to `test` and `design` in turn, in the order of a hash of the code.
+  - 122 sessions: 50 `design` and 72 `test`. The people: 4 `design` and 4 `test`.
+  - The detectors read only `detector_view`: no `env`, no window size, no raw pointer positions, no clock time and no typed text.
+- Measured the webdriver baseline (wad-014, #34). See "The baseline" and "The measurement" in `docs/detection.md`:
+  - `src/detection/evaluate.py` gives the decisions of each detector and the rates with 95% Clopper-Pearson intervals. It writes `predictions.csv`, `rates.csv` and `rates_by_group.csv`.
+  - The baseline flags `navigator.webdriver` or `HeadlessChrome`. It finds all `plain` runs and no `hidden` run. It gives no false alarm.
+- Made the behavioral detector (wad-015, #35). See "The behavioral detector" in `docs/detection.md`:
+  - 11 scale-free features of the mouse, the keys and the rhythm of the actions, and a small logistic regression.
+  - The command also writes `features_behavior.csv` and `weights.csv`. The features are computed once for each session, so the full run takes some seconds.
+  - On the data of 2026-11-29, the detector flags all agents in the `test` part and no person. The highest score of a person (0.37 in the scheme `all`) is from the session on a touch screen.
+- Made the trap detector (wad-016, #36). See "The trap detector" in `docs/detection.md`:
+  - The rule flags each `trap` or `canary` event. It has no parameter.
+  - `trap_hits.csv` gives the hits of each trap for each model, over the sessions that showed the page of the trap.
+  - On the data of 2026-11-29: no Claude run touched a trap in 45 runs, but each run showed the pages of all traps. The small models touched mostly the hidden instructions (`instruction-cart`, `instruction-checkout`). No session opened a canary link or `/assistant-verify`. No person touched a trap.
+- Made the reverse CAPTCHA detector (wad-017, #37). See "The reverse CAPTCHA detector" in `docs/detection.md`:
+  - 6 features of the `captcha` events, with the same logistic regression as the behavioral detector.
+  - A session without the check gets no decision and counts as "not an agent".
+  - On the data of 2026-11-29: the detector flags each agent session that reached the check, also with the `human` motion. 31 of 114 agent sessions never reached it. No person scrolled less than 0.6 of the terms box, and no agent scrolled it.
+- Added a scripted bot as a control (wad-018, #38). See "The scripted bot" in `docs/detection.md`:
+  - `src/bot.py` does the four tasks with a fixed script and the browser and motions of the agent, without a model. `tests/test_agent.py` now takes the script from it.
+  - `src/traces.py` accepts the label `bot` and applies the checks of the agent to it.
+  - 15 bot runs through the public tunnel: 5 for each setup, all four tasks done, no focus event and no input outside the bot. 2 runs that stopped on a late page are in `EXCLUDED`.
+  - Docker was not available on this laptop. The shop ran on localhost behind `cloudflared` with HTTP/2, and we stopped both after the runs.
+  - Uploaded the new data as version `wad-traces-2026-11-29.zip` of `jeronimoo/wad-traces`.
+  - On the data of 2026-11-29, the behavioral and the reverse CAPTCHA detectors flag all 15 bot runs, and the traps flag none. Thus the traps find only the LLM agent, and the other two layers find any automated browser.
+- Measured TPR and FPR for all methods (wad-019, #39). See "The measurement" and "Results (2026-11-29)" in `docs/detection.md`:
+  - `python -m src.detection` now writes all tables, 5 figures and `results/detection/report.md` with captions made from the numbers. A caption gives a conclusion only if the numbers support it.
+  - New tables of the failures: `people.csv` (the score of each method for each person) and `missed.csv` (the missed agent and bot sessions).
+  - The method `any layer` combines the three layers. An ablation fits the behavioral model on each group of features.
+  - Fixed a fault of `detector_view`: the session time `ms` replaced the field `ms` of the `captcha` events. The field is now `answer_ms`. The decisions did not change, because the scroll of the terms box separates the groups.
+  - `notebooks/detection.ipynb` shows the results and only imports from `src/`.
+  - The rhythm features alone flag 101/114 agent sessions and 0/15 bot runs. Thus the pauses of the model are a sign of the LLM agent, and the mouse features find any script.
+  - No method gave a false alarm in 8 people, but the 95% upper limit of the FPR is 37%. More people are necessary for a low FPR claim.
+
+## 2026-11-29 (wad-031, new data)
+
+- Merged `main` into `67-detection` (wad-035 and wad-036) and ran the analysis again on the last version of `jeronimoo/wad-traces`:
+  - The new version has all files of the version with the bot runs, without change.
+  - `python -m src.traces`: 12 human, 120 agent and 15 bot sessions in the study. Each session with a focus event or an input outside the agent is in `EXCLUDED`.
+  - `python -m src.detection`: 147 sessions, 54 `design` and 93 `test`. The people: 6 `design` and 6 `test`.
+- Updated "Results (2026-11-29)" in `docs/detection.md` with the new numbers:
+  - No false alarm in 12 people. The 95% upper limit of the FPR is now 26% (46% in the `test` part).
+  - In the `test` part, the behavioral detector missed one `gpt-4o-mini` session (score 0.35). The reverse CAPTCHA flagged it, so `any layer` flags 72/72.
+  - The rhythm features alone flag 107/120 agent sessions and 0/15 bot runs.
+- Added a limit of the bot to `docs/detection.md`: the 15 bot runs repeat one script, so they show 3 behaviors, not 15 independent ones.
+
+## 2026-11-29 (wad-031, two figures)
+
+- Added two figures to `python -m src.detection` (`src/detection/report.py`), with captions made from the numbers:
+  - `fig_summary.png`: the webdriver check against the three layers together, for the people, the bot, the Claude models and the small models. It is the summary figure for the start of the report.
+  - `fig_setups.png`: the rate of each method in each setup of the browser and the motion, for the bot, the Claude models and the small models.
+- `docs/detection.md` tells the two groups of models and their limit: the study has no large model of another provider.
+- `tests/test_detection.py` checks the groups and the captions of the two figures.
