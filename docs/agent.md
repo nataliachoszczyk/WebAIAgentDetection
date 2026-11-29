@@ -188,7 +188,7 @@ We added runs until each model had 5 runs of the study in each setup. Each exclu
 | `gpt-4o-mini` | 5 | 5 | 5 | 0 of 15 | 3 | 1.1 |
 | `gpt-5-nano` | 5 | 5 | 5 | 2 of 15 | 10 | 9.2 |
 | `qwen3-vl-8b-instruct` | 5 | 5 | 5 | 1 of 15 | 0 | 0.9 |
-| People | | | | 6 of 8 | 0 | 5.9 |
+| People (12, after wad-036) | | | | 10 of 12 | 0 | 5.4 |
 
 "All tasks" means the correct products of tasks 1 and 2, the contact message and a passed reverse CAPTCHA.
 

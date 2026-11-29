@@ -38,9 +38,9 @@ The study assumes that each human session comes from a different person.
 
 ### Human sessions
 
-State on 2026-11-29: 9 sessions of people, 8 in the study. All 8 sent the order and the contact message. Two people added the wrong boot in task 2. The data folder also has 120 agent sessions of the study (114 before wad-035) (see "Five runs for each model and setup" in `docs/agent.md`).
+State on 2026-11-29, at the end of the collection: 13 sessions of people, 12 in the study. All 12 sent the order and the contact message. Two people added the wrong boot in task 2. The data folder also has 120 agent sessions of the study (114 before wad-035) (see "Five runs for each model and setup" in `docs/agent.md`).
 
-How many people we need: the false alarm rate (FPR) of a detector is a share of the human sessions. With n people and no false alarm, the upper limit of the 95% interval is about 3/n (the "rule of three"). Thus 10 people give an upper limit of 30%, and 20 people give 15%. The aim is at least 15 people. The collection continues with `docs/collection.md`.
+How many people we need: the false alarm rate (FPR) of a detector is a share of the human sessions. With n people and no false alarm, the upper limit of the 95% interval is about 3/n (the "rule of three"). Thus 10 people give an upper limit of 30%, and 20 people give 15%. The first aim was at least 15 people. The team closed the collection at 12 people, with an upper limit of about 25%. The course asks for a small study with limited time, not for the best result (see `docs/task_eng.md`).
 
 People know what we record. The invitation tells about the study. The task page tells that the shop records what they type and send in the forms.
 
@@ -74,12 +74,12 @@ Add `--all` to also show the sessions that are not in the study. The command wri
 
 ### Result of the check (2026-11-29)
 
-The check ran on 8 human and 120 agent sessions of the study (after wad-035):
+The check ran on 12 human and 120 agent sessions of the study (after wad-035 and wad-036):
 
 - No session has a gap in `seq`, a page without `page_view` at the start or an unknown field.
 - No agent session of the study has a focus event or an input outside the agent actions.
-- Two human sessions have pages without `page_hide`: tabs that the person did not close.
-- Late events: the human session `FWBFJi0uvpiQ` has 119 events that arrived 5 to 14 s late, and four agent sessions have 21 such events. The cause is probably the network. The analysis uses `ts`, the time of the browser, so late events do not change the times.
+- Four human sessions have pages without `page_hide`: tabs that the person did not close.
+- Late events: the human session `FWBFJi0uvpiQ` has 119 events that arrived 5 to 14 s late, the human session `b4yx-J7A22L4` has 1 such event, and four agent sessions have 21 such events. The cause is probably the network. The analysis uses `ts`, the time of the browser, so late events do not change the times.
 - The other problems are agent runs of small models that did not finish: 22 runs with `loop` and 4 runs with `max_steps`. Their logs are complete until the stop.
 
 The first version of this section (2026-11-28) told that no event arrived more than 5 s late. This was not correct: `FWBFJi0uvpiQ` had the same 119 late events then.
@@ -94,7 +94,7 @@ We also read a sample of logs by hand: the 3 human sessions and one session of e
 
 ## Add sessions later
 
-The collection stopped on 2026-11-29 with 8 people and 114 agent sessions. wad-035 added the other 6 runs of `qwen3-vl-8b-instruct`, so the data has 120 agent sessions. More sessions can come later. All analysis reads the data folder, so new sessions need only a new run of the same commands.
+The collection ended on 2026-11-29 with 12 people and 120 agent sessions (wad-035 and wad-036). The team does not plan more sessions. If more sessions come later, use the steps below. All analysis reads the data folder, so new sessions need only a new run of the same commands.
 
 ### More people
 
@@ -123,7 +123,7 @@ If a run ends with error 429, add the session to `EXCLUDED` in `src/traces.py` a
 ### After new sessions
 
 1. Run the check: `.venv/bin/python -m src.traces`. The column `problems` must not show `focus events` or `input outside the agent` for an agent session.
-2. Download the last version of the dataset into an empty folder. Add the new lines of `sessions.jsonl` and the new files of `events/` and `agent/` to it. Do not upload only the local data. Another team member can have sessions that are not on your laptop, for example the bot runs of wad-018.
+2. Download the last version of the dataset into an empty folder. Add the new lines of `sessions.jsonl` and the new files of `events/` and `agent/` to it. Do not upload only the local data. `docker compose cp` replaces the local `sessions.jsonl` with the file of the container. Another team member can have sessions that are not on your laptop, for example the bot runs of wad-018.
 3. Make one zip file of the merged `shop/` and `agent/` folders. Put it in an empty folder with the file `dataset-metadata.json`: `{"title": "wad-traces", "id": "jeronimoo/wad-traces", "licenses": [{"name": "unknown"}]}`.
 4. Upload the folder as a new version of the dataset: `bash jobs/kaggle.sh datasets version -p <folder> -m "<message>"`
 5. Run the analysis again. The numbers in the documents and the report come from these commands, so update the conclusions with the new numbers.
