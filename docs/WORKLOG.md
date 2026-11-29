@@ -191,3 +191,10 @@
   - 6 features of the `captcha` events, with the same logistic regression as the behavioral detector.
   - A session without the check gets no decision and counts as "not an agent".
   - On the data of 2026-11-29: the detector flags each agent session that reached the check, also with the `human` motion. 31 of 114 agent sessions never reached it. No person scrolled less than 0.6 of the terms box, and no agent scrolled it.
+- Added a scripted bot as a control (wad-018, #38). See "The scripted bot" in `docs/detection.md`:
+  - `src/bot.py` does the four tasks with a fixed script and the browser and motions of the agent, without a model. `tests/test_agent.py` now takes the script from it.
+  - `src/traces.py` accepts the label `bot` and applies the checks of the agent to it.
+  - 15 bot runs through the public tunnel: 5 for each setup, all four tasks done, no focus event and no input outside the bot. 2 runs that stopped on a late page are in `EXCLUDED`.
+  - Docker was not available on this laptop. The shop ran on localhost behind `cloudflared` with HTTP/2, and we stopped both after the runs.
+  - Uploaded the new data as version `wad-traces-2026-11-29.zip` of `jeronimoo/wad-traces`.
+  - On the data of 2026-11-29, the behavioral and the reverse CAPTCHA detectors flag all 15 bot runs, and the traps flag none. Thus the traps find only the LLM agent, and the other two layers find any automated browser.

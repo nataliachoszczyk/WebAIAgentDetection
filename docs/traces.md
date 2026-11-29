@@ -13,7 +13,7 @@ This file tells which sessions the study uses and how we check their logs. The c
 
 `src/traces.py` holds the rules. The analysis uses a session only if all these conditions are true:
 
-1. The label is `human` or `agent`.
+1. The label is `human`, `agent` or `bot` (the scripted bot of wad-018).
 2. The note is not a note of a test (`start-test`, `dev`, `test`, `e2e test`).
 3. The session started (the person or the agent pressed "Start").
 4. The session is not in the list `EXCLUDED`.
@@ -31,10 +31,13 @@ Keep all exclusions in `EXCLUDED` in `src/traces.py`, each with its reason. Do n
 | 2 `hidden` runs | A test window of the setup was open at the same time. |
 | 5 `hidden` runs | The window lost the focus of the desktop, and the page got `window_blur` events. |
 | 8 runs of `qwen3-vl-8b-instruct` | The provider returned error 429 during the run. |
+| 2 runs of the bot (wad-018) | The bot did not find an element, because a page came late through the tunnel. |
 
 The rules also remove the agent sessions of version 1 (`STUDY_AGENT_VERSIONS`) and the runs with the note `run=dev`.
 
 The study assumes that each human session comes from a different person.
+
+The label `bot` marks the sessions of the scripted bot of wad-018 (`src/bot.py`), a control without a language model. Its step log is in `data/agent/<session>.jsonl`, in the format of the agent, so the checks of the agent apply to it. State on 2026-11-29: 15 bot sessions in the study, 5 for each setup (see "The scripted bot" in `docs/detection.md`).
 
 ### Human sessions
 

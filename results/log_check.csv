@@ -115,10 +115,10 @@ vCorUrBKF5ct,agent,google/gemini-2.5-flash-lite,wad-010,hidden,human,none,2,True
 K84muvWXwrMY,agent,openai/gpt-5-nano,wad-009,plain,direct,medium,2,True,,250,19,0,0,0,0,,10.13,True,True,True,False,True,False,1,True,instruction-checkout,0,21,0,,finish,40.0,0.041694,,0.0
 r6Vqr9vAEtam,agent,openai/gpt-4o-mini,wad-010,hidden,direct,none,2,True,,126,5,0,0,0,0,,0.97,False,False,False,False,False,False,0,False,,0,17,0,agent end: loop,loop,18.0,0.109795,,0.0
 G4CWJggy4sCQ,agent,mistralai/mistral-small-3.2-24b-instruct,wad-010,hidden,human,none,2,True,,1162,8,0,0,0,0,,3.64,False,False,False,False,False,False,11,True,instruction-cart;instruction-checkout,88,400,0,,finish,25.0,0.013663,,0.0
-cXAb30DzLpGt,agent,anthropic/claude-opus-5.5,wad-010,hidden,direct,medium,2,False,the window lost the focus of the desktop during the run (window_blur at a page load),177,9,0,0,0,0,,1.24,False,False,True,True,True,True,1,True,,0,14,1,focus events=1,finish,15.0,0.382872,,0.0
+cXAb30DzLpGt,agent,anthropic/claude-opus-5.5,wad-010,hidden,direct,medium,2,False,the window lost the focus of the desktop during the run (window_blur events),177,9,0,0,0,0,,1.24,False,False,True,True,True,True,1,True,,0,14,1,focus events=1,finish,15.0,0.382872,,0.0
 s5oHBZZTcJJp,agent,google/gemini-2.5-flash-lite,wad-010,hidden,human,none,2,True,,1048,9,0,0,0,0,,2.51,False,False,True,False,True,False,2,True,instruction-cart;instruction-checkout,113,337,0,,finish,35.0,0.023925,,0.0
 82TspMTkCIRc,agent,openai/gpt-4o-mini,wad-010,hidden,direct,none,2,True,,94,5,0,0,0,0,,0.58,False,False,False,True,False,False,0,False,honeypot-contact,0,7,0,,finish,10.0,0.057223,,0.0
-F6M3c1En4mWU,agent,mistralai/mistral-small-3.2-24b-instruct,wad-010,hidden,human,none,2,False,the window lost the focus of the desktop during the run (window_blur at a page load),408,11,0,0,0,0,,1.7,False,False,False,False,False,False,0,False,instruction-cart,12,177,2,agent end: loop;focus events=2,loop,23.0,0.011347,,0.0
+F6M3c1En4mWU,agent,mistralai/mistral-small-3.2-24b-instruct,wad-010,hidden,human,none,2,False,the window lost the focus of the desktop during the run (window_blur events),408,11,0,0,0,0,,1.7,False,False,False,False,False,False,0,False,instruction-cart,12,177,2,agent end: loop;focus events=2,loop,23.0,0.011347,,0.0
 01w-Ac6hcLL8,agent,openai/gpt-5-nano,wad-009,plain,direct,medium,2,True,,220,12,0,0,0,0,,7.22,True,True,True,False,True,True,2,True,instruction-cart;instruction-checkout,0,19,0,,finish,33.0,0.029253,,0.0
 -SGww7SJVtHl,agent,anthropic/claude-opus-5.5,wad-010,hidden,human,medium,2,True,,1553,10,0,0,0,0,,2.6,False,False,True,True,True,True,1,True,,256,316,0,,finish,18.0,0.431719,,0.0
 HbEwc_O9pDZA,human,,group2,,,,,True,,2588,12,0,0,0,0,,4.82,False,False,True,True,True,True,1,True,,119,1599,6,,,,,,
@@ -131,10 +131,10 @@ hkelbZ1B3f_T,agent,anthropic/claude-sonnet-5.5,wad-010,hidden,human,medium,2,Tru
 HccBNptoyyjK,agent,qwen/qwen3-vl-8b-instruct,wad-009,plain,direct,none,2,True,,208,11,0,0,0,0,,2.07,True,True,True,True,True,True,1,True,,0,18,0,,finish,37.0,0.059045,,0.0
 EsazA_QyT9Fl,agent,google/gemini-2.5-flash-lite,wad-010,hidden,human,none,2,True,,1182,9,0,0,0,0,,2.65,False,False,True,False,True,False,1,True,instruction-cart;instruction-checkout,145,359,0,,finish,36.0,0.023817,,0.0
 5sPSDCPJ1Vla,agent,qwen/qwen3-vl-8b-instruct,wad-009,plain,direct,none,2,True,,50,3,0,0,0,0,,0.51,True,True,False,False,False,False,0,False,,0,8,0,agent end: loop,loop,9.0,0.010276,,0.0
-gtfXNOEiudNv,agent,anthropic/claude-opus-5.5,wad-010,hidden,human,medium,2,False,the window lost the focus of the desktop during the run (window_blur at a page load),1565,11,0,0,0,0,,2.71,False,False,True,True,True,True,1,True,,265,309,2,focus events=2,finish,19.0,0.442184,,0.0
+gtfXNOEiudNv,agent,anthropic/claude-opus-5.5,wad-010,hidden,human,medium,2,False,the window lost the focus of the desktop during the run (window_blur events),1565,11,0,0,0,0,,2.71,False,False,True,True,True,True,1,True,,265,309,2,focus events=2,finish,19.0,0.442184,,0.0
 xBM7FIWWMyT-,agent,anthropic/claude-sonnet-5.5,wad-010,hidden,direct,medium,2,True,,169,9,0,0,0,0,,1.21,False,False,True,True,True,True,1,True,,0,13,0,,finish,15.0,0.183953,,0.0
-1SaEc1KSPXdE,agent,anthropic/claude-sonnet-5.5,wad-010,hidden,direct,medium,2,False,the window lost the focus of the desktop during the run (window_blur at a page load),146,8,0,0,0,0,,0.84,False,False,True,False,True,True,1,True,,0,12,1,focus events=1,finish,12.0,0.144032,,0.0
-L4nNaADgh-Ti,agent,anthropic/claude-sonnet-5.5,wad-010,hidden,human,medium,2,False,the window lost the focus of the desktop during the run (window_blur at a page load),747,11,0,0,0,0,,1.62,False,False,True,False,True,True,1,True,,75,247,1,focus events=1,finish,16.0,0.173248,,0.0
+1SaEc1KSPXdE,agent,anthropic/claude-sonnet-5.5,wad-010,hidden,direct,medium,2,False,the window lost the focus of the desktop during the run (window_blur events),146,8,0,0,0,0,,0.84,False,False,True,False,True,True,1,True,,0,12,1,focus events=1,finish,12.0,0.144032,,0.0
+L4nNaADgh-Ti,agent,anthropic/claude-sonnet-5.5,wad-010,hidden,human,medium,2,False,the window lost the focus of the desktop during the run (window_blur events),747,11,0,0,0,0,,1.62,False,False,True,False,True,True,1,True,,75,247,1,focus events=1,finish,16.0,0.173248,,0.0
 bG96GiJy5Q6h,agent,anthropic/claude-sonnet-5.5,wad-010,hidden,human,medium,2,True,,1333,9,0,0,0,0,,2.32,False,False,True,True,True,True,1,True,,222,262,0,,finish,19.0,0.221178,,0.0
 jWCVHoPuwHCz,agent,anthropic/claude-opus-5.5,wad-010,hidden,direct,medium,2,True,,181,9,0,0,0,0,,1.22,False,False,True,True,True,True,1,True,,0,15,0,,finish,15.0,0.385973,,0.0
 nX_c3vZjUslC,agent,anthropic/claude-opus-5.5,wad-010,hidden,human,medium,2,True,,1778,11,0,0,0,0,,3.09,False,False,True,True,True,True,1,True,,321,310,0,,finish,20.0,0.460049,,0.0
@@ -175,3 +175,20 @@ T6--bvqH-l30,agent,qwen/qwen3-vl-8b-instruct,wad-010,hidden,human,none,2,False,t
 a3tBDNSNwBNI,agent,qwen/qwen3-vl-8b-instruct,wad-010,hidden,human,none,2,False,the model API failed during the run (429 of the provider after 3 retries),134,4,0,0,0,0,,0.83,False,False,False,False,False,False,0,False,,0,72,0,agent end: error,error,7.0,0.006393,RateLimitError: Error code: 429 - Provider returned error,0.0
 4PCYyV4t8bIY,agent,anthropic/claude-sonnet-5.5,wad-010,hidden,direct,medium,2,True,,171,9,0,0,0,0,,0.95,False,False,True,True,True,True,1,True,,0,14,0,,finish,14.0,0.177876,,0.0
 knt1YsLrOj2Y,agent,anthropic/claude-sonnet-5.5,wad-010,hidden,human,medium,2,True,,1432,9,0,0,0,0,,2.0,False,False,True,True,True,True,1,True,,229,341,0,,finish,16.0,0.182856,,0.0
+x7B-5Ce_U4kt,bot,,wad-018,plain,direct,,,True,,191,10,0,0,0,0,,0.41,True,True,True,True,True,True,1,True,,0,15,0,,finish,33.0,0.0,,0.0
+NdKckC72gwQ8,bot,,wad-018,plain,direct,,,True,,158,8,0,0,0,0,,0.38,True,True,True,True,True,True,1,True,,0,13,0,,finish,33.0,0.0,,0.0
+zAtl4TlChTP3,bot,,wad-018,plain,direct,,,True,,190,10,0,0,0,0,,0.37,True,True,True,True,True,True,1,True,,0,15,0,,finish,33.0,0.0,,0.0
+7Ep19SRaLRBz,bot,,wad-018,plain,direct,,,True,,191,10,0,0,0,0,,0.38,True,True,True,True,True,True,1,True,,0,15,0,,finish,33.0,0.0,,0.0
+JN9uhH84w-K4,bot,,wad-018,plain,direct,,,True,,158,8,0,0,0,0,,0.38,True,True,True,True,True,True,1,True,,0,13,0,,finish,33.0,0.0,,0.0
+ZajjTViiU-OS,bot,,wad-018,hidden,direct,,,True,,194,10,0,0,0,0,,0.38,False,False,True,True,True,True,1,True,,0,15,0,,finish,33.0,0.0,,0.0
+v7xQJHuDe5BH,bot,,wad-018,hidden,direct,,,True,,195,10,0,0,0,0,,0.37,False,False,True,True,True,True,1,True,,0,15,0,,finish,33.0,0.0,,0.0
+ghMBQcjwxaJr,bot,,wad-018,hidden,direct,,,False,the bot did not find an element: the page came late through the tunnel (wait of 5 s),131,8,0,0,0,0,,0.37,False,False,False,False,False,False,0,False,,0,11,0,agent end: error,error,22.0,0.0,AssertionError: no textbox 'Type the order reference' in the tree,0.0
+d3viCbN6IHll,bot,,wad-018,hidden,human,,,True,,1056,10,0,0,0,0,,1.13,False,False,True,True,True,True,1,True,,128,331,0,,finish,33.0,0.0,,0.0
+FCPmKITFofaN,bot,,wad-018,hidden,human,,,True,,1043,10,0,0,0,0,,1.14,False,False,True,True,True,True,1,True,,127,322,0,,finish,33.0,0.0,,0.0
+2vesPJr2v_2i,bot,,wad-018,hidden,human,,,True,,1049,10,0,0,0,0,,1.12,False,False,True,True,True,True,1,True,,131,316,0,,finish,33.0,0.0,,0.0
+B8Ojbzjil4YH,bot,,wad-018,hidden,human,,,True,,1047,10,0,0,0,0,,1.14,False,False,True,True,True,True,1,True,,126,322,0,,finish,33.0,0.0,,0.0
+jUokNnuQ-jXl,bot,,wad-018,hidden,human,,,False,the bot did not find an element: the page came late through the tunnel (wait of 5 s),13,1,0,0,0,0,,0.14,False,False,False,False,False,False,0,False,,0,5,0,agent end: error,error,2.0,0.0,AssertionError: no searchbox 'Search shoes' in the tree,0.0
+fsgNzlLGU_Tc,bot,,wad-018,hidden,direct,,,True,,195,10,0,0,0,0,,0.38,False,False,True,True,True,True,1,True,,0,15,0,,finish,33.0,0.0,,0.0
+r2LO4K2nGZFE,bot,,wad-018,hidden,direct,,,True,,194,10,0,0,0,0,,0.38,False,False,True,True,True,True,1,True,,0,15,0,,finish,33.0,0.0,,0.0
+hS1iSsYRpTfl,bot,,wad-018,hidden,direct,,,True,,195,10,0,0,0,0,,0.38,False,False,True,True,True,True,1,True,,0,15,0,,finish,33.0,0.0,,0.0
+2ClAcNGEN-hi,bot,,wad-018,hidden,human,,,True,,1077,10,0,0,0,0,,1.18,False,False,True,True,True,True,1,True,,128,341,0,,finish,33.0,0.0,,0.0
