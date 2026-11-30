@@ -318,9 +318,31 @@ Epic M4 (#52): each task pull request goes into `85-comparison`. At the end, one
 - `notebooks/detection.ipynb` shows the new section. New tests: `tests/test_a11y.py` and two tests in `tests/test_detection.py`.
 - The test `test_copy_and_paste_with_the_keyboard[webkit]` fails on Windows. It fails also on `85-comparison` without these changes, so the cause is the clipboard of WebKit on Windows, not wad-023.
 
-Open for wad-023 (needs the team):
+Open for wad-023: see the next section.
 
-1. Install `cloudflared` (`winget install --id Cloudflare.cloudflared`). It is not on this laptop.
-2. Do 1 or 2 NVDA sessions for each team member with "Sessions with a screen reader" in `docs/collection.md`, and fill the protocol table in `docs/detection.md`.
-3. Run `python -m src.traces`, upload a new version of `jeronimoo/wad-traces`, and run `python -m src.detection data/shop`. On 2026-11-30, the local `data/` was the same as the last version of the dataset.
-4. Write the numbers of the sessions into "Results of the NVDA sessions" in `docs/detection.md`. Then merge the pull request into `85-comparison`.
+## 2026-11-30 (wad-023, state and next steps)
+
+State:
+
+- Branch `87-screen-reader`, draft pull request #99 into `85-comparison`. Issue #43 is "In Progress" on the board.
+- **No screen reader session exists yet.** The data and the results have 0 `screen_reader` sessions. All "screen reader" cells in `results/detection/` are 0/0 or "-", and `screen_reader_sessions.csv` has only the header.
+- The code was tested on a copy of the data outside the repository: 3 human sessions with the label `screen_reader`. These test sessions are not data of the study. They are not in the repository or in the dataset.
+- The "12/12" result is not a screen reader result. It is a simulation on the 12 people: their sessions without the mouse events (`mouse_control` in `src/detection/screen_reader.py`). It only predicts the cost for a keyboard user.
+- On 2026-11-30, the local `data/` was the same as the last version of `jeronimoo/wad-traces`.
+
+Next steps, in this order:
+
+1. Replace the figure `fig_screen_reader_no_mouse.png`. The team rejected the figure with the joined orange dots. The code is `fig_mouse` and `caption_mouse` in `src/detection/screen_reader.py`. A proposal: one bar chart, with one pair of bars for each fitted method: false alarms of the 12 people with the mouse events and without them (k/12 on each bar). Another option: no figure, only the table in `report.md`.
+2. In `docs/detection.md` and `report.md`, call the people without the mouse events a "simulation", not a "control". Thus a reader does not take it for screen reader data.
+3. Install `cloudflared`: `winget install --id Cloudflare.cloudflared`. It is not on this laptop.
+4. Do 1 or 2 NVDA sessions for each team member. Follow "Sessions with a screen reader" in `docs/collection.md`: start the shop and the tunnel, then make the links with `new-session --label screen_reader`.
+5. After each session, fill one row of "Protocol of the sessions" in `docs/detection.md`.
+6. Run `.venv/Scripts/python -m src.traces`. Check the column `problems` of the new sessions.
+7. Upload a new version of `jeronimoo/wad-traces` with "After new sessions" in `docs/traces.md`.
+8. Run `.venv/Scripts/python -m src.detection data/shop`. It takes about 2 minutes. `python -m src.a11y` needs no new run, because the pages did not change.
+9. Look at the figures `fig_screen_reader.png`, `fig_screen_reader_traps.png` and `fig_screen_reader_scores.png` with the real sessions. Check the captions in `report.md`.
+10. Write the numbers into "Results of the NVDA sessions" in `docs/detection.md`. Compare them with "Predictions before the NVDA sessions".
+11. Run the notebook again: `cd notebooks && ../.venv/Scripts/jupyter-nbconvert --to notebook --execute --inplace detection.ipynb`.
+12. Run `pytest tests`. `test_copy_and_paste_with_the_keyboard[webkit]` fails on Windows also without wad-023.
+13. Commit, push, mark pull request #99 as ready and merge it into `85-comparison` with "Squash and merge".
+14. Open the pull request `85-comparison` -> `main`. It closes #40, #41, #42, #43 and #52.
