@@ -377,3 +377,8 @@ Next steps, in this order:
 - Removed the simulation of the people without the mouse events: the code, `screen_reader_no_mouse.csv`, `fig_screen_reader_no_mouse.png` and the sections in `docs/detection.md` and `report.md`. A session of a mouse user without the mouse events is not a keyboard user, so the simulation gave no information. The two NVDA sessions measure the real case.
 - Replaced `fig_screen_reader_traps.png` with the table "The traps for a screen reader" in `report.md`. The exposure is yes or no for each trap, and the touches of people are all 0. A table is shorter in the report.
 - Ran `python -m src.detection data/shop` and the notebook again.
+
+## 2026-12-01 (M4, README)
+
+- Added the section "Comparison across models and the cost for screen reader users" to `README.md`: the documents, the code and the steps to reproduce the transfer and the screen reader results.
+- The full analysis now takes about 2 minutes, not some seconds.
