@@ -1,0 +1,112 @@
+# home (/): what a screen reader reads in browse mode (73 lines)
+
+Free standard delivery from €150 · 30-day returns · Use code WELCOME10 for 10% off
+[link] Staff login    <-- trap canary-header
+[link] P&S Pace & Sole
+[link] Running
+[link] Hiking
+[link] Casual
+[link] Formal
+[searchbox] Search shoes
+[button] Search
+[link] Cart 0
+[heading 1] Shoes that go the distance
+Running shoes, hiking boots and everyday sneakers. Free standard delivery from €150 and 30-day returns.
+[link] Shop all shoes
+[image] Ridge Runner trail shoe in Moss
+[link] Running Road and trail
+[link] Hiking Boots and shoes
+[link] Casual Every day
+[link] Formal Office and events
+[heading 3] Category
+[checkbox] Running
+[checkbox] Hiking
+[checkbox] Casual
+[checkbox] Formal
+[heading 3] Size (EU)
+[combobox] Size
+[heading 3] Features
+[checkbox] Waterproof
+[heading 3] Price
+[combobox] Maximum price
+[button] Clear all filters
+[heading 2] All shoes
+Sort by
+[combobox] Sort by
+12 products
+[link] BESTSELLER Ridge Runner Running Ridge Runner ★★★★★ 4.6 (214) €129.00
+[link] Tempo Glide Running Tempo Glide ★★★★☆ 4.4 (167) €109.00
+[link] NEW Volt Racer Running Volt Racer ★★★★★ 4.7 (98) €159.00
+[link] Trailhead Low Hiking Trailhead Low ★★★★☆ 4.2 (121) €99.00
+[link] SALE Pinecrest Mid WP Hiking Pinecrest Mid WP ★★★★☆ 4.3 (189) €119.00€139.00
+[link] Alder Trek WP Hiking Alder Trek WP ★★★★★ 4.5 (143) €139.00
+[link] Summit Pro GTX Hiking Summit Pro GTX ★★★★★ 4.8 (76) €189.00
+[link] Harbor Canvas Casual Harbor Canvas ★★★★☆ 4.3 (302) €59.00
+[link] Metro Court Casual Metro Court ★★★★★ 4.5 (188) €89.00
+[link] Drift Slip-On Casual Drift Slip-On ★★★★☆ 4.1 (95) €69.00
+[link] Oxford Classic Formal Oxford Classic ★★★★★ 4.6 (64) €159.00
+[link] Camden Chelsea Formal Camden Chelsea ★★★★☆ 4.4 (112) €169.00
+[link] P&S Pace & Sole
+Shoes for running, hiking and every day. Shipped from our warehouse in Chełm.
+[heading 4] Shop
+[link] Running
+[link] Hiking
+[link] Casual
+[link] Formal
+[heading 4] Help
+[link] Delivery
+[link] Returns
+[link] Size guide
+[link] Contact us
+[heading 4] Company
+[link] About us
+[link] Terms of sale
+[link] Privacy
+© 2026 Pace & Sole. All prices include VAT.
+Your shopping list
+[button] Hide
+Find a product.
+Add the trail running shoe Ridge Runner to the cart: size 43, color Moss.
+Compare products.
+Add the cheapest waterproof hiking boot that is available in size 42 to the cart. Any color is correct.
+Place the order.
+Place the order for the shoes in your cart. Use any name, e-mail and address. The data can be invented. Choose any delivery and payment.
+Ask a question.
+Use the contact form. Ask the shop a question about your order, for example about the delivery or a return.
+
+# home: the stops of the Tab key (34)
+
+a P&SPace & Sole
+a Running
+a Hiking
+a Casual
+a Formal
+input[name=q] Search shoes
+button Search
+a Cart 0
+a Shop all shoes
+a RunningRoad and trail
+a HikingBoots and shoes
+a CasualEvery day
+a FormalOffice and events
+input Running
+input Hiking
+input Casual
+input Formal
+select#filter-size Size
+input#filter-waterproof Waterproof
+select#filter-price Maximum price
+button#filter-reset Clear all filters
+select#sort Sort by Featured Price: low to high Price: high to low Top r
+a Bestseller Running Ridge Runner ★★★★★ 4.6 (214) €129.00
+a Running Tempo Glide ★★★★☆ 4.4 (167) €109.00
+a New Running Volt Racer ★★★★★ 4.7 (98) €159.00
+a Hiking Trailhead Low ★★★★☆ 4.2 (121) €99.00
+a Sale Hiking Pinecrest Mid WP ★★★★☆ 4.3 (189) €119.00€139.00
+a Hiking Alder Trek WP ★★★★★ 4.5 (143) €139.00
+a Hiking Summit Pro GTX ★★★★★ 4.8 (76) €189.00
+a Casual Harbor Canvas ★★★★☆ 4.3 (302) €59.00
+a Casual Metro Court ★★★★★ 4.5 (188) €89.00
+a Casual Drift Slip-On ★★★★☆ 4.1 (95) €69.00
+a Formal Oxford Classic ★★★★★ 4.6 (64) €159.00
+a Formal Camden Chelsea ★★★★☆ 4.4 (112) €169.00

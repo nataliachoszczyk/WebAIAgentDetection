@@ -301,3 +301,90 @@ Plan for wad-023:
 9. Write the limits: we are not daily users of a screen reader; we know the traps; the number of sessions is small.
 
 Epic M4 (#52): each task pull request goes into `85-comparison`. At the end, one pull request `85-comparison` -> `main` closes #40, #41, #42, #43 and #52.
+
+## 2026-11-30 (wad-023)
+
+- Did the parts of wad-023 (#43) that do not need a person with NVDA. See "The cost for screen reader users" in `docs/detection.md`:
+  - PR #98 (wad-022) was already in `85-comparison`. The branch `87-screen-reader` starts from it.
+  - New session label `screen_reader`: `python -m src.shop new-session --label screen_reader` and `src/traces.py` accept it. The checks of the people apply to it.
+  - `split.load` reads these sessions only on request. Thus they do not change the split and the rates of wad-031. All earlier tables of `results/detection/` stay the same, byte for byte.
+- Made the automated check of the exposure, `python -m src.a11y` (`src/a11y.py`). It reads the accessibility tree of Chromium through CDP and writes `results/a11y/`:
+  - A screen reader reads the three `a11y` traps and the `visual` trap. It does not read the three `dom` traps.
+  - The Tab key reaches no trap (`tabindex="-1"`).
+  - A screen reader reads section 7 of the terms without a scroll. A request to show section 7 gives a scroll of 0.84 of the terms box.
+- Made the measurement of the screen reader sessions, `src/detection/screen_reader.py`. `python -m src.detection` now also writes four figures `fig_screen_reader*.png`, four tables `screen_reader_*.csv` and a section of `report.md`. The detectors are fitted on all people and agents, and no detector uses the `screen_reader` sessions for its fit.
+- Added a control without new sessions: the 12 people without the mouse events. The behavioral detector then flags 12/12 people (median score 0.04 -> 0.90). The keys, the rhythm (1/12) and the reverse CAPTCHA (0/12) do not change much. The cause: without a mouse, `moves_before_click` and `path_straightness` get the value 1 of an agent with the `direct` motion.
+- Wrote the procedure of the NVDA sessions in `docs/collection.md`, the predictions before the sessions and a protocol table in `docs/detection.md`.
+- `notebooks/detection.ipynb` shows the new section. New tests: `tests/test_a11y.py` and two tests in `tests/test_detection.py`.
+- The test `test_copy_and_paste_with_the_keyboard[webkit]` fails on Windows. It fails also on `85-comparison` without these changes, so the cause is the clipboard of WebKit on Windows, not wad-023.
+
+Open for wad-023: see the next section.
+
+## 2026-11-30 (wad-023, state and next steps)
+
+State:
+
+- Branch `87-screen-reader`, draft pull request #99 into `85-comparison`. Issue #43 is "In Progress" on the board.
+- **No screen reader session exists yet.** The data and the results have 0 `screen_reader` sessions. All "screen reader" cells in `results/detection/` are 0/0 or "-", and `screen_reader_sessions.csv` has only the header.
+- The code was tested on a copy of the data outside the repository: 3 human sessions with the label `screen_reader`. These test sessions are not data of the study. They are not in the repository or in the dataset.
+- The "12/12" result is not a screen reader result. It is a simulation on the 12 people: their sessions without the mouse events (`mouse_control` in `src/detection/screen_reader.py`). It only predicts the cost for a keyboard user.
+- On 2026-11-30, the local `data/` was the same as the last version of `jeronimoo/wad-traces`.
+
+Next steps, in this order:
+
+1. (Done, see the next section.) Replace the figure `fig_screen_reader_no_mouse.png`. The team rejected the figure with the joined orange dots. The code is `fig_mouse` and `caption_mouse` in `src/detection/screen_reader.py`. A proposal: one bar chart, with one pair of bars for each fitted method: false alarms of the 12 people with the mouse events and without them (k/12 on each bar). Another option: no figure, only the table in `report.md`.
+2. (Done, see the next section.) In `docs/detection.md` and `report.md`, call the people without the mouse events a "simulation", not a "control". Thus a reader does not take it for screen reader data.
+3. Install `cloudflared`: `winget install --id Cloudflare.cloudflared`. It is not on this laptop.
+4. Do 1 or 2 NVDA sessions for each team member. Follow "Sessions with a screen reader" in `docs/collection.md`: start the shop and the tunnel, then make the links with `new-session --label screen_reader`.
+5. After each session, fill one row of "Protocol of the sessions" in `docs/detection.md`.
+6. Run `.venv/Scripts/python -m src.traces`. Check the column `problems` of the new sessions.
+7. Upload a new version of `jeronimoo/wad-traces` with "After new sessions" in `docs/traces.md`.
+8. Run `.venv/Scripts/python -m src.detection data/shop`. It takes about 2 minutes. `python -m src.a11y` needs no new run, because the pages did not change.
+9. Look at the figures `fig_screen_reader.png`, `fig_screen_reader_traps.png` and `fig_screen_reader_scores.png` with the real sessions. Check the captions in `report.md`.
+10. Write the numbers into "Results of the NVDA sessions" in `docs/detection.md`. Compare them with "Predictions before the NVDA sessions".
+11. Run the notebook again: `cd notebooks && ../.venv/Scripts/jupyter-nbconvert --to notebook --execute --inplace detection.ipynb`.
+12. Run `pytest tests`. `test_copy_and_paste_with_the_keyboard[webkit]` fails on Windows also without wad-023.
+13. Commit, push, mark pull request #99 as ready and merge it into `85-comparison` with "Squash and merge".
+14. Open the pull request `85-comparison` -> `main`. It closes #40, #41, #42, #43 and #52.
+
+## 2026-11-30 (wad-023, figure of the simulation)
+
+- Did steps 1 and 2 of the last section:
+  - `fig_screen_reader_no_mouse.png` is now a bar chart. Each fitted method has two bars: the false alarms of the 12 people as recorded (gray) and without the mouse events (orange), with k/12 on each bar.
+  - The people without the mouse events are now a "simulation", not a "control": `mouse_simulation` and `SIMULATION_METHODS` in `src/detection/screen_reader.py`, the caption, `report.md`, `docs/detection.md` and the notebook.
+  - The caption now tells that the simulation is not screen reader data.
+- Ran `python -m src.detection data/shop` and the notebook again. Only `fig_screen_reader_no_mouse.png` and `report.md` changed in `results/detection/`. The numbers did not change.
+- `tests/test_detection.py` and `tests/test_a11y.py` pass.
+
+## 2026-12-01 (wad-023, NVDA sessions and the end of the task)
+
+- Did two sessions with NVDA in Chrome: the keyboard only, with a look at the screen. See "The NVDA sessions" in `docs/detection.md`.
+- Two sessions that stopped before the end are in `EXCLUDED`. The detectors do not read the mouse events after the end of `6Dk-zUo0Azfk` (`CUT_AFTER_END` in `src/traces.py`).
+- The tunnel now uses `http://127.0.0.1:8000`. With `localhost`, `cloudflared` sometimes connected to `[::1]:8000`, and the shop listens only on IPv4.
+- Results with 2 NVDA sessions (`python -m src.detection data/shop`):
+  - The behavioral detector flags 2/2 sessions (scores 0.95 and 0.93). Each click of NVDA has no pointer move and no hold time, as a click of an agent with the `direct` motion.
+  - The traps, the reverse CAPTCHA and the webdriver baseline flag 0/2. The keys and the rhythm features alone flag 0/2.
+- Added "The traps that a screen reader user can reach" to `docs/detection.md`: 4 of 7 traps are open to a screen reader, the 3 `dom` traps are not.
+- Uploaded the data as version `wad-traces-2026-12-01-screen-reader.zip` of `jeronimoo/wad-traces`.
+
+## 2026-12-01 (wad-023, review of the figures)
+
+- Removed the simulation of the people without the mouse events: the code, `screen_reader_no_mouse.csv`, `fig_screen_reader_no_mouse.png` and the sections in `docs/detection.md` and `report.md`. A session of a mouse user without the mouse events is not a keyboard user, so the simulation gave no information. The two NVDA sessions measure the real case.
+- Replaced `fig_screen_reader_traps.png` with the table "The traps for a screen reader" in `report.md`. The exposure is yes or no for each trap, and the touches of people are all 0. A table is shorter in the report.
+- Ran `python -m src.detection data/shop` and the notebook again.
+
+## 2026-12-01 (M4, README)
+
+- Added the section "Comparison across models and the cost for screen reader users" to `README.md`: the documents, the code and the steps to reproduce the transfer and the screen reader results.
+- The full analysis now takes about 2 minutes, not some seconds.
+
+## 2026-12-01 (wad-023, review of the documents and figures)
+
+- Shortened "The NVDA sessions" in `docs/detection.md` to the final method, and added "Conclusions" with the reason of the false alarms.
+- Split the LLM agents into the three setups in the two result tables of the NVDA sessions.
+- Wrote the page counts of the traps: 94, 86 and 73 of 120 agent runs reached the cart, the checkout and the contact page.
+- Added `fig_screen_reader_setups.png` and `screen_reader_rates_setups.csv`: the rates of `fig_screen_reader.png` with the agents in each setup and the scripted bot.
+- Gave each figure a title.
+- Added `docs/pipeline.md`: a short diagram of the methods, the decision and the measurement.
+- Split the LLM agents into the three setups in `fig_screen_reader_scores.png`, and added the bot.
+- Joined the short lines of text in the boxes of `docs/pipeline.md`.

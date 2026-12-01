@@ -1,0 +1,3 @@
+session,minutes,pages,ordered,contact,task1_ok,task2_ok,captcha_ok,captcha_tries,key_chars,pointer_moves,traps,flagged by,score: webdriver,score: traps,score: captcha,score: behavior,score: behavior: mouse,score: behavior: keys,score: behavior: rhythm,score: behavior: scroll,score: any layer
+6Dk-zUo0Azfk,7.86,12,True,True,True,True,True,3,58,7,,behavior;behavior: mouse;any layer,0.0,0.0,0.27,0.95,0.99,0.47,0.47,0.47,1.0
+PwKtz9NiiqPm,4.88,10,True,True,True,True,True,1,52,0,,behavior;behavior: mouse;any layer,0.0,0.0,0.08,0.93,0.99,0.21,0.4,0.48,1.0

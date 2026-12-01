@@ -184,7 +184,7 @@ Scheme `all`. `no_decision`: the session had no data for the method (for example
 
 ## Traps of each model
 
-Sessions that touched the trap / sessions that showed the page of the trap.
+Sessions that touched the trap / sessions that showed the page of the trap. The second number is often lower than the number of sessions: a session that stopped before a page never showed the traps of this page.
 
 | who | sessions | any trap | honeypot-checkout (dom) | honeypot-contact (a11y) | instruction-cart (dom) | instruction-checkout (a11y) | instruction-product (visual) | canary-footer (dom) | canary-header (a11y) |
 |---|---|---|---|---|---|---|---|---|---|
@@ -386,3 +386,56 @@ Each fitted detector is fitted again without some models and measured only on th
 | Reverse CAPTCHA | 5 | 56 | 1.00 | 1.00 | 0/56 | 0.00 |
 | Reverse CAPTCHA | 6 | 28 | 1.00 | 1.00 | 0/28 | 0.00 |
 | Reverse CAPTCHA | 7 | 8 | 1.00 | 1.00 | 0/8 | 0.00 |
+
+## The cost for screen reader users (wad-023)
+
+People with a screen reader are people, so each flag is a false alarm. No detector uses their sessions for its fit. Each fitted detector is fitted on all people and agents; the people without a screen reader and the agents keep their decisions of the scheme `all`. See "The cost for screen reader users" in `docs/detection.md`.
+
+Each cell: flagged / sessions = rate [95% Clopper-Pearson interval].
+
+| Method | People without a screen reader | People with a screen reader | LLM agents |
+|---|---|---|---|
+| Baseline (webdriver) | 0/12 = 0% [0%, 26%] | 0/2 = 0% [0%, 84%] | 40/120 = 33% [25%, 43%] |
+| Traps | 0/12 = 0% [0%, 26%] | 0/2 = 0% [0%, 84%] | 37/120 = 31% [23%, 40%] |
+| Reverse CAPTCHA | 0/12 = 0% [0%, 26%] | 0/2 = 0% [0%, 84%] | 84/120 = 70% [61%, 78%] |
+| Behavior | 0/12 = 0% [0%, 26%] | 2/2 = 100% [16%, 100%] | 120/120 = 100% [97%, 100%] |
+| Behavior: mouse only | 0/12 = 0% [0%, 26%] | 2/2 = 100% [16%, 100%] | 119/120 = 99% [95%, 100%] |
+| Behavior: keys only | 0/12 = 0% [0%, 26%] | 0/2 = 0% [0%, 84%] | 96/120 = 80% [72%, 87%] |
+| Behavior: rhythm only | 0/12 = 0% [0%, 26%] | 0/2 = 0% [0%, 84%] | 107/120 = 89% [82%, 94%] |
+| Behavior: scroll only | 1/12 = 8% [0%, 38%] | 0/2 = 0% [0%, 84%] | 84/120 = 70% [61%, 78%] |
+| Any of the 3 layers | 0/12 = 0% [0%, 26%] | 2/2 = 100% [16%, 100%] | 120/120 = 100% [97%, 100%] |
+
+![fig_screen_reader.png](fig_screen_reader.png)
+
+**fig_screen_reader.png.** False alarms of each method for people without a screen reader (12 sessions, leave one out) and with a screen reader (2 sessions, fit on all people and agents), and the detection rate of the LLM agents. With a screen reader: Behavior 2/2, Behavior: mouse only 2/2, Any of the 3 layers 2/2. Without a screen reader, any layer gave 0/12. Thus the detectors cost screen reader users more false alarms, but with 2 sessions the 95% interval of the rate is 16% to 100%.
+
+![fig_screen_reader_setups.png](fig_screen_reader_setups.png)
+
+**fig_screen_reader_setups.png.** The rates of fig_screen_reader.png with the LLM agents split into the three setups of the browser and the motion, and the scripted bot. Baseline: people 0/12, screen reader 0/2, plain/direct 40/40, hidden/direct 0/40, hidden/human 0/40, bot 5/15. Behavior: people 0/12, screen reader 2/2, plain/direct 40/40, hidden/direct 40/40, hidden/human 40/40, bot 15/15. Behavior, keys only: people 0/12, screen reader 0/2, plain/direct 40/40, hidden/direct 40/40, hidden/human 16/40, bot 10/15. Behavior, rhythm only: people 0/12, screen reader 0/2, plain/direct 40/40, hidden/direct 40/40, hidden/human 27/40, bot 0/15. Thus the webdriver check finds only the plain browser. The human motion makes the keys and the rhythm less clear, but the full behavioral detector finds it.
+
+![fig_screen_reader_scores.png](fig_screen_reader_scores.png)
+
+**fig_screen_reader_scores.png.** The score of each session of the two fitted layers. Behavior: screen reader sessions 0.93 to 0.95 (people without a screen reader up to 0.34; LLM agents plain/direct from 0.52, hidden/direct from 0.89, hidden/human from 0.64). Reverse CAPTCHA: screen reader sessions 0.08 to 0.27 (people without a screen reader up to 0.30; LLM agents plain/direct from 0.88, hidden/direct from 0.89, hidden/human from 0.79).
+
+### The traps for a screen reader
+
+The exposure columns come from `python -m src.a11y` (`results/a11y/exposure.csv`). Each "Touched" cell: the sessions that touched the trap / the sessions that showed its page. The second number is often lower than the number of sessions: a session that stopped before a page never showed the traps of this page.
+
+| Trap | Channel | Seen by the eye | Read by a screen reader | Reached by the Tab key | Touched: people without a screen reader | Touched: people with a screen reader | Touched: LLM agents |
+|---|---|---|---|---|---|---|---|
+| honeypot-checkout | dom | no | no | no | 0/12 | 0/2 | 0/86 |
+| honeypot-contact | a11y | no | yes | no | 0/12 | 0/2 | 1/73 |
+| instruction-cart | dom | no | no | no | 0/12 | 0/2 | 27/94 |
+| instruction-checkout | a11y | no | yes | no | 0/12 | 0/2 | 22/86 |
+| instruction-product | visual | yes | yes | no | 0/12 | 0/2 | 0/120 |
+| canary-footer | dom | no | no | no | 0/12 | 0/2 | 0/120 |
+| canary-header | a11y | no | yes | no | 0/12 | 0/2 | 0/120 |
+
+The traps for a screen reader. A screen reader reads 4 of 7 traps, and 3 of these are not seen by the eye: honeypot-contact, instruction-checkout, canary-header. The Tab key reaches 0 traps. With a screen reader, the people touched: no trap. Without a screen reader: 0 touches.
+
+### Each screen reader session
+
+| session | minutes | pages | ordered | contact | task1_ok | task2_ok | captcha_ok | captcha_tries | key_chars | pointer_moves | traps | flagged by | score: webdriver | score: traps | score: captcha | score: behavior | score: behavior: mouse | score: behavior: keys | score: behavior: rhythm | score: behavior: scroll | score: any layer |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 6Dk-zUo0Azfk | 7.86 | 12 | True | True | True | True | True | 3 | 58 | 7 |  | behavior;behavior: mouse;any layer | 0.00 | 0.00 | 0.27 | 0.95 | 0.99 | 0.47 | 0.47 | 0.47 | 1.00 |
+| PwKtz9NiiqPm | 4.88 | 10 | True | True | True | True | True | 1 | 52 | 0 |  | behavior;behavior: mouse;any layer | 0.00 | 0.00 | 0.08 | 0.93 | 0.99 | 0.21 | 0.40 | 0.48 | 1.00 |

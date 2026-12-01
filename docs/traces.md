@@ -13,7 +13,7 @@ This file tells which sessions the study uses and how we check their logs. The c
 
 `src/traces.py` holds the rules. The analysis uses a session only if all these conditions are true:
 
-1. The label is `human`, `agent` or `bot` (the scripted bot of wad-018).
+1. The label is `human`, `agent`, `bot` (the scripted bot of wad-018) or `screen_reader` (a team member with the screen reader NVDA, wad-023).
 2. The note is not a note of a test (`start-test`, `dev`, `test`, `e2e test`).
 3. The session started (the person or the agent pressed "Start").
 4. The session is not in the list `EXCLUDED`.
@@ -36,6 +36,8 @@ Keep all exclusions in `EXCLUDED` in `src/traces.py`, each with its reason. Do n
 The rules also remove the agent sessions of version 1 (`STUDY_AGENT_VERSIONS`) and the runs with the note `run=dev`.
 
 The study assumes that each human session comes from a different person.
+
+The label `screen_reader` marks the sessions of wad-023 (see "Sessions with a screen reader" in `docs/collection.md`). The checks of the people apply to these sessions. The main measurement of wad-031 does not use them (see "The cost for screen reader users" in `docs/detection.md`).
 
 The label `bot` marks the sessions of the scripted bot of wad-018 (`src/bot.py`), a control without a language model. Its step log is in `data/agent/<session>.jsonl`, in the format of the agent, so the checks of the agent apply to it. State on 2026-11-29: 15 bot sessions in the study, 5 for each setup (see "The scripted bot" in `docs/detection.md`).
 

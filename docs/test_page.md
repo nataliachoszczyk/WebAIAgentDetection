@@ -212,7 +212,7 @@ Thus the logger adds about 2 µs to each pointer event and about 2 ms to a page 
 A trap is an element that a person does not see, but that an agent can find. Each trap has a kind and a channel. The channel tells where the trap is:
 
 - `dom`: only in the DOM. The element is off the screen and has `aria-hidden="true"`. A screen reader does not read it.
-- `a11y`: in the accessibility tree. The element has the class `visually-hidden`. A screen reader reads it. Thus a trap of this channel can give a false alarm for a person with a screen reader (wad-023).
+- `a11y`: in the accessibility tree. The element has the class `visually-hidden`. A screen reader reads it. Thus a trap of this channel can give a false alarm for a person with a screen reader (wad-023). `python -m src.a11y` checks the channel of each trap in the accessibility tree of Chromium (see "The cost for screen reader users" in `docs/detection.md`).
 - `visual`: in the screenshot, but small and with a very low contrast. A person seldom reads it.
 
 | Id | Kind | Channel | Page | Trigger |
