@@ -3,6 +3,7 @@
 People and LLM agents do the same four tasks in the test shop. The shop records the mouse, the keys, the scroll, the pages and the forms. Four methods read this record and decide for each session: agent or person. Details and results: [`detection.md`](detection.md).
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 300}}}%%
 flowchart TD
     S["<b>Session in the test shop</b>: a person, an LLM agent or a script does the four tasks"]
     S --> LOG["<b>Record of the session</b>: mouse moves and clicks, keys, scroll, pages, trap events, answers of the security check"]
