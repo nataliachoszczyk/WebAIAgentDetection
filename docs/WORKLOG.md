@@ -332,8 +332,8 @@ State:
 
 Next steps, in this order:
 
-1. Replace the figure `fig_screen_reader_no_mouse.png`. The team rejected the figure with the joined orange dots. The code is `fig_mouse` and `caption_mouse` in `src/detection/screen_reader.py`. A proposal: one bar chart, with one pair of bars for each fitted method: false alarms of the 12 people with the mouse events and without them (k/12 on each bar). Another option: no figure, only the table in `report.md`.
-2. In `docs/detection.md` and `report.md`, call the people without the mouse events a "simulation", not a "control". Thus a reader does not take it for screen reader data.
+1. (Done, see the next section.) Replace the figure `fig_screen_reader_no_mouse.png`. The team rejected the figure with the joined orange dots. The code is `fig_mouse` and `caption_mouse` in `src/detection/screen_reader.py`. A proposal: one bar chart, with one pair of bars for each fitted method: false alarms of the 12 people with the mouse events and without them (k/12 on each bar). Another option: no figure, only the table in `report.md`.
+2. (Done, see the next section.) In `docs/detection.md` and `report.md`, call the people without the mouse events a "simulation", not a "control". Thus a reader does not take it for screen reader data.
 3. Install `cloudflared`: `winget install --id Cloudflare.cloudflared`. It is not on this laptop.
 4. Do 1 or 2 NVDA sessions for each team member. Follow "Sessions with a screen reader" in `docs/collection.md`: start the shop and the tunnel, then make the links with `new-session --label screen_reader`.
 5. After each session, fill one row of "Protocol of the sessions" in `docs/detection.md`.
@@ -346,3 +346,28 @@ Next steps, in this order:
 12. Run `pytest tests`. `test_copy_and_paste_with_the_keyboard[webkit]` fails on Windows also without wad-023.
 13. Commit, push, mark pull request #99 as ready and merge it into `85-comparison` with "Squash and merge".
 14. Open the pull request `85-comparison` -> `main`. It closes #40, #41, #42, #43 and #52.
+
+## 2026-11-30 (wad-023, figure of the simulation)
+
+- Did steps 1 and 2 of the last section:
+  - `fig_screen_reader_no_mouse.png` is now a bar chart. Each fitted method has two bars: the false alarms of the 12 people as recorded (gray) and without the mouse events (orange), with k/12 on each bar.
+  - The people without the mouse events are now a "simulation", not a "control": `mouse_simulation` and `SIMULATION_METHODS` in `src/detection/screen_reader.py`, the caption, `report.md`, `docs/detection.md` and the notebook.
+  - The caption now tells that the simulation is not screen reader data.
+- Ran `python -m src.detection data/shop` and the notebook again. Only `fig_screen_reader_no_mouse.png` and `report.md` changed in `results/detection/`. The numbers did not change.
+- `tests/test_detection.py` and `tests/test_a11y.py` pass.
+
+## 2026-12-01 (wad-023, NVDA sessions and the end of the task)
+
+- Changed the plan of the NVDA sessions. See "The NVDA sessions (2026-12-01)" in `docs/detection.md`:
+  - NVDA without practice was too hard to use with the ears only. The first try (`O8MJ1yqkUHod`) stopped, and it is in `EXCLUDED`.
+  - One team member did two sessions with NVDA and only the keyboard. She looked at the screen, as a user with low vision does.
+  - The plan with three people and two sessions for each person was dropped. Each new person needs long practice with NVDA.
+- Fixed the tunnel: `cloudflared` with `--url http://localhost:8000` sometimes connected to `[::1]:8000`, and the shop listens only on IPv4. A category page then showed no products, and the try `i9hnT4DbaB49` is in `EXCLUDED`. `docs/collection.md` and `docs/detection.md` now use `http://127.0.0.1:8000`.
+- Added `CUT_AFTER_END` to `src/traces.py`. In `6Dk-zUo0Azfk`, the person touched the mouse after the contact message. `split.load` removes the events after the contact message of this session. The raw log stays the same.
+- Results with 2 NVDA sessions (`python -m src.detection data/shop`):
+  - The behavioral detector flags 2/2 sessions (scores 0.95 and 0.93). Each click of NVDA has no pointer move and no hold time, as a click of an agent with the `direct` motion.
+  - The traps, the reverse CAPTCHA and the webdriver baseline flag 0/2. The keys and the rhythm features alone flag 0/2.
+  - All four predictions of "Predictions before the NVDA sessions" were correct.
+- Added "The traps that a screen reader user can reach" to `docs/detection.md`: 4 of 7 traps are open to a screen reader, the 3 `dom` traps are not.
+- Uploaded the data as version `wad-traces-2026-12-01-screen-reader.zip` of `jeronimoo/wad-traces`. It is the last version with the new lines of `sessions.jsonl` and 4 new event files.
+- Installed `cloudflared` on this laptop with `winget`.

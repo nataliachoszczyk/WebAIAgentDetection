@@ -10,7 +10,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from src.traces import read_jsonl, study_sessions
+from src.traces import CUT_AFTER_END, read_jsonl, study_sessions
 
 SALT = "wad-013"
 # The setup of our laptop: these events are the same in each agent run and differ for each person.
@@ -125,6 +125,9 @@ def load(data_dir="data/shop", labels=MAIN_LABELS):
     sessions = {}
     for code, part in zip(table.session, table.part):
         events = read_jsonl(Path(data_dir) / "events" / f"{code}.jsonl")
+        if code in CUT_AFTER_END:
+            end = max(e["ts"] for e in events if e["type"] == "contact")
+            events = [e for e in events if e["ts"] <= end]
         sessions[code] = Session(code, part, detector_view(events), fingerprint(events))
     labels = table[columns].reset_index(drop=True)
     return sessions, labels

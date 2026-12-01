@@ -36,7 +36,7 @@ TOUCHED = {"people": "People without\na screen reader", "screen reader": "People
            "agents": "LLM agents"}
 NONE_YET = "No screen reader session is in the data yet."
 MOUSE_EVENTS = {"pointer_move", "pointer_down", "pointer_up", "wheel"}
-CONTROL_METHODS = ["behavior", "behavior: mouse", "behavior: keys", "behavior: rhythm", "behavior: scroll", "captcha"]
+SIMULATION_METHODS = ["behavior", "behavior: mouse", "behavior: keys", "behavior: rhythm", "behavior: scroll", "captcha"]
 
 
 def load(data_dir):
@@ -296,12 +296,12 @@ def without_mouse(session):
                          [e for e in session.events if e["type"] not in MOUSE_EVENTS], session.fingerprint)
 
 
-def mouse_control(detectors_, sessions, labels):
+def mouse_simulation(detectors_, sessions, labels):
     """Each person scored twice by a fit without this person: the recorded session and the session without the mouse."""
     known = labels[labels.label.isin(["human", "agent"])]
     rows = []
     for det in detectors_:
-        if det.name not in CONTROL_METHODS:
+        if det.name not in SIMULATION_METHODS:
             continue
         for code in known.session[known.label == "human"]:
             rest = known[known.session != code]
@@ -312,49 +312,44 @@ def mouse_control(detectors_, sessions, labels):
     return pd.DataFrame(rows)
 
 
-def fig_mouse(control, path):
-    """For each fitted method: the score of each person with and without the mouse events, joined by a line."""
-    methods = [m for m in CONTROL_METHODS if m in set(control.method)]
-    fig, ax = plt.subplots(figsize=(7.4, 0.5 * len(methods) + 1.2))
-    color = KINDS["people"][1]
-    rng = np.random.default_rng(0)
+def fig_mouse(simulation, path):
+    """For each fitted method: the false alarms of the people with and without the mouse events, as a pair of bars."""
+    methods = [m for m in SIMULATION_METHODS if m in set(simulation.method)]
+    fig, ax = plt.subplots(figsize=(7.4, 0.55 * len(methods) + 1.2))
+    # Gray is the recorded reference. The color of the people marks the changed sessions.
+    bars = {"flag_recorded": ("Sessions as recorded", "#a3a3a3", -0.2),
+            "flag_without_mouse": ("The same sessions without mouse events", WHO["people"][1], 0.2)}
     for i, method in enumerate(methods):
-        g = control[control.method == method]
-        y = i + rng.uniform(-0.16, 0.16, len(g))
-        for a, b, yy in zip(g.recorded, g.without_mouse, y):
-            ax.plot([a, b], [yy, yy], color="#c7c7c7", linewidth=0.8, zorder=1)
-        # The ring is larger than the dot, so that a score that does not change shows both marks.
-        ax.scatter(g.without_mouse, y, s=46, facecolor="white", edgecolor=color, linewidth=1.4, zorder=3)
-        ax.scatter(g.recorded, y, s=16, color=color, edgecolor="white", linewidth=0.6, zorder=4)
-        ax.annotate(f"{int(g.flag_without_mouse.sum())}/{len(g)} flagged", (1.03, i), va="center", fontsize=7.5,
-                    color=INK, annotation_clip=False)
-    ax.axvline(0.5, color=MUTED, linestyle="--", linewidth=1)
+        g = simulation[simulation.method == method]
+        for col, (_, color, dy) in bars.items():
+            k, n = int(g[col].sum()), len(g)
+            ax.barh(i + dy, 100 * k / n, height=0.36, color=color, edgecolor="white", linewidth=1)
+            ax.annotate(f"{k}/{n}", (100 * k / n, i + dy), xytext=(4, 0), textcoords="offset points", va="center",
+                        fontsize=7.5, color=INK)
     ax.set_yticks(range(len(methods)), [NAMES[m] for m in methods], fontsize=8.5)
     ax.invert_yaxis()
-    ax.set_xlim(-0.02, 1.02)
-    ax.set_xlabel("Probability of an agent (agent at 0.5 or more), each person fitted out", fontsize=8.5)
+    ax.set_xlim(0, 110)
+    ax.set_xticks(range(0, 101, 20))
+    ax.set_xlabel("People flagged as an agent (false alarms, %), each person fitted out", fontsize=8.5)
     _style(ax)
-    handles = [plt.Line2D([], [], marker="o", linestyle="", color=color, markeredgecolor="white", markersize=7),
-               plt.Line2D([], [], marker="o", linestyle="", markerfacecolor="white", markeredgecolor=color,
-                          markeredgewidth=1.4, markersize=7)]
-    ax.legend(handles, ["Session of a person as recorded", "The same session without mouse events"],
-              loc="lower center", bbox_to_anchor=(0.45, 1.0), ncol=2, frameon=False, fontsize=8)
+    handles = [plt.Rectangle((0, 0), 1, 1, color=color) for _, color, _ in bars.values()]
+    ax.legend(handles, [name for name, _, _ in bars.values()], loc="lower center", bbox_to_anchor=(0.45, 1.0), ncol=2,
+              frameon=False, fontsize=8)
     fig.tight_layout()
     fig.savefig(path, dpi=200, bbox_inches="tight")
     plt.close(fig)
 
 
-def caption_mouse(control):
+def caption_mouse(simulation):
     def flagged(method, col):
-        g = control[control.method == method]
+        g = simulation[simulation.method == method]
         return int(g[col].sum()), len(g)
 
     parts = [f"{NAMES[m]} {flagged(m, 'flag_recorded')[0]} -> {flagged(m, 'flag_without_mouse')[0]}"
-             for m in CONTROL_METHODS if m in set(control.method)]
+             for m in SIMULATION_METHODS if m in set(simulation.method)]
     k, n = flagged("behavior", "flag_without_mouse")
-    text = ("A control without a screen reader: the sessions of the people without the events of the mouse, as of a"
-            f" user who uses only the keyboard. False alarms of {n} people, recorded -> without the mouse: "
-            + ", ".join(parts) + ".")
+    text = ("A simulation of a keyboard user, not screen reader data: the sessions of the people without the events"
+            f" of the mouse. False alarms of {n} people, recorded -> without the mouse: " + ", ".join(parts) + ".")
     if k >= n / 2:
         text += (" Thus the behavioral detector takes the missing mouse for a sign of an agent, and a keyboard user"
                  " gets a false alarm.")
@@ -368,17 +363,17 @@ def write(out, data_dir, a11y_dir, detectors_, sessions, labels, pred, layers):
     rates = rate_table(sp)
     traps = trap_table(sp, sessions, sr_sessions, read_exposure(a11y_dir))
     own = session_table(sp, checks)
-    control = mouse_control(detectors_, sessions, labels)
+    simulation = mouse_simulation(detectors_, sessions, labels)
     rates.to_csv(out / "screen_reader_rates.csv", index=False)
     traps.to_csv(out / "screen_reader_traps.csv", index=False)
     own.to_csv(out / "screen_reader_sessions.csv", index=False)
-    control.round(3).to_csv(out / "screen_reader_no_mouse.csv", index=False)
+    simulation.round(3).to_csv(out / "screen_reader_no_mouse.csv", index=False)
 
     figures = {
         "fig_screen_reader.png": (lambda p: fig_rates(rates, p), caption_rates(rates)),
         "fig_screen_reader_traps.png": (lambda p: fig_traps(traps, p), caption_traps(traps)),
         "fig_screen_reader_scores.png": (lambda p: fig_scores(sp, p), caption_scores(sp)),
-        "fig_screen_reader_no_mouse.png": (lambda p: fig_mouse(control, p), caption_mouse(control)),
+        "fig_screen_reader_no_mouse.png": (lambda p: fig_mouse(simulation, p), caption_mouse(simulation)),
     }
     for name, (draw, _) in figures.items():
         draw(out / name)
@@ -398,12 +393,12 @@ def write(out, data_dir, a11y_dir, detectors_, sessions, labels, pred, layers):
              markdown(shown.rename_axis("Method").reset_index()), ""]
     for name, (_, caption) in figures.items():
         lines += [f"![{name}]({name})", "", f"**{name}.** {caption}", ""]
-    shares = control.groupby("method").agg(
+    shares = simulation.groupby("method").agg(
         people=("session", "size"), recorded=("flag_recorded", "sum"), without_mouse=("flag_without_mouse", "sum"),
         median_recorded=("recorded", "median"), median_without_mouse=("without_mouse", "median"))
-    shares = shares.reindex([m for m in CONTROL_METHODS if m in shares.index]).reset_index()
+    shares = shares.reindex([m for m in SIMULATION_METHODS if m in shares.index]).reset_index()
     shares["method"] = shares.method.map(NAMES)
-    lines += ["### Control: the people without the mouse events", "",
+    lines += ["### Simulation: the people without the mouse events", "",
               "False alarms and median scores of each fitted method, for the recorded sessions of the people and for the"
               " same sessions without `pointer_move`, `pointer_down`, `pointer_up` and `wheel` events.", "",
               markdown(shares), ""]

@@ -37,6 +37,10 @@ EXCLUDED.update({code: "the model API failed during the run (429 of the provider
     "53O0TMfc3SqS", "T6--bvqH-l30", "a3tBDNSNwBNI")})
 EXCLUDED.update({code: "the bot did not find an element: the page came late through the tunnel (wait of 5 s)" for code in (
     "ghMBQcjwxaJr", "jUokNnuQ-jXl")})
+EXCLUDED["O8MJ1yqkUHod"] = "the person stopped the session: the screen reader was too hard to use without practice"
+EXCLUDED["i9hnT4DbaB49"] = "the person stopped the session: the category page showed no products"
+# The detectors do not read the events after the contact message of these sessions. The raw log stays the same.
+CUT_AFTER_END = {"6Dk-zUo0Azfk": "the person touched the mouse after the end, before the close of the window"}
 # The versions of the agent (AGENT_VERSION in src/agent/agent.py) in the study. Older versions were tests.
 STUDY_AGENT_VERSIONS = {"2"}
 # The labels of the study: people, the LLM agent, the scripted bot of wad-018 as a control,

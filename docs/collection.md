@@ -43,7 +43,7 @@ Do not use `docker compose down -v` before step 1. The option `-v` deletes the l
 
 ## Sessions with a screen reader (wad-023)
 
-This procedure records sessions of team members who do the four tasks with the screen reader NVDA. The sessions measure the false alarms of the detectors for screen reader users. Each team member does 1 or 2 sessions. The analysis is in "The cost for screen reader users" in `docs/detection.md`.
+This procedure records sessions of team members who do the four tasks with the screen reader NVDA. The sessions of 2026-12-01 used a simpler form of it: see "The NVDA sessions (2026-12-01)" in `docs/detection.md`. The sessions measure the false alarms of the detectors for screen reader users. Each team member does 1 or 2 sessions. The analysis is in "The cost for screen reader users" in `docs/detection.md`.
 
 ### Prepare NVDA (one time)
 
@@ -79,7 +79,7 @@ The main keys of NVDA in Chrome:
 Start the shop as for the people (sections 1 and 2 above), or without Docker:
 
 1. Start the shop: `.venv/Scripts/python -m src.shop serve --port 8000 --data-dir data/shop`
-2. Start the tunnel: `cloudflared tunnel --no-autoupdate --protocol http2 --url http://localhost:8000`. If `cloudflared` is not installed, install it first: `winget install --id Cloudflare.cloudflared`.
+2. Start the tunnel: `cloudflared tunnel --no-autoupdate --protocol http2 --url http://127.0.0.1:8000`. If `cloudflared` is not installed, install it first: `winget install --id Cloudflare.cloudflared`. Use `127.0.0.1`, not `localhost`: `cloudflared` can connect to `[::1]`, but the shop listens only on IPv4.
 3. Make one link for each session:
 
    ```bash
