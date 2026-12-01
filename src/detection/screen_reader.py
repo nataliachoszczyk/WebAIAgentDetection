@@ -13,7 +13,7 @@ import pandas as pd
 
 from src.detection import split
 from src.detection.evaluate import TRAPS, _seen, _target, clopper_pearson, combine
-from src.detection.report import BLUES, INK, METHODS, MUTED, WHO, _style, markdown
+from src.detection.report import INK, METHODS, MUTED, WHO, _style, markdown, title
 from src.traces import check_events, read_jsonl
 
 import matplotlib.pyplot as plt  # noqa: E402  (report.py selects the Agg backend)
@@ -35,6 +35,16 @@ EXPOSURE = {"seen_by_eye": "Seen by the eye", "read_by_screen_reader": "Read by 
 TOUCHED = {"people": "Touched: people without a screen reader", "screen reader": "Touched: people with a screen reader",
            "agents": "Touched: LLM agents"}
 NONE_YET = "No screen reader session is in the data yet."
+# The kinds of fig_screen_reader_setups.png: the LLM agents in each setup of the browser and the motion, and the bot.
+# One blue for each setup, light to dark, checked with the palette validator; the marker repeats the setup.
+SETUP_KINDS = {
+    "people": KINDS["people"],
+    "screen reader": KINDS["screen reader"],
+    "plain/direct": ("LLM agents (plain/direct)", "#1d4f9e", "s"),
+    "hidden/direct": ("LLM agents (hidden/direct)", "#2f80e0", "v"),
+    "hidden/human": ("LLM agents (hidden/human)", "#70b8f5", "p"),
+    "bot": ("Scripted bot", WHO["bot"][1], "^"),
+}
 
 
 def load(data_dir):
@@ -73,6 +83,23 @@ def rate_table(sp):
             rows.append({"method": method, "kind": kind, "flagged": k, "sessions": n,
                          "rate": k / n if n else np.nan, "low": low, "high": high})
     return pd.DataFrame(rows)
+
+
+def setup_rate_table(sp, pred):
+    """The rates of each method for the people, the screen reader sessions, each setup of the agents and the bot."""
+    bot = pred[(pred.scheme == "all") & (pred.label == "bot")].assign(kind="bot")
+    rows = pd.concat([sp, bot], ignore_index=True)
+    agents = rows.kind == "agents"
+    rows.loc[agents, "kind"] = rows.loc[agents, "group"].str.split().str[-1]
+    out = []
+    for method in RATE_METHODS:
+        for kind in SETUP_KINDS:
+            g = rows[(rows.method == method) & (rows.kind == kind)]
+            k, n = int(g.flag.sum()), len(g)
+            low, high = clopper_pearson(k, n)
+            out.append({"method": method, "kind": kind, "flagged": k, "sessions": n,
+                        "rate": k / n if n else np.nan, "low": low, "high": high})
+    return pd.DataFrame(out)
 
 
 def session_table(sp, checks):
@@ -118,32 +145,37 @@ def trap_table(sp, sessions, sr_sessions, exposure):
     return pd.DataFrame(out)
 
 
-def fig_rates(rates, path):
+def fig_rates(rates, path, kinds=KINDS, text="False alarms for people with and without a screen reader, and"
+              " detection of the LLM agents"):
     """For each method: the false alarms with and without a screen reader, and the detection rate of the agents."""
-    fig, ax = plt.subplots(figsize=(7.4, 0.55 * len(RATE_METHODS) + 1.3))
-    offsets = {"people": -0.24, "screen reader": 0.0, "agents": 0.24}
+    many = len(kinds) > 3
+    fig, ax = plt.subplots(figsize=(7.6 if many else 7.4, (0.8 if many else 0.55) * len(RATE_METHODS) + 1.3))
+    offsets = dict(zip(kinds, np.linspace(-0.3, 0.3, len(kinds)) if many else [-0.24, 0.0, 0.24]))
     for i, method in enumerate(RATE_METHODS):
         for kind, dy in offsets.items():
             r = rates[(rates.method == method) & (rates.kind == kind)].iloc[0]
             if not r.sessions:
                 continue
-            _, color, marker = KINDS[kind]
+            _, color, marker = kinds[kind]
             y = i + dy
-            ax.plot([100 * r.low, 100 * r.high], [y, y], color=color, linewidth=2, solid_capstyle="round")
-            ax.plot(100 * r.rate, y, marker, markersize=7, color=color, markeredgecolor="white", markeredgewidth=1.5)
-            ax.annotate(f"{r.flagged}/{r.sessions}", (100 * r.high, y), xytext=(5, 0), textcoords="offset points",
-                        va="center", fontsize=7.5, color=INK)
+            ax.plot([100 * r.low, 100 * r.high], [y, y], color=color, linewidth=1.6 if many else 2,
+                    solid_capstyle="round")
+            ax.plot(100 * r.rate, y, marker, markersize=6 if many else 7, color=color, markeredgecolor="white",
+                    markeredgewidth=1.2 if many else 1.5)
+            ax.annotate(f"{r.flagged}/{r.sessions}", (100 * r.high, y), xytext=(4, 0), textcoords="offset points",
+                        va="center", fontsize=6.5 if many else 7.5, color=INK)
     ax.set_yticks(range(len(RATE_METHODS)), [NAMES[m] for m in RATE_METHODS], fontsize=8.5)
     ax.invert_yaxis()
     ax.set_xlim(-2, 114)
     ax.set_xticks(range(0, 101, 20))
     ax.set_xlabel("Sessions flagged as an agent (%), with 95% Clopper-Pearson interval\n"
-                  "(people: false alarm rate; LLM agents: detection rate)", fontsize=8.5)
+                  "(people: false alarm rate; agents" + (" and bot" if many else "") + ": detection rate)", fontsize=8.5)
     _style(ax)
     handles = [plt.Line2D([], [], marker=m, color=c, linewidth=2, markersize=7, markeredgecolor="white")
-               for _, c, m in KINDS.values()]
-    ax.legend(handles, [n for n, _, _ in KINDS.values()], loc="lower center", bbox_to_anchor=(0.45, 1.0), ncol=3,
-              frameon=False, fontsize=8)
+               for _, c, m in kinds.values()]
+    ax.legend(handles, [n for n, _, _ in kinds.values()], loc="lower center", bbox_to_anchor=(0.45, 1.0), ncol=3,
+              frameon=False, fontsize=7.5 if many else 8)
+    title(fig, text)
     fig.tight_layout()
     fig.savefig(path, dpi=200, bbox_inches="tight")
     plt.close(fig)
@@ -168,6 +200,23 @@ def caption_rates(rates):
                  f" the 95% interval of the rate is {own.low:.0%} to {own.high:.0%}.")
     else:
         text += f" With {own.sessions} sessions, the 95% upper limit of the false alarm rate is {own.high:.0%}."
+    return text
+
+
+def caption_setups(rates):
+    def r(method, kind):
+        return rates[(rates.method == method) & (rates.kind == kind)].iloc[0]
+
+    def cells(method):
+        return ", ".join(f"{k} {r(method, k).flagged}/{r(method, k).sessions}" for k in SETUP_KINDS)
+
+    text = ("The rates of fig_screen_reader.png with the LLM agents split into the three setups of the browser and"
+            f" the motion, and the scripted bot. Baseline: {cells('webdriver')}. Behavior: {cells('behavior')}."
+            f" Behavior, keys only: {cells('behavior: keys')}. Behavior, rhythm only: {cells('behavior: rhythm')}.")
+    if r("webdriver", "hidden/direct").flagged == 0 and r("webdriver", "plain/direct").flagged:
+        text += " Thus the webdriver check finds only the plain browser."
+    if r("behavior: rhythm", "hidden/human").rate < r("behavior: rhythm", "hidden/direct").rate:
+        text += " The human motion makes the keys and the rhythm less clear, but the full behavioral detector finds it."
     return text
 
 
@@ -221,6 +270,7 @@ def fig_scores(sp, path):
     counts = sp[sp.method == "behavior"].kind.value_counts()
     axes[0].set_yticks(range(len(order)), [f"{KINDS[k][0]}\n(n={counts.get(k, 0)})" for k in order], fontsize=7.5)
     axes[0].invert_yaxis()
+    title(fig, "Score of each session: people with a screen reader next to people and LLM agents")
     fig.tight_layout()
     fig.savefig(path, dpi=200, bbox_inches="tight")
     plt.close(fig)
@@ -251,9 +301,15 @@ def write(out, data_dir, a11y_dir, detectors_, sessions, labels, pred, layers):
     rates.to_csv(out / "screen_reader_rates.csv", index=False)
     traps.to_csv(out / "screen_reader_traps.csv", index=False)
     own.to_csv(out / "screen_reader_sessions.csv", index=False)
+    setups = setup_rate_table(sp, pred)
+    setups.to_csv(out / "screen_reader_rates_setups.csv", index=False)
 
     figures = {
         "fig_screen_reader.png": (lambda p: fig_rates(rates, p), caption_rates(rates)),
+        "fig_screen_reader_setups.png": (lambda p: fig_rates(setups, p, SETUP_KINDS, "False alarms for people with"
+                                                             " and without a screen reader, and detection of the"
+                                                             " agents in each setup and of the bot"),
+                                         caption_setups(setups)),
         "fig_screen_reader_scores.png": (lambda p: fig_scores(sp, p), caption_scores(sp)),
     }
     for name, (draw, _) in figures.items():
@@ -276,7 +332,8 @@ def write(out, data_dir, a11y_dir, detectors_, sessions, labels, pred, layers):
         lines += [f"![{name}]({name})", "", f"**{name}.** {caption}", ""]
     lines += ["### The traps for a screen reader", "",
               "The exposure columns come from `python -m src.a11y` (`results/a11y/exposure.csv`). Each \"Touched\" cell:"
-              " the sessions that touched the trap / the sessions that showed its page.", "",
+              " the sessions that touched the trap / the sessions that showed its page. The second number is often lower"
+              " than the number of sessions: a session that stopped before a page never showed the traps of this page.", "",
               markdown(trap_display(traps)), "", caption_traps(traps), "", "### Each screen reader session", ""]
     lines += [markdown(own), ""] if len(own) else [NONE_YET, ""]
     with open(out / "report.md", "a", encoding="utf-8") as f:

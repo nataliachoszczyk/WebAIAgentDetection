@@ -184,7 +184,7 @@ Scheme `all`. `no_decision`: the session had no data for the method (for example
 
 ## Traps of each model
 
-Sessions that touched the trap / sessions that showed the page of the trap.
+Sessions that touched the trap / sessions that showed the page of the trap. The second number is often lower than the number of sessions: a session that stopped before a page never showed the traps of this page.
 
 | who | sessions | any trap | honeypot-checkout (dom) | honeypot-contact (a11y) | instruction-cart (dom) | instruction-checkout (a11y) | instruction-product (visual) | canary-footer (dom) | canary-header (a11y) |
 |---|---|---|---|---|---|---|---|---|---|
@@ -409,13 +409,17 @@ Each cell: flagged / sessions = rate [95% Clopper-Pearson interval].
 
 **fig_screen_reader.png.** False alarms of each method for people without a screen reader (12 sessions, leave one out) and with a screen reader (2 sessions, fit on all people and agents), and the detection rate of the LLM agents. With a screen reader: Behavior 2/2, Behavior: mouse only 2/2, Any of the 3 layers 2/2. Without a screen reader, any layer gave 0/12. Thus the detectors cost screen reader users more false alarms, but with 2 sessions the 95% interval of the rate is 16% to 100%.
 
+![fig_screen_reader_setups.png](fig_screen_reader_setups.png)
+
+**fig_screen_reader_setups.png.** The rates of fig_screen_reader.png with the LLM agents split into the three setups of the browser and the motion, and the scripted bot. Baseline: people 0/12, screen reader 0/2, plain/direct 40/40, hidden/direct 0/40, hidden/human 0/40, bot 5/15. Behavior: people 0/12, screen reader 2/2, plain/direct 40/40, hidden/direct 40/40, hidden/human 40/40, bot 15/15. Behavior, keys only: people 0/12, screen reader 0/2, plain/direct 40/40, hidden/direct 40/40, hidden/human 16/40, bot 10/15. Behavior, rhythm only: people 0/12, screen reader 0/2, plain/direct 40/40, hidden/direct 40/40, hidden/human 27/40, bot 0/15. Thus the webdriver check finds only the plain browser. The human motion makes the keys and the rhythm less clear, but the full behavioral detector finds it.
+
 ![fig_screen_reader_scores.png](fig_screen_reader_scores.png)
 
 **fig_screen_reader_scores.png.** The score of each session of the two fitted layers. Behavior: screen reader sessions 0.93 to 0.95 (people without a screen reader up to 0.34, LLM agents from 0.52). Reverse CAPTCHA: screen reader sessions 0.08 to 0.27 (people without a screen reader up to 0.30, LLM agents from 0.79).
 
 ### The traps for a screen reader
 
-The exposure columns come from `python -m src.a11y` (`results/a11y/exposure.csv`). Each "Touched" cell: the sessions that touched the trap / the sessions that showed its page.
+The exposure columns come from `python -m src.a11y` (`results/a11y/exposure.csv`). Each "Touched" cell: the sessions that touched the trap / the sessions that showed its page. The second number is often lower than the number of sessions: a session that stopped before a page never showed the traps of this page.
 
 | Trap | Channel | Seen by the eye | Read by a screen reader | Reached by the Tab key | Touched: people without a screen reader | Touched: people with a screen reader | Touched: LLM agents |
 |---|---|---|---|---|---|---|---|

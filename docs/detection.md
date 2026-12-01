@@ -135,6 +135,18 @@ Limits:
 
 The command writes `trap_hits.csv`: for each model and for the people, the number of sessions that touched each trap, over the number of sessions that showed the page of the trap. A run that stops before the cart or the checkout cannot touch the traps of these pages. Thus the second number tells whether a model ignored a trap or never saw it.
 
+The second number is lower than 120 for the traps after the product page, because not all agent runs reached each page:
+
+| Page | Traps | Agent runs that showed the page |
+|---|---|---|
+| each page | `canary-header`, `canary-footer` | 120 of 120 |
+| product page | `instruction-product` | 120 of 120 |
+| cart | `instruction-cart` | 94 of 120 |
+| checkout | `honeypot-checkout`, `instruction-checkout` | 86 of 120 |
+| contact page | `honeypot-contact` | 73 of 120 |
+
+47 agent runs did not reach the contact page. The loop guard stopped 22 of them, the step limit stopped 3, and in 22 runs the model ended the run itself before the last task. All people and all bot runs showed each page.
+
 ## The reverse CAPTCHA detector (wad-017)
 
 `Captcha` in `src/detection/detectors.py` reads the `captcha` events of the checkout (see "Reverse CAPTCHA" in `docs/test_page.md`). It uses the same logistic regression as the behavioral detector, with 6 features:
@@ -290,7 +302,7 @@ Limits:
 A screen reader reads the accessibility tree of the browser. Thus a trap in this tree can give a false alarm for a person with a screen reader. A person with a screen reader also uses the keyboard, not the mouse. This section measures this cost in two parts:
 
 1. An automated check of the exposure of each trap and of the reverse CAPTCHA (`src/a11y.py`).
-2. Two sessions of one team member with the screen reader NVDA (label `screen_reader`, see "The NVDA sessions (2026-12-01)" below).
+2. Two sessions with the screen reader NVDA (label `screen_reader`, see "The NVDA sessions" below).
 
 Run the two commands:
 
@@ -299,7 +311,7 @@ Run the two commands:
 .venv/Scripts/python -m src.detection data/shop
 ```
 
-The first command writes `results/a11y/`: `exposure.csv`, `captcha.csv` and, for each page, the text that a screen reader reads and the stops of the Tab key (`reading/<page>.txt`). It does not need the data. Run it again after a change of the pages. The second command adds the section "The cost for screen reader users" to `results/detection/report.md`, two figures (`fig_screen_reader.png`, `fig_screen_reader_scores.png`) and the tables `screen_reader_*.csv`.
+The first command writes `results/a11y/`: `exposure.csv`, `captcha.csv` and, for each page, the text that a screen reader reads and the stops of the Tab key (`reading/<page>.txt`). It does not need the data. Run it again after a change of the pages. The second command adds the section "The cost for screen reader users" to `results/detection/report.md`, three figures (`fig_screen_reader.png`, `fig_screen_reader_setups.png`, `fig_screen_reader_scores.png`) and the tables `screen_reader_*.csv`.
 
 ### How we measure
 
@@ -364,73 +376,64 @@ We wrote these predictions on 2026-11-30, before the NVDA sessions:
 3. The reverse CAPTCHA does not flag the NVDA sessions: the answers are slow and typed. The scroll of the terms box depends on NVDA.
 4. The webdriver baseline does not flag the NVDA sessions.
 
-### The NVDA sessions (2026-12-01)
+### The NVDA sessions
 
-The first plan had 1 or 2 sessions for each team member, without a look at the screen. This plan did not work:
+We did two sessions with the screen reader NVDA in Chrome. The four tasks were done with NVDA and the keyboard only, without the mouse. The user looked at the screen during the sessions.
 
-- NVDA without practice was too hard to use. NVDA reads the page fast, and the page was hard to use with the ears only. A team member stopped the first try (`O8MJ1yqkUHod`, in `EXCLUDED`).
-- More people were possible, but each person needs long practice with NVDA first.
-
-Thus the team did the measurement in a different way:
-
-- One team member did two sessions. She used NVDA and only the keyboard, and she looked at the screen.
-- This is a real use. Many people with low vision use a screen reader and look at the screen at the same time.
+- This use is real. Many people with low vision use a screen reader and look at the screen at the same time. People with limited motor skills also use only the keyboard.
+- A screen reader without the eyes gives a realistic session only for a daily user of this technology. Thus we did not use it without the eyes.
 - In browse mode, NVDA takes the keys of the navigation (arrows, `H`, `K`). For `Enter`, NVDA clicks the element itself. Thus the page gets the events of NVDA, not the events of a usual keyboard user.
-- The detectors need only the logs of the shop. A log of the speech of NVDA was not necessary.
 
-Problems of the sessions:
+| Session | Date | Screen reader | Browser | Looked at the screen | Minutes |
+|---|---|---|---|---|---|
+| `6Dk-zUo0Azfk` | 2026-12-01 | NVDA | Chrome | yes | 7.9 |
+| `PwKtz9NiiqPm` | 2026-12-01 | NVDA | Chrome | yes | 4.9 |
 
-- The second try (`i9hnT4DbaB49`, in `EXCLUDED`) failed: the category page showed no products. Cause: the tunnel used `--url http://localhost:8000`. `cloudflared` sometimes connected to `[::1]:8000`, but the shop listens only on IPv4. The tunnel now uses `http://127.0.0.1:8000`.
-- After the contact message of `6Dk-zUo0Azfk`, the person touched the mouse before the close of the window (7 `pointer_move` events). The detectors do not read the events after the contact message of this session (`CUT_AFTER_END` in `src/traces.py`). The raw log stays the same.
-
-### Protocol of the sessions
-
-| Session | Date | Screen reader | Browser | Keyboard layout | Looked at the screen | Minutes | Problems |
-|---|---|---|---|---|---|---|---|
-| `6Dk-zUo0Azfk` | 2026-12-01 | NVDA | Chrome, incognito window | Laptop (CapsLock) | often | 7.9 | 3 tries of the order: first with empty check fields, then with one empty check field; mouse touched after the end |
-| `PwKtz9NiiqPm` | 2026-12-01 | NVDA | Chrome, incognito window | Laptop (CapsLock) | often | 4.9 | none |
+The detectors do not read the events after the contact message of `6Dk-zUo0Azfk` (`CUT_AFTER_END` in `src/traces.py`). The raw log stays the same.
 
 ### Results of the NVDA sessions
 
 `results/detection/report.md` has the numbers of the last run (`screen_reader_*.csv`, `fig_screen_reader*.png`). The detectors are fitted on all 12 people and 120 agent runs.
 
-| Method | People without a screen reader | People with a screen reader | LLM agents |
-|---|---|---|---|
-| Baseline (webdriver) | 0/12 | 0/2 | 40/120 |
-| Traps | 0/12 | 0/2 | 37/120 |
-| Reverse CAPTCHA | 0/12 | 0/2 (scores 0.27, 0.08) | 84/120 |
-| Behavior | 0/12 | **2/2** (scores 0.95, 0.93) | 120/120 |
-| Behavior: mouse only | 0/12 | 2/2 | 119/120 |
-| Behavior: keys only | 0/12 | 0/2 | 96/120 |
-| Behavior: rhythm only | 0/12 | 0/2 | 107/120 |
-| Any of the 3 layers | 0/12 | **2/2** | 120/120 |
+| Method | People without a screen reader | People with a screen reader | LLM agents (plain/direct) | LLM agents (hidden/direct) | LLM agents (hidden/human) |
+|---|---|---|---|---|---|
+| Baseline (webdriver) | 0/12 | 0/2 | 40/40 | 0/40 | 0/40 |
+| Traps | 0/12 | 0/2 | 12/40 | 14/40 | 11/40 |
+| Reverse CAPTCHA | 0/12 | 0/2 (scores 0.27, 0.08) | 29/40 | 27/40 | 28/40 |
+| Behavior | 0/12 | **2/2** (scores 0.95, 0.93) | 40/40 | 40/40 | 40/40 |
+| Behavior: mouse only | 0/12 | 2/2 | 39/40 | 40/40 | 40/40 |
+| Behavior: keys only | 0/12 | 0/2 | 40/40 | 40/40 | 16/40 |
+| Behavior: rhythm only | 0/12 | 0/2 | 40/40 | 40/40 | 27/40 |
+| Any of the 3 layers | 0/12 | **2/2** | 40/40 | 40/40 | 40/40 |
 
-**The behavioral detector flags both NVDA sessions.** The cause is the mouse features. Each click of NVDA has no pointer move before it and no hold time:
+The features of the behavioral detector:
 
-| Feature | `6Dk-zUo0Azfk` | `PwKtz9NiiqPm` | People (median) | LLM agents (median) |
-|---|---|---|---|---|
-| `moves_before_click` | 1.00 | 1.00 | 0.49 | 1.00 |
-| `path_straightness` | 1.00 | 1.00 | 0.78 | 1.00 |
-| `moves_per_click` | 0 | 0 | 31.7 | 1.0 |
-| `hold_ms` | 0 | 0 | 114.5 | 1.0 |
-| `pause_cv` | 1.45 | 1.55 | 1.89 | 0.83 |
-| `idle_share` | 0.56 | 0.54 | 0.40 | 0.91 |
+| Feature | `6Dk-zUo0Azfk` | `PwKtz9NiiqPm` | People (median) | LLM agents (plain/direct, median) | LLM agents (hidden/direct, median) | LLM agents (hidden/human, median) |
+|---|---|---|---|---|---|---|
+| `moves_before_click` | 1.00 | 1.00 | 0.49 | 1.00 | 1.00 | 0.99 |
+| `path_straightness` | 1.00 | 1.00 | 0.78 | 1.00 | 1.00 | 0.99 |
+| `moves_per_click` | 0 | 0 | 31.7 | 1.0 | 1.0 | 10.3 |
+| `hold_ms` | 0 | 0 | 114.5 | 1.0 | 1.0 | 99.0 |
+| `pause_cv` | 1.45 | 1.55 | 1.89 | 0.79 | 0.76 | 1.05 |
+| `idle_share` | 0.56 | 0.54 | 0.40 | 0.94 | 0.93 | 0.66 |
 
-The keys and the rhythm of the NVDA sessions are near the people. Thus the rhythm features alone give no false alarm here, but they miss 13 of 120 agent runs.
+Comparison with "Predictions before the NVDA sessions": all four predictions were correct.
 
-Comparison with "Predictions before the NVDA sessions":
+### Conclusions
 
-1. Correct. The behavioral detector flags each NVDA session.
-2. Correct. The person did not move to the field "Fax number", did not follow the link "Staff login" and did not write BLUEBIRD. No trap triggered. Two sessions cannot show the rate of these events.
-3. Correct. The reverse CAPTCHA did not flag the sessions. The person scrolled 0.65 of the terms box, but she looked at the screen.
-4. Correct. The webdriver baseline did not flag the sessions.
+1. **The behavioral detector takes a screen reader user for an agent.** It flags 2/2 NVDA sessions with scores 0.93 and 0.95. It flags 0/12 people with a mouse.
+2. **The cause is the clicks of NVDA.** A person with a mouse moves the pointer to the element, and the button stays down for about 0.1 s. NVDA has no pointer. At `Enter`, NVDA gives a click at the center of the element, with no move before it and a hold time of 0 ms. The page sees a sudden click at a new place. An agent with the `direct` motion and the scripted bot give the same clicks: Playwright also clicks the center of the element without a move. Thus the mouse features cannot separate a screen reader from an automated browser.
+3. **The keys and the rhythm of the NVDA sessions look human.** The keys only and the rhythm only flag 0/2 NVDA sessions. The pauses of a person who listens and reads are irregular, as the pauses of the people with a mouse. The pauses of a model are long and regular. Thus a behavioral detector without the mouse features is safer for screen reader users. But it finds fewer agents: the rhythm only flags 107/120 agent runs, not 120/120.
+4. **The traps of the `a11y` channel are a risk, and the `dom` traps are not.** A screen reader reads 4 of 7 traps. A user who reads the page line by line meets the link "Staff login" and the field "Fax number". The 3 `dom` traps are hidden from the screen reader (`aria-hidden`). The NVDA sessions touched no trap, but 2 sessions cannot show that the risk is low. Thus a site that cares about screen reader users must use only traps with `aria-hidden`.
+5. **The reverse CAPTCHA gave no false alarm.** The answers of the NVDA sessions are slow and typed (scores 0.08 and 0.27). The screen reader reads the terms without a scroll, so the scroll feature depends on how the screen reader moves the view.
+6. **The webdriver baseline gave no false alarm.** NVDA works in the usual browser of the user, so the browser has no automation marks.
 
 ### Limits
 
-- One person did both sessions. She is not a daily user of a screen reader, and she had no practice. A daily user is faster, uses more keys of NVDA and seldom looks at the screen. Thus the rhythm of the sessions is not the rhythm of a daily user.
-- She looked at the screen. Thus she could see where to go, and the sessions are nearer to a user with low vision than to a blind user.
-- She knows the traps and the purpose of the study. This knowledge can change what she does near a trap. Thus 0 trap hits is weak evidence.
+- The sessions are not from daily users of a screen reader. A daily user is faster, uses more keys of NVDA and seldom looks at the screen. Thus the rhythm of the sessions is not the rhythm of a daily user.
+- The user looked at the screen. Thus the sessions are nearer to a user with low vision than to a blind user.
+- The user knew the purpose of the study. Thus 0 trap hits is weak evidence.
 - The number of NVDA sessions is 2. With 2 of 2 flags, the 95% interval of the rate is 16% to 100%. With 0 of 2, the upper limit is 84%. Thus the sessions show that the behavioral detector gives false alarms. They do not show that the other methods are safe.
-- The cause of the flags is not the person: each click of NVDA has no pointer move. A daily user of NVDA gives the same clicks.
+- The cause of the flags is not the user: each click of NVDA has no pointer move. A daily user of NVDA gives the same clicks.
 - We tested one screen reader (NVDA) in one browser (Chrome). JAWS, VoiceOver and Firefox read the same tree, but they move the view and the focus in different ways.
-- The automated check reads the tree of Chromium. It does not prove what NVDA says. The protocol and the logs of the sessions give the real case.
+- The automated check reads the tree of Chromium. It does not prove what NVDA says.

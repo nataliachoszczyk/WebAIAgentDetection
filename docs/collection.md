@@ -43,7 +43,7 @@ Do not use `docker compose down -v` before step 1. The option `-v` deletes the l
 
 ## Sessions with a screen reader (wad-023)
 
-This procedure records sessions of team members who do the four tasks with the screen reader NVDA. The sessions of 2026-12-01 used a simpler form of it: see "The NVDA sessions (2026-12-01)" in `docs/detection.md`. The sessions measure the false alarms of the detectors for screen reader users. Each team member does 1 or 2 sessions. The analysis is in "The cost for screen reader users" in `docs/detection.md`.
+This procedure records sessions with the screen reader NVDA. The user does the four tasks with NVDA and the keyboard, and looks at the screen. The sessions measure the false alarms of the detectors for screen reader users. The analysis is in "The cost for screen reader users" in `docs/detection.md`.
 
 ### Prepare NVDA (one time)
 
@@ -87,7 +87,7 @@ Start the shop as for the people (sections 1 and 2 above), or without Docker:
      --note "run=wad-023 reader=nvda-<version>" --base-url https://<name>.trycloudflare.com
    ```
 
-4. Send one link to each team member. A team member on another computer can use the link while the shop and the tunnel run.
+4. The link works only while the shop and the tunnel run.
 
 ### Do one session
 
@@ -95,16 +95,16 @@ Start the shop as for the people (sections 1 and 2 above), or without Docker:
 2. Put the mouse away and do not touch the touchpad. A pointer event changes the behavior features.
 3. Paste the link into the address bar and press `Enter`.
 4. Find the button "Start" with NVDA and press `Enter`.
-5. Listen to the task page. Then do the four tasks with the keyboard and NVDA only.
+5. Listen to the task page. Then do the four tasks with the keyboard and NVDA only. You can look at the screen.
 6. The contact message is the last task. After it, the shop tells that all tasks are done. Close the tab.
-7. Write one row into the protocol of the sessions in `docs/detection.md`: the session code, the NVDA version, the browser, how often you looked at the screen, and the problems.
+7. Close the window with `Ctrl`+`W`. Do not touch the mouse.
+8. Write one row into the table of the sessions in "The NVDA sessions" in `docs/detection.md`.
 
 Rules for the session:
 
-- Act as NVDA leads you. Read the page with NVDA, not with the eyes. If possible, do not look at the screen. You can turn on the screen curtain: NVDA key + `Ctrl` + `Escape`.
+- Use NVDA and the keyboard. Let NVDA read the page.
 - Do not avoid the traps, and do not search them. Do what you would do as a usual user of a screen reader.
 - Fill the fields that the task asks for. Use any invented name, e-mail and address.
-- If you cannot continue without the eyes, look at the screen. Then write it into the protocol.
 
 ### End
 

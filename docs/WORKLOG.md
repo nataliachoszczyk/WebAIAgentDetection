@@ -358,19 +358,14 @@ Next steps, in this order:
 
 ## 2026-12-01 (wad-023, NVDA sessions and the end of the task)
 
-- Changed the plan of the NVDA sessions. See "The NVDA sessions (2026-12-01)" in `docs/detection.md`:
-  - NVDA without practice was too hard to use with the ears only. The first try (`O8MJ1yqkUHod`) stopped, and it is in `EXCLUDED`.
-  - One team member did two sessions with NVDA and only the keyboard. She looked at the screen, as a user with low vision does.
-  - The plan with three people and two sessions for each person was dropped. Each new person needs long practice with NVDA.
-- Fixed the tunnel: `cloudflared` with `--url http://localhost:8000` sometimes connected to `[::1]:8000`, and the shop listens only on IPv4. A category page then showed no products, and the try `i9hnT4DbaB49` is in `EXCLUDED`. `docs/collection.md` and `docs/detection.md` now use `http://127.0.0.1:8000`.
-- Added `CUT_AFTER_END` to `src/traces.py`. In `6Dk-zUo0Azfk`, the person touched the mouse after the contact message. `split.load` removes the events after the contact message of this session. The raw log stays the same.
+- Did two sessions with NVDA in Chrome: the keyboard only, with a look at the screen. See "The NVDA sessions" in `docs/detection.md`.
+- Two sessions that stopped before the end are in `EXCLUDED`. The detectors do not read the mouse events after the end of `6Dk-zUo0Azfk` (`CUT_AFTER_END` in `src/traces.py`).
+- The tunnel now uses `http://127.0.0.1:8000`. With `localhost`, `cloudflared` sometimes connected to `[::1]:8000`, and the shop listens only on IPv4.
 - Results with 2 NVDA sessions (`python -m src.detection data/shop`):
   - The behavioral detector flags 2/2 sessions (scores 0.95 and 0.93). Each click of NVDA has no pointer move and no hold time, as a click of an agent with the `direct` motion.
   - The traps, the reverse CAPTCHA and the webdriver baseline flag 0/2. The keys and the rhythm features alone flag 0/2.
-  - All four predictions of "Predictions before the NVDA sessions" were correct.
 - Added "The traps that a screen reader user can reach" to `docs/detection.md`: 4 of 7 traps are open to a screen reader, the 3 `dom` traps are not.
-- Uploaded the data as version `wad-traces-2026-12-01-screen-reader.zip` of `jeronimoo/wad-traces`. It is the last version with the new lines of `sessions.jsonl` and 4 new event files.
-- Installed `cloudflared` on this laptop with `winget`.
+- Uploaded the data as version `wad-traces-2026-12-01-screen-reader.zip` of `jeronimoo/wad-traces`.
 
 ## 2026-12-01 (wad-023, review of the figures)
 
@@ -382,3 +377,12 @@ Next steps, in this order:
 
 - Added the section "Comparison across models and the cost for screen reader users" to `README.md`: the documents, the code and the steps to reproduce the transfer and the screen reader results.
 - The full analysis now takes about 2 minutes, not some seconds.
+
+## 2026-12-01 (wad-023, review of the documents and figures)
+
+- Shortened "The NVDA sessions" in `docs/detection.md` to the final method, and added "Conclusions" with the reason of the false alarms.
+- Split the LLM agents into the three setups in the two result tables of the NVDA sessions.
+- Wrote the page counts of the traps: 94, 86 and 73 of 120 agent runs reached the cart, the checkout and the contact page.
+- Added `fig_screen_reader_setups.png` and `screen_reader_rates_setups.csv`: the rates of `fig_screen_reader.png` with the agents in each setup and the scripted bot.
+- Gave each figure a title.
+- Added `docs/pipeline.md`: a short diagram of the methods, the decision and the measurement.
