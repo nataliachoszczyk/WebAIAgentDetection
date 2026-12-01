@@ -386,3 +386,5 @@ Next steps, in this order:
 - Added `fig_screen_reader_setups.png` and `screen_reader_rates_setups.csv`: the rates of `fig_screen_reader.png` with the agents in each setup and the scripted bot.
 - Gave each figure a title.
 - Added `docs/pipeline.md`: a short diagram of the methods, the decision and the measurement.
+- Split the LLM agents into the three setups in `fig_screen_reader_scores.png`, and added the bot.
+- Joined the short lines of text in the boxes of `docs/pipeline.md`.

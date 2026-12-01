@@ -415,7 +415,7 @@ Each cell: flagged / sessions = rate [95% Clopper-Pearson interval].
 
 ![fig_screen_reader_scores.png](fig_screen_reader_scores.png)
 
-**fig_screen_reader_scores.png.** The score of each session of the two fitted layers. Behavior: screen reader sessions 0.93 to 0.95 (people without a screen reader up to 0.34, LLM agents from 0.52). Reverse CAPTCHA: screen reader sessions 0.08 to 0.27 (people without a screen reader up to 0.30, LLM agents from 0.79).
+**fig_screen_reader_scores.png.** The score of each session of the two fitted layers. Behavior: screen reader sessions 0.93 to 0.95 (people without a screen reader up to 0.34; LLM agents plain/direct from 0.52, hidden/direct from 0.89, hidden/human from 0.64). Reverse CAPTCHA: screen reader sessions 0.08 to 0.27 (people without a screen reader up to 0.30; LLM agents plain/direct from 0.88, hidden/direct from 0.89, hidden/human from 0.79).
 
 ### The traps for a screen reader
 

@@ -4,15 +4,15 @@ People and LLM agents do the same four tasks in the test shop. The shop records 
 
 ```mermaid
 flowchart TD
-    S["<b>Session in the test shop</b><br/>a person, an LLM agent or a script does the four tasks"]
-    S --> LOG["<b>Record of the session</b><br/>mouse moves and clicks, keys, scroll, pages,<br/>trap events, answers of the security check"]
+    S["<b>Session in the test shop</b>: a person, an LLM agent or a script does the four tasks"]
+    S --> LOG["<b>Record of the session</b>: mouse moves and clicks, keys, scroll, pages, trap events, answers of the security check"]
 
-    LOG --> B["<b>Baseline (webdriver)</b><br/>the usual check of simple bot protection<br/>reads the browser fingerprint<br/>AGENT: navigator.webdriver = true<br/>or 'HeadlessChrome' in the user agent<br/>PERSON: none of the two<br/><i>not part of the decision of the system,<br/>only a reference to compare with</i>"]
-    LOG --> T["<b>Traps</b><br/>7 hidden fields, notes and links<br/>AGENT: the session touches at least one trap<br/>PERSON: the session touches no trap"]
-    LOG --> C["<b>Reverse CAPTCHA</b><br/>6 numbers of the security check:<br/>scroll of the terms, keys, paste, time, tries<br/>a logistic regression turns them into<br/>a probability of an agent from 0 to 1<br/>AGENT: probability 0.5 or more<br/>PERSON: probability less than 0.5,<br/>or the session did not reach the check"]
-    LOG --> H["<b>Behavior</b><br/>11 numbers of the full session:<br/>mouse, keys, pauses, scroll<br/>a logistic regression turns them into<br/>a probability of an agent from 0 to 1<br/>AGENT: probability 0.5 or more<br/>PERSON: probability less than 0.5"]
+    LOG --> B["<b>Baseline (webdriver)</b>: the usual check of simple bot protection<br/>AGENT: navigator.webdriver = true or 'HeadlessChrome' in the user agent<br/>PERSON: none of the two<br/><i>not part of the decision of the system, only a reference to compare with</i>"]
+    LOG --> T["<b>Traps</b>: 7 hidden fields, notes and links<br/>AGENT: the session touches at least one trap<br/>PERSON: the session touches no trap"]
+    LOG --> C["<b>Reverse CAPTCHA</b>: 6 numbers of the security check (scroll of the terms, keys, paste, time, tries)<br/>a logistic regression turns them into a probability of an agent from 0 to 1<br/>AGENT: probability 0.5 or more<br/>PERSON: probability less than 0.5, or the session did not reach the check"]
+    LOG --> H["<b>Behavior</b>: 11 numbers of the full session (mouse, keys, pauses, scroll)<br/>a logistic regression turns them into a probability of an agent from 0 to 1<br/>AGENT: probability 0.5 or more<br/>PERSON: probability less than 0.5"]
 
-    T --> ANY["<b>Decision of the system</b><br/>AGENT: the traps, the reverse CAPTCHA<br/>or the behavior says agent<br/>PERSON: all three say person"]
+    T --> ANY["<b>Decision of the system</b><br/>AGENT: the traps, the reverse CAPTCHA or the behavior says agent<br/>PERSON: all three say person"]
     C --> ANY
     H --> ANY
 

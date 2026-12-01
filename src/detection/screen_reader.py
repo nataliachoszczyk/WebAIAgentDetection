@@ -85,12 +85,17 @@ def rate_table(sp):
     return pd.DataFrame(rows)
 
 
-def setup_rate_table(sp, pred):
-    """The rates of each method for the people, the screen reader sessions, each setup of the agents and the bot."""
+def by_setup(sp, pred):
+    """The decisions with the kinds of SETUP_KINDS: the agents get the kind of their setup, and the bot is added."""
     bot = pred[(pred.scheme == "all") & (pred.label == "bot")].assign(kind="bot")
     rows = pd.concat([sp, bot], ignore_index=True)
     agents = rows.kind == "agents"
     rows.loc[agents, "kind"] = rows.loc[agents, "group"].str.split().str[-1]
+    return rows
+
+
+def setup_rate_table(rows):
+    """The rates of each method for the people, the screen reader sessions, each setup of the agents and the bot."""
     out = []
     for method in RATE_METHODS:
         for kind in SETUP_KINDS:
@@ -245,18 +250,18 @@ def caption_traps(traps):
                    f" Without a screen reader: {people} touches.")
 
 
-def fig_scores(sp, path):
-    """The score of each session of the two fitted layers, for each kind of user, with the threshold 0.5."""
+def fig_scores(sp, path, kinds=KINDS):
+    """The score of each session of the two fitted methods, for each kind of user, with the threshold 0.5."""
     methods = ["behavior", "captcha"]
-    fig, axes = plt.subplots(1, 2, figsize=(8.6, 2.6), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(8.8, 0.62 * len(kinds) + 0.8), sharey=True)
     rng = np.random.default_rng(0)
-    order = list(KINDS)
+    order = list(kinds)
     for ax, method in zip(axes, methods):
         rows = sp[(sp.method == method) & sp.decided]
         for i, kind in enumerate(order):
             g = rows[rows.kind == kind]
-            name, color, marker = KINDS[kind]
-            ax.scatter(g.score, i + rng.uniform(-0.17, 0.17, len(g)), s=34 if kind == "screen reader" else 22,
+            name, color, marker = kinds[kind]
+            ax.scatter(g.score, i + rng.uniform(-0.17, 0.17, len(g)), s=50 if kind == "screen reader" else 34,
                        marker=marker, color=color, edgecolor="white", linewidth=0.8, zorder=3)
             no = int(((sp.method == method) & (sp.kind == kind) & ~sp.decided).sum())
             if no:
@@ -268,9 +273,11 @@ def fig_scores(sp, path):
         ax.set_xlabel("Probability of an agent (agent at 0.5 or more)", fontsize=8)
         _style(ax)
     counts = sp[sp.method == "behavior"].kind.value_counts()
-    axes[0].set_yticks(range(len(order)), [f"{KINDS[k][0]}\n(n={counts.get(k, 0)})" for k in order], fontsize=7.5)
+    axes[0].set_yticks(range(len(order)), [f"{kinds[k][0]}\n(n={counts.get(k, 0)})" for k in order], fontsize=7.5)
     axes[0].invert_yaxis()
-    title(fig, "Score of each session: people with a screen reader next to people and LLM agents")
+    title(fig, "Score of each session: people with a screen reader next to people, the LLM agents in each setup"
+          " and the bot" if len(kinds) > 3 else "Score of each session: people with a screen reader next to people"
+          " and LLM agents")
     fig.tight_layout()
     fig.savefig(path, dpi=200, bbox_inches="tight")
     plt.close(fig)
@@ -284,9 +291,10 @@ def caption_scores(sp):
         if own.empty:
             parts.append(f"{NAMES[method]}: no screen reader session has data.")
             continue
+        setups = ", ".join(f"{k} from {rows[rows.kind == k].score.min():.2f}" for k in SETUP_KINDS
+                           if "/" in k and (rows.kind == k).any())
         parts.append(f"{NAMES[method]}: screen reader sessions {own.score.min():.2f} to {own.score.max():.2f}"
-                     f" (people without a screen reader up to {people.score.max():.2f}, LLM agents from"
-                     f" {rows[rows.kind == 'agents'].score.min():.2f}).")
+                     f" (people without a screen reader up to {people.score.max():.2f}; LLM agents {setups}).")
     text = "The score of each session of the two fitted layers. " + " ".join(parts)
     return text if (sp.kind == "screen reader").any() else f"{text} {NONE_YET}"
 
@@ -301,7 +309,8 @@ def write(out, data_dir, a11y_dir, detectors_, sessions, labels, pred, layers):
     rates.to_csv(out / "screen_reader_rates.csv", index=False)
     traps.to_csv(out / "screen_reader_traps.csv", index=False)
     own.to_csv(out / "screen_reader_sessions.csv", index=False)
-    setups = setup_rate_table(sp, pred)
+    rows = by_setup(sp, pred)
+    setups = setup_rate_table(rows)
     setups.to_csv(out / "screen_reader_rates_setups.csv", index=False)
 
     figures = {
@@ -310,7 +319,7 @@ def write(out, data_dir, a11y_dir, detectors_, sessions, labels, pred, layers):
                                                              " and without a screen reader, and detection of the"
                                                              " agents in each setup and of the bot"),
                                          caption_setups(setups)),
-        "fig_screen_reader_scores.png": (lambda p: fig_scores(sp, p), caption_scores(sp)),
+        "fig_screen_reader_scores.png": (lambda p: fig_scores(rows, p, SETUP_KINDS), caption_scores(rows)),
     }
     for name, (draw, _) in figures.items():
         draw(out / name)
