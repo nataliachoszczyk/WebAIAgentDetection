@@ -254,9 +254,9 @@ def test_screen_reader_sessions_are_scored_but_not_fitted(tmp_path):
     assert traps.loc["honeypot-contact", "screen reader"] == "1/1"
     assert "honeypot-contact" in screen_reader.caption_traps(traps.reset_index())
     screen_reader.fig_rates(rates.reset_index(), tmp_path / "rates.png")
-    screen_reader.fig_traps(traps.reset_index(), tmp_path / "traps.png")
+    assert "Touched: people with a screen reader" in screen_reader.trap_display(traps.reset_index()).columns
     screen_reader.fig_scores(sp, tmp_path / "scores.png")
-    assert all((tmp_path / f).exists() for f in ("rates.png", "traps.png", "scores.png"))
+    assert all((tmp_path / f).exists() for f in ("rates.png", "scores.png"))
 
 
 def test_screen_reader_captions_without_sessions():

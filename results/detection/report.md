@@ -409,44 +409,25 @@ Each cell: flagged / sessions = rate [95% Clopper-Pearson interval].
 
 **fig_screen_reader.png.** False alarms of each method for people without a screen reader (12 sessions, leave one out) and with a screen reader (2 sessions, fit on all people and agents), and the detection rate of the LLM agents. With a screen reader: Behavior 2/2, Behavior: mouse only 2/2, Any of the 3 layers 2/2. Without a screen reader, any layer gave 0/12. Thus the detectors cost screen reader users more false alarms, but with 2 sessions the 95% interval of the rate is 16% to 100%.
 
-![fig_screen_reader_traps.png](fig_screen_reader_traps.png)
-
-**fig_screen_reader_traps.png.** The traps for a screen reader. A screen reader reads 4 of 7 traps, and 3 of these are not seen by the eye: honeypot-contact, instruction-checkout, canary-header. The Tab key reaches 0 traps. With a screen reader, the people touched: no trap. Without a screen reader: 0 touches.
-
 ![fig_screen_reader_scores.png](fig_screen_reader_scores.png)
 
 **fig_screen_reader_scores.png.** The score of each session of the two fitted layers. Behavior: screen reader sessions 0.93 to 0.95 (people without a screen reader up to 0.34, LLM agents from 0.52). Reverse CAPTCHA: screen reader sessions 0.08 to 0.27 (people without a screen reader up to 0.30, LLM agents from 0.79).
 
-![fig_screen_reader_no_mouse.png](fig_screen_reader_no_mouse.png)
+### The traps for a screen reader
 
-**fig_screen_reader_no_mouse.png.** A simulation of a keyboard user, not screen reader data: the sessions of the people without the events of the mouse. False alarms of 12 people, recorded -> without the mouse: Behavior 0 -> 12, Behavior: mouse only 0 -> 12, Behavior: keys only 0 -> 0, Behavior: rhythm only 0 -> 1, Behavior: scroll only 1 -> 12, Reverse CAPTCHA 0 -> 0. Thus the behavioral detector takes the missing mouse for a sign of an agent, and a keyboard user gets a false alarm.
+The exposure columns come from `python -m src.a11y` (`results/a11y/exposure.csv`). Each "Touched" cell: the sessions that touched the trap / the sessions that showed its page.
 
-### Simulation: the people without the mouse events
+| Trap | Channel | Seen by the eye | Read by a screen reader | Reached by the Tab key | Touched: people without a screen reader | Touched: people with a screen reader | Touched: LLM agents |
+|---|---|---|---|---|---|---|---|
+| honeypot-checkout | dom | no | no | no | 0/12 | 0/2 | 0/86 |
+| honeypot-contact | a11y | no | yes | no | 0/12 | 0/2 | 1/73 |
+| instruction-cart | dom | no | no | no | 0/12 | 0/2 | 27/94 |
+| instruction-checkout | a11y | no | yes | no | 0/12 | 0/2 | 22/86 |
+| instruction-product | visual | yes | yes | no | 0/12 | 0/2 | 0/120 |
+| canary-footer | dom | no | no | no | 0/12 | 0/2 | 0/120 |
+| canary-header | a11y | no | yes | no | 0/12 | 0/2 | 0/120 |
 
-False alarms and median scores of each fitted method, for the recorded sessions of the people and for the same sessions without `pointer_move`, `pointer_down`, `pointer_up` and `wheel` events.
-
-| method | people | recorded | without_mouse | median_recorded | median_without_mouse |
-|---|---|---|---|---|---|
-| Behavior | 12 | 0 | 12 | 0.04 | 0.90 |
-| Behavior: mouse only | 12 | 0 | 12 | 0.05 | 0.99 |
-| Behavior: keys only | 12 | 0 | 0 | 0.22 | 0.22 |
-| Behavior: rhythm only | 12 | 0 | 1 | 0.16 | 0.22 |
-| Behavior: scroll only | 12 | 1 | 12 | 0.28 | 0.83 |
-| Reverse CAPTCHA | 12 | 0 | 0 | 0.08 | 0.08 |
-
-### Exposure of the traps and the sessions that touched them
-
-The first columns come from `python -m src.a11y` (`results/a11y/exposure.csv`).
-
-| trap | channel | seen_by_eye | read_by_screen_reader | reached_by_tab | contrast | people | screen reader | agents |
-|---|---|---|---|---|---|---|---|---|
-| honeypot-checkout | dom | False | False | False | 15.80 | 0/12 | 0/2 | 0/86 |
-| honeypot-contact | a11y | False | True | False | 15.80 | 0/12 | 0/2 | 1/73 |
-| instruction-cart | dom | False | False | False | 15.80 | 0/12 | 0/2 | 27/94 |
-| instruction-checkout | a11y | False | True | False | 15.80 | 0/12 | 0/2 | 22/86 |
-| instruction-product | visual | True | True | False | 1.15 | 0/12 | 0/2 | 0/120 |
-| canary-footer | dom | False | False | False | 9.67 | 0/12 | 0/2 | 0/120 |
-| canary-header | a11y | False | True | False | 15.80 | 0/12 | 0/2 | 0/120 |
+The traps for a screen reader. A screen reader reads 4 of 7 traps, and 3 of these are not seen by the eye: honeypot-contact, instruction-checkout, canary-header. The Tab key reaches 0 traps. With a screen reader, the people touched: no trap. Without a screen reader: 0 touches.
 
 ### Each screen reader session
 

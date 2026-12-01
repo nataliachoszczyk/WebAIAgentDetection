@@ -30,13 +30,11 @@ RATE_METHODS = ["webdriver", "traps", "captcha", "behavior", "behavior: mouse", 
                 "behavior: scroll", "any layer"]
 NAMES = {**METHODS, "behavior: mouse": "Behavior: mouse only", "behavior: keys": "Behavior: keys only",
          "behavior: scroll": "Behavior: scroll only"}
-EXPOSURE = {"seen_by_eye": "Seen by\nthe eye", "read_by_screen_reader": "Read by a\nscreen reader",
-            "reached_by_tab": "Reached by\nthe Tab key"}
-TOUCHED = {"people": "People without\na screen reader", "screen reader": "People with\na screen reader",
-           "agents": "LLM agents"}
+EXPOSURE = {"seen_by_eye": "Seen by the eye", "read_by_screen_reader": "Read by a screen reader",
+            "reached_by_tab": "Reached by the Tab key"}
+TOUCHED = {"people": "Touched: people without a screen reader", "screen reader": "Touched: people with a screen reader",
+           "agents": "Touched: LLM agents"}
 NONE_YET = "No screen reader session is in the data yet."
-MOUSE_EVENTS = {"pointer_move", "pointer_down", "pointer_up", "wheel"}
-SIMULATION_METHODS = ["behavior", "behavior: mouse", "behavior: keys", "behavior: rhythm", "behavior: scroll", "captcha"]
 
 
 def load(data_dir):
@@ -120,11 +118,6 @@ def trap_table(sp, sessions, sr_sessions, exposure):
     return pd.DataFrame(out)
 
 
-def _share(text):
-    k, n = map(int, text.split("/"))
-    return k / n if n else np.nan
-
-
 def fig_rates(rates, path):
     """For each method: the false alarms with and without a screen reader, and the detection rate of the agents."""
     fig, ax = plt.subplots(figsize=(7.4, 0.55 * len(RATE_METHODS) + 1.3))
@@ -178,51 +171,12 @@ def caption_rates(rates):
     return text
 
 
-def fig_traps(traps, path):
-    """Left: the automated check of the exposure of each trap. Right: the sessions that touched the trap."""
-    names = [f"{t} ({c})" for t, c in zip(traps.trap, traps.channel)]
-    fig, (left, right) = plt.subplots(1, 2, figsize=(8.6, 0.42 * len(traps) + 1.7),
-                                      gridspec_kw={"width_ratios": [len(EXPOSURE), len(TOUCHED)], "wspace": 0.06})
-    known = traps[list(EXPOSURE)].notna().all().all()
-    if known:
-        yes = traps[list(EXPOSURE)].astype(float).to_numpy()
-        left.imshow(yes, cmap=plt.matplotlib.colors.ListedColormap(["#f2f2f2", "#1757ac"]), vmin=0, vmax=1,
-                    aspect="auto")
-        for (i, j), v in np.ndenumerate(yes):
-            text = "yes" if v else "no"
-            if v and j == 0 and float(traps.contrast.iloc[i]) < 3:
-                text += f"\n(contrast {float(traps.contrast.iloc[i]):.2f}:1)"
-            left.text(j, i, text, ha="center", va="center", fontsize=7.5, color="white" if v else MUTED)
-    else:
-        left.imshow(np.zeros((len(traps), len(EXPOSURE))), cmap=plt.matplotlib.colors.ListedColormap(["#f2f2f2"]),
-                    aspect="auto")
-        left.text(1, len(traps) / 2 - 0.5, "run python -m src.a11y", ha="center", va="center", fontsize=8, color=MUTED)
-    left.set_xticks(range(len(EXPOSURE)), list(EXPOSURE.values()), fontsize=7.5)
-    left.set_yticks(range(len(traps)), names, fontsize=7.5)
-    left.set_title("Automated check (Chromium)", fontsize=8.5, color=INK)
-
-    shares = traps[list(TOUCHED)].map(_share).to_numpy(float)
-    image = right.imshow(np.nan_to_num(shares, nan=0), cmap=BLUES, vmin=0, vmax=1, aspect="auto")
-    for (i, j), v in np.ndenumerate(shares):
-        text = traps[list(TOUCHED)].iloc[i, j]
-        right.text(j, i, "no sessions" if text == "0/0" else text, ha="center", va="center", fontsize=7.5,
-                   color="white" if v > 0.6 else INK)
-    right.set_xticks(range(len(TOUCHED)), list(TOUCHED.values()), fontsize=7.5)
-    right.set_yticks([])
-    right.set_title("Sessions that touched the trap / sessions that showed its page", fontsize=8.5, color=INK)
-    for ax in (left, right):
-        ax.xaxis.tick_top()
-        ax.xaxis.set_label_position("top")
-        ax.tick_params(which="both", length=0)
-        for spine in ax.spines.values():
-            spine.set_visible(False)
-        ax.set_yticks(np.arange(-0.5, len(traps)), minor=True)
-        ax.grid(which="minor", axis="y", color="white", linewidth=2)
-    bar = fig.colorbar(image, ax=right, fraction=0.05, pad=0.03)
-    bar.set_label("Share of the sessions that touched the trap", fontsize=7.5)
-    bar.ax.tick_params(labelsize=7)
-    fig.savefig(path, dpi=200, bbox_inches="tight")
-    plt.close(fig)
+def trap_display(traps):
+    """The trap table of `report.md`: yes or no for the exposure, and the touches of each kind of user."""
+    shown = traps.drop(columns="contrast").rename(columns={**EXPOSURE, **TOUCHED, "trap": "Trap", "channel": "Channel"})
+    for col in EXPOSURE.values():
+        shown[col] = shown[col].map({True: "yes", False: "no"}).fillna("-")
+    return shown
 
 
 def caption_traps(traps):
@@ -287,75 +241,6 @@ def caption_scores(sp):
     return text if (sp.kind == "screen reader").any() else f"{text} {NONE_YET}"
 
 
-def without_mouse(session):
-    """The session without the events of the mouse: the closest copy of a keyboard user that the people data gives.
-
-    A click from the keyboard (Enter on a link) still gives a `click` event, so the `click` events stay.
-    """
-    return split.Session(f"{session.code}:no-mouse", session.part,
-                         [e for e in session.events if e["type"] not in MOUSE_EVENTS], session.fingerprint)
-
-
-def mouse_simulation(detectors_, sessions, labels):
-    """Each person scored twice by a fit without this person: the recorded session and the session without the mouse."""
-    known = labels[labels.label.isin(["human", "agent"])]
-    rows = []
-    for det in detectors_:
-        if det.name not in SIMULATION_METHODS:
-            continue
-        for code in known.session[known.label == "human"]:
-            rest = known[known.session != code]
-            det.fit([sessions[c] for c in rest.session], _target(rest))
-            recorded, keyboard = det(sessions[code]), det(without_mouse(sessions[code]))
-            rows.append({"session": code, "method": det.name, "recorded": recorded.score, "without_mouse": keyboard.score,
-                         "flag_recorded": recorded.flag, "flag_without_mouse": keyboard.flag})
-    return pd.DataFrame(rows)
-
-
-def fig_mouse(simulation, path):
-    """For each fitted method: the false alarms of the people with and without the mouse events, as a pair of bars."""
-    methods = [m for m in SIMULATION_METHODS if m in set(simulation.method)]
-    fig, ax = plt.subplots(figsize=(7.4, 0.55 * len(methods) + 1.2))
-    # Gray is the recorded reference. The color of the people marks the changed sessions.
-    bars = {"flag_recorded": ("Sessions as recorded", "#a3a3a3", -0.2),
-            "flag_without_mouse": ("The same sessions without mouse events", WHO["people"][1], 0.2)}
-    for i, method in enumerate(methods):
-        g = simulation[simulation.method == method]
-        for col, (_, color, dy) in bars.items():
-            k, n = int(g[col].sum()), len(g)
-            ax.barh(i + dy, 100 * k / n, height=0.36, color=color, edgecolor="white", linewidth=1)
-            ax.annotate(f"{k}/{n}", (100 * k / n, i + dy), xytext=(4, 0), textcoords="offset points", va="center",
-                        fontsize=7.5, color=INK)
-    ax.set_yticks(range(len(methods)), [NAMES[m] for m in methods], fontsize=8.5)
-    ax.invert_yaxis()
-    ax.set_xlim(0, 110)
-    ax.set_xticks(range(0, 101, 20))
-    ax.set_xlabel("People flagged as an agent (false alarms, %), each person fitted out", fontsize=8.5)
-    _style(ax)
-    handles = [plt.Rectangle((0, 0), 1, 1, color=color) for _, color, _ in bars.values()]
-    ax.legend(handles, [name for name, _, _ in bars.values()], loc="lower center", bbox_to_anchor=(0.45, 1.0), ncol=2,
-              frameon=False, fontsize=8)
-    fig.tight_layout()
-    fig.savefig(path, dpi=200, bbox_inches="tight")
-    plt.close(fig)
-
-
-def caption_mouse(simulation):
-    def flagged(method, col):
-        g = simulation[simulation.method == method]
-        return int(g[col].sum()), len(g)
-
-    parts = [f"{NAMES[m]} {flagged(m, 'flag_recorded')[0]} -> {flagged(m, 'flag_without_mouse')[0]}"
-             for m in SIMULATION_METHODS if m in set(simulation.method)]
-    k, n = flagged("behavior", "flag_without_mouse")
-    text = ("A simulation of a keyboard user, not screen reader data: the sessions of the people without the events"
-            f" of the mouse. False alarms of {n} people, recorded -> without the mouse: " + ", ".join(parts) + ".")
-    if k >= n / 2:
-        text += (" Thus the behavioral detector takes the missing mouse for a sign of an agent, and a keyboard user"
-                 " gets a false alarm.")
-    return text
-
-
 def write(out, data_dir, a11y_dir, detectors_, sessions, labels, pred, layers):
     """Measure the screen reader sessions, write the tables and the figures, and add a section to `report.md`."""
     sr_sessions, sr_labels, checks = load(data_dir)
@@ -363,17 +248,13 @@ def write(out, data_dir, a11y_dir, detectors_, sessions, labels, pred, layers):
     rates = rate_table(sp)
     traps = trap_table(sp, sessions, sr_sessions, read_exposure(a11y_dir))
     own = session_table(sp, checks)
-    simulation = mouse_simulation(detectors_, sessions, labels)
     rates.to_csv(out / "screen_reader_rates.csv", index=False)
     traps.to_csv(out / "screen_reader_traps.csv", index=False)
     own.to_csv(out / "screen_reader_sessions.csv", index=False)
-    simulation.round(3).to_csv(out / "screen_reader_no_mouse.csv", index=False)
 
     figures = {
         "fig_screen_reader.png": (lambda p: fig_rates(rates, p), caption_rates(rates)),
-        "fig_screen_reader_traps.png": (lambda p: fig_traps(traps, p), caption_traps(traps)),
         "fig_screen_reader_scores.png": (lambda p: fig_scores(sp, p), caption_scores(sp)),
-        "fig_screen_reader_no_mouse.png": (lambda p: fig_mouse(simulation, p), caption_mouse(simulation)),
     }
     for name, (draw, _) in figures.items():
         draw(out / name)
@@ -393,18 +274,10 @@ def write(out, data_dir, a11y_dir, detectors_, sessions, labels, pred, layers):
              markdown(shown.rename_axis("Method").reset_index()), ""]
     for name, (_, caption) in figures.items():
         lines += [f"![{name}]({name})", "", f"**{name}.** {caption}", ""]
-    shares = simulation.groupby("method").agg(
-        people=("session", "size"), recorded=("flag_recorded", "sum"), without_mouse=("flag_without_mouse", "sum"),
-        median_recorded=("recorded", "median"), median_without_mouse=("without_mouse", "median"))
-    shares = shares.reindex([m for m in SIMULATION_METHODS if m in shares.index]).reset_index()
-    shares["method"] = shares.method.map(NAMES)
-    lines += ["### Simulation: the people without the mouse events", "",
-              "False alarms and median scores of each fitted method, for the recorded sessions of the people and for the"
-              " same sessions without `pointer_move`, `pointer_down`, `pointer_up` and `wheel` events.", "",
-              markdown(shares), ""]
-    lines += ["### Exposure of the traps and the sessions that touched them", "",
-              "The first columns come from `python -m src.a11y` (`results/a11y/exposure.csv`).", "",
-              markdown(traps), "", "### Each screen reader session", ""]
+    lines += ["### The traps for a screen reader", "",
+              "The exposure columns come from `python -m src.a11y` (`results/a11y/exposure.csv`). Each \"Touched\" cell:"
+              " the sessions that touched the trap / the sessions that showed its page.", "",
+              markdown(trap_display(traps)), "", caption_traps(traps), "", "### Each screen reader session", ""]
     lines += [markdown(own), ""] if len(own) else [NONE_YET, ""]
     with open(out / "report.md", "a", encoding="utf-8") as f:
         f.write("\n".join(lines))

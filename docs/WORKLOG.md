@@ -371,3 +371,9 @@ Next steps, in this order:
 - Added "The traps that a screen reader user can reach" to `docs/detection.md`: 4 of 7 traps are open to a screen reader, the 3 `dom` traps are not.
 - Uploaded the data as version `wad-traces-2026-12-01-screen-reader.zip` of `jeronimoo/wad-traces`. It is the last version with the new lines of `sessions.jsonl` and 4 new event files.
 - Installed `cloudflared` on this laptop with `winget`.
+
+## 2026-12-01 (wad-023, review of the figures)
+
+- Removed the simulation of the people without the mouse events: the code, `screen_reader_no_mouse.csv`, `fig_screen_reader_no_mouse.png` and the sections in `docs/detection.md` and `report.md`. A session of a mouse user without the mouse events is not a keyboard user, so the simulation gave no information. The two NVDA sessions measure the real case.
+- Replaced `fig_screen_reader_traps.png` with the table "The traps for a screen reader" in `report.md`. The exposure is yes or no for each trap, and the touches of people are all 0. A table is shorter in the report.
+- Ran `python -m src.detection data/shop` and the notebook again.
