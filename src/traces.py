@@ -10,7 +10,7 @@ from pathlib import Path
 
 from src.shop.logger.schema import CLIENT_EVENTS, COMMON_FIELDS, SERVER_EVENTS
 
-TASKS = json.loads((Path(__file__).parent / "shop" / "tasks.json").read_text())
+TASKS = json.loads((Path(__file__).parent / "shop" / "tasks.json").read_text(encoding="utf-8"))
 
 # Sessions that do not go into the analysis. Keep all exclusions here, with the reason.
 EXCLUDED = {
@@ -37,10 +37,15 @@ EXCLUDED.update({code: "the model API failed during the run (429 of the provider
     "53O0TMfc3SqS", "T6--bvqH-l30", "a3tBDNSNwBNI")})
 EXCLUDED.update({code: "the bot did not find an element: the page came late through the tunnel (wait of 5 s)" for code in (
     "ghMBQcjwxaJr", "jUokNnuQ-jXl")})
+EXCLUDED["O8MJ1yqkUHod"] = "the session stopped before the end"
+EXCLUDED["i9hnT4DbaB49"] = "the session stopped before the end"
+# The detectors do not read the events after the contact message of these sessions. The raw log stays the same.
+CUT_AFTER_END = {"6Dk-zUo0Azfk": "mouse events after the end of the session"}
 # The versions of the agent (AGENT_VERSION in src/agent/agent.py) in the study. Older versions were tests.
 STUDY_AGENT_VERSIONS = {"2"}
-# The labels of the study: people, the LLM agent, and the scripted bot of wad-018 as a control.
-LABELS = ("human", "agent", "bot")
+# The labels of the study: people, the LLM agent, the scripted bot of wad-018 as a control,
+# and people with a screen reader (wad-023). The checks of the people apply to the label `screen_reader`.
+LABELS = ("human", "agent", "bot", "screen_reader")
 # The bot writes a step log in the format of the agent, so the same checks apply to it.
 AUTOMATED = ("agent", "bot")
 # Notes of sessions that only tested the setup.
@@ -257,8 +262,9 @@ def main():
     groups.to_csv(Path(args.out).with_name("session_summary.csv"), index=False)
     print("\n" + groups.astype(object).fillna("").to_string(index=False))
     study = table[table.in_study]
-    print(f"\nIn the study: {(study.label == 'human').sum()} human, {(study.label == 'agent').sum()} agent and"
-          f" {(study.label == 'bot').sum()} bot sessions. Not in the study: {(~table.in_study).sum()}. Written: {args.out}")
+    print(f"\nIn the study: {(study.label == 'human').sum()} human, {(study.label == 'agent').sum()} agent,"
+          f" {(study.label == 'bot').sum()} bot and {(study.label == 'screen_reader').sum()} screen reader sessions."
+          f" Not in the study: {(~table.in_study).sum()}. Written: {args.out}")
 
 
 if __name__ == "__main__":

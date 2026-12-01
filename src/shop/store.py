@@ -47,7 +47,7 @@ class Store:
         return cached[1]
 
     def new_session(self, label, model=None, note=None, join=None):
-        """Make a session code. The label tells who operates: "human", "agent" or "bot"."""
+        """Make a session code. The label tells who operates: "human", "agent", "bot" or "screen_reader"."""
         code = secrets.token_urlsafe(9)
         self._write(self.codes_file, {"session": code, "label": label, "model": model, "note": note,
                                       "join": join, "created": int(time.time() * 1000)})

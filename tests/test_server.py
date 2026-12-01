@@ -44,7 +44,7 @@ STUDY_WORDS = re.compile(r"\b(study|studies|demo|universit\w*|research|experimen
 
 def session_events(shop, code):
     path = shop["data"] / "events" / f"{code}.jsonl"
-    return [json.loads(line) for line in path.read_text().splitlines()] if path.exists() else []
+    return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()] if path.exists() else []
 
 
 def test_static_pages_and_traversal(shop):

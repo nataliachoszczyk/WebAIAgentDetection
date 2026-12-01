@@ -82,7 +82,7 @@ Four methods find the agent from the logs: the webdriver baseline, the traps, th
 2. Check the logs: `.venv/bin/python -m src.traces`
 3. Run the full analysis: `.venv/bin/python -m src.detection data/shop`
 
-The command splits the sessions, computes the features, fits and measures the detectors, and writes all tables, figures and `report.md` into `results/detection/`. It takes some seconds on a laptop. After new sessions, download the new version of the dataset and run steps 2 and 3 again. On Windows, use `.venv\Scripts\python` and set `PYTHONUTF8=1`.
+The command splits the sessions, computes the features, fits and measures the detectors, and writes all tables, figures and `report.md` into `results/detection/`. It takes about 2 minutes on a laptop. After new sessions, download the new version of the dataset and run steps 2 and 3 again. On Windows, use `.venv\Scripts\python` and set `PYTHONUTF8=1`.
 
 ### Run the scripted bot
 
@@ -91,3 +91,24 @@ The command splits the sessions, computes the features, fits and measures the de
 3. Stop the shop. Run `.venv/bin/python -m src.traces` and check the column `problems`.
 
 See "The scripted bot" in [`docs/detection.md`](docs/detection.md).
+
+## Comparison across models and the cost for screen reader users
+
+The study has 8 models of 5 providers, with 5 runs for each model and setup. Two more questions use the same data:
+
+- Transfer: does a detector that is fitted on some models find a new model?
+- Screen readers: does a detector give a false alarm for a person with a screen reader?
+
+Documents:
+
+- "Transfer to new models" and "The cost for screen reader users" in [`docs/detection.md`](docs/detection.md)
+- Sessions with a screen reader: "Sessions with a screen reader" in [`docs/collection.md`](docs/collection.md)
+- Code: [`src/detection/transfer.py`](src/detection/transfer.py), [`src/detection/screen_reader.py`](src/detection/screen_reader.py), [`src/a11y.py`](src/a11y.py)
+
+### Reproduce the results
+
+1. Do the steps of "Reproduce the results" in "Detection of the agent". `python -m src.detection` also writes the tables and figures of the transfer (`transfer_*.csv`, `fig_transfer_*.png`) and of the screen reader sessions (`screen_reader_*.csv`, `fig_screen_reader*.png`).
+2. Check which traps a screen reader reads: `.venv/bin/python -m src.a11y`. The command reads the accessibility tree of Chromium and writes `results/a11y/`. It needs no data.
+3. Show all results in one notebook: `cd notebooks && ../.venv/bin/jupyter nbconvert --to notebook --execute --inplace detection.ipynb`
+
+A screen reader session uses the label `screen_reader`: `.venv/bin/python -m src.shop new-session --label screen_reader`. No detector uses these sessions for its fit.

@@ -34,6 +34,11 @@ def _wrap(name, width=12):
     return textwrap.fill(name, width)
 
 
+def title(fig, text):
+    """The title of a figure, at the top left, above the legend."""
+    fig.suptitle(text, x=0.01, ha="left", fontsize=10, color=INK)
+
+
 def _style(ax):
     ax.spines[["top", "right"]].set_visible(False)
     ax.spines[["left", "bottom"]].set_color(MUTED)
@@ -79,8 +84,9 @@ def fig_rates(rates, path, scheme="test"):
     handles = [plt.Line2D([], [], marker="o", color=c, linewidth=2, markersize=7) for _, c in WHO.values()]
     ax.legend(handles, [n for n, _ in WHO.values()], loc="lower center", bbox_to_anchor=(0.45, 1.0), ncol=3,
               frameon=False, fontsize=8)
+    title(fig, f"Detection rate and false alarm rate of each method ({scheme} part)")
     fig.tight_layout()
-    fig.savefig(path, dpi=200)
+    fig.savefig(path, dpi=200, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -129,8 +135,9 @@ def fig_groups(table, labels, path):
     bar = fig.colorbar(image, ax=ax, fraction=0.04, pad=0.02)
     bar.set_label("Sessions flagged (share). For people: false alarms", fontsize=7.5)
     bar.ax.tick_params(labelsize=7)
+    title(fig, "Detection rate of each method for each model and setup")
     fig.tight_layout()
-    fig.savefig(path, dpi=200)
+    fig.savefig(path, dpi=200, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -180,6 +187,7 @@ def fig_scores(pred, labels, method, path, xlabel):
     handles = [plt.Line2D([], [], marker="o", linestyle="", color=WHO[w][1], markeredgecolor="white", markersize=7)
                for w in shown]
     _side_legend(ax, handles, [WHO[w][0].split(" (")[0] for w in shown])
+    title(fig, f"{METHODS[method]}: probability of an agent for each session and setup")
     fig.tight_layout()
     fig.savefig(path, dpi=200, bbox_inches="tight")
     plt.close(fig)
@@ -212,6 +220,7 @@ def fig_captcha(features, path):
     _style(ax)
     ax.grid(axis="y", color=GRID, linewidth=0.8)
     _side_legend(ax, *ax.get_legend_handles_labels())
+    title(fig, "Reverse CAPTCHA: the scroll of the terms box and the time to the answer")
     fig.tight_layout()
     fig.savefig(path, dpi=200, bbox_inches="tight")
     plt.close(fig)
@@ -246,8 +255,9 @@ def fig_traps(hits, path):
     bar = fig.colorbar(image, ax=ax, fraction=0.04, pad=0.02)
     bar.set_label("Sessions that touched the trap /\nsessions that showed its page", fontsize=7.5)
     bar.ax.tick_params(labelsize=7)
+    title(fig, "Traps touched by each model and by the people")
     fig.tight_layout()
-    fig.savefig(path, dpi=200)
+    fig.savefig(path, dpi=200, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -511,7 +521,8 @@ def write(out, labels, pred, rates, group_rates, hits, features, weights, people
         "",
         "## Traps of each model",
         "",
-        "Sessions that touched the trap / sessions that showed the page of the trap.",
+        "Sessions that touched the trap / sessions that showed the page of the trap. The second number is often lower"
+        " than the number of sessions: a session that stopped before a page never showed the traps of this page.",
         "",
         markdown(hits),
         "",

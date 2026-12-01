@@ -1,0 +1,763 @@
+method,models,fit,flagged,decided,sessions,people_flagged,people,rate_decided,fpr
+behavior,1,claude-haiku-5.5,104,105,105,0,12,0.9904761904761905,0.0
+behavior,1,claude-opus-5.5,104,105,105,0,12,0.9904761904761905,0.0
+behavior,1,claude-sonnet-5.5,104,105,105,0,12,0.9904761904761905,0.0
+behavior,1,gemini-2.5-flash-lite,99,105,105,0,12,0.9428571428571428,0.0
+behavior,1,gpt-4o-mini,104,105,105,1,12,0.9904761904761905,0.08333333333333333
+behavior,1,gpt-5-nano,96,105,105,0,12,0.9142857142857143,0.0
+behavior,1,mistral-small-3.2-24b-instruct,103,105,105,0,12,0.9809523809523809,0.0
+behavior,1,qwen3-vl-8b-instruct,84,105,105,0,12,0.8,0.0
+behavior,2,claude-haiku-5.5;claude-opus-5.5,89,90,90,0,12,0.9888888888888889,0.0
+behavior,2,claude-haiku-5.5;claude-sonnet-5.5,89,90,90,0,12,0.9888888888888889,0.0
+behavior,2,claude-haiku-5.5;gemini-2.5-flash-lite,89,90,90,0,12,0.9888888888888889,0.0
+behavior,2,claude-haiku-5.5;gpt-4o-mini,90,90,90,0,12,1.0,0.0
+behavior,2,claude-haiku-5.5;gpt-5-nano,89,90,90,0,12,0.9888888888888889,0.0
+behavior,2,claude-haiku-5.5;mistral-small-3.2-24b-instruct,90,90,90,0,12,1.0,0.0
+behavior,2,claude-haiku-5.5;qwen3-vl-8b-instruct,89,90,90,0,12,0.9888888888888889,0.0
+behavior,2,claude-opus-5.5;claude-sonnet-5.5,89,90,90,0,12,0.9888888888888889,0.0
+behavior,2,claude-opus-5.5;gemini-2.5-flash-lite,89,90,90,0,12,0.9888888888888889,0.0
+behavior,2,claude-opus-5.5;gpt-4o-mini,90,90,90,0,12,1.0,0.0
+behavior,2,claude-opus-5.5;gpt-5-nano,89,90,90,0,12,0.9888888888888889,0.0
+behavior,2,claude-opus-5.5;mistral-small-3.2-24b-instruct,90,90,90,0,12,1.0,0.0
+behavior,2,claude-opus-5.5;qwen3-vl-8b-instruct,89,90,90,0,12,0.9888888888888889,0.0
+behavior,2,claude-sonnet-5.5;gemini-2.5-flash-lite,89,90,90,0,12,0.9888888888888889,0.0
+behavior,2,claude-sonnet-5.5;gpt-4o-mini,90,90,90,0,12,1.0,0.0
+behavior,2,claude-sonnet-5.5;gpt-5-nano,89,90,90,0,12,0.9888888888888889,0.0
+behavior,2,claude-sonnet-5.5;mistral-small-3.2-24b-instruct,90,90,90,0,12,1.0,0.0
+behavior,2,claude-sonnet-5.5;qwen3-vl-8b-instruct,89,90,90,0,12,0.9888888888888889,0.0
+behavior,2,gemini-2.5-flash-lite;gpt-4o-mini,90,90,90,0,12,1.0,0.0
+behavior,2,gemini-2.5-flash-lite;gpt-5-nano,87,90,90,0,12,0.9666666666666667,0.0
+behavior,2,gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,89,90,90,0,12,0.9888888888888889,0.0
+behavior,2,gemini-2.5-flash-lite;qwen3-vl-8b-instruct,86,90,90,0,12,0.9555555555555556,0.0
+behavior,2,gpt-4o-mini;gpt-5-nano,90,90,90,0,12,1.0,0.0
+behavior,2,gpt-4o-mini;mistral-small-3.2-24b-instruct,90,90,90,1,12,1.0,0.08333333333333333
+behavior,2,gpt-4o-mini;qwen3-vl-8b-instruct,89,90,90,0,12,0.9888888888888889,0.0
+behavior,2,gpt-5-nano;mistral-small-3.2-24b-instruct,88,90,90,0,12,0.9777777777777777,0.0
+behavior,2,gpt-5-nano;qwen3-vl-8b-instruct,85,90,90,0,12,0.9444444444444444,0.0
+behavior,2,mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,88,90,90,0,12,0.9777777777777777,0.0
+behavior,3,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5,72,75,75,0,12,0.96,0.0
+behavior,3,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite,74,75,75,0,12,0.9866666666666667,0.0
+behavior,3,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini,75,75,75,0,12,1.0,0.0
+behavior,3,claude-haiku-5.5;claude-opus-5.5;gpt-5-nano,73,75,75,0,12,0.9733333333333334,0.0
+behavior,3,claude-haiku-5.5;claude-opus-5.5;mistral-small-3.2-24b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,claude-haiku-5.5;claude-opus-5.5;qwen3-vl-8b-instruct,72,75,75,0,12,0.96,0.0
+behavior,3,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite,74,75,75,0,12,0.9866666666666667,0.0
+behavior,3,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini,75,75,75,0,12,1.0,0.0
+behavior,3,claude-haiku-5.5;claude-sonnet-5.5;gpt-5-nano,73,75,75,0,12,0.9733333333333334,0.0
+behavior,3,claude-haiku-5.5;claude-sonnet-5.5;mistral-small-3.2-24b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,claude-haiku-5.5;claude-sonnet-5.5;qwen3-vl-8b-instruct,73,75,75,0,12,0.9733333333333334,0.0
+behavior,3,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini,75,75,75,0,12,1.0,0.0
+behavior,3,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-5-nano,74,75,75,0,12,0.9866666666666667,0.0
+behavior,3,claude-haiku-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,claude-haiku-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,74,75,75,0,12,0.9866666666666667,0.0
+behavior,3,claude-haiku-5.5;gpt-4o-mini;gpt-5-nano,75,75,75,0,12,1.0,0.0
+behavior,3,claude-haiku-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,claude-haiku-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,claude-haiku-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,claude-haiku-5.5;gpt-5-nano;qwen3-vl-8b-instruct,74,75,75,0,12,0.9866666666666667,0.0
+behavior,3,claude-haiku-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite,74,75,75,0,12,0.9866666666666667,0.0
+behavior,3,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini,75,75,75,0,12,1.0,0.0
+behavior,3,claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano,73,75,75,0,12,0.9733333333333334,0.0
+behavior,3,claude-opus-5.5;claude-sonnet-5.5;mistral-small-3.2-24b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,claude-opus-5.5;claude-sonnet-5.5;qwen3-vl-8b-instruct,73,75,75,0,12,0.9733333333333334,0.0
+behavior,3,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini,75,75,75,0,12,1.0,0.0
+behavior,3,claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano,74,75,75,0,12,0.9866666666666667,0.0
+behavior,3,claude-opus-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,claude-opus-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,74,75,75,0,12,0.9866666666666667,0.0
+behavior,3,claude-opus-5.5;gpt-4o-mini;gpt-5-nano,75,75,75,0,12,1.0,0.0
+behavior,3,claude-opus-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,claude-opus-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,claude-opus-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,claude-opus-5.5;gpt-5-nano;qwen3-vl-8b-instruct,74,75,75,0,12,0.9866666666666667,0.0
+behavior,3,claude-opus-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini,75,75,75,0,12,1.0,0.0
+behavior,3,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano,74,75,75,0,12,0.9866666666666667,0.0
+behavior,3,claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,claude-sonnet-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,74,75,75,0,12,0.9866666666666667,0.0
+behavior,3,claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano,75,75,75,0,12,1.0,0.0
+behavior,3,claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,claude-sonnet-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,claude-sonnet-5.5;gpt-5-nano;qwen3-vl-8b-instruct,74,75,75,0,12,0.9866666666666667,0.0
+behavior,3,claude-sonnet-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,75,75,75,0,12,1.0,0.0
+behavior,3,gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,74,75,75,0,12,0.9866666666666667,0.0
+behavior,3,gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,72,75,75,0,12,0.96,0.0
+behavior,3,gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,74,75,75,0,12,0.9866666666666667,0.0
+behavior,3,gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,75,75,75,0,12,1.0,0.0
+behavior,3,gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,73,75,75,0,12,0.9733333333333334,0.0
+behavior,4,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite,57,60,60,0,12,0.95,0.0
+behavior,4,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano,56,60,60,0,12,0.9333333333333333,0.0
+behavior,4,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;mistral-small-3.2-24b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;qwen3-vl-8b-instruct,56,60,60,0,12,0.9333333333333333,0.0
+behavior,4,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano,58,60,60,0,12,0.9666666666666667,0.0
+behavior,4,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,58,60,60,0,12,0.9666666666666667,0.0
+behavior,4,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;gpt-5-nano,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;claude-opus-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;claude-opus-5.5;gpt-5-nano;qwen3-vl-8b-instruct,56,60,60,0,12,0.9333333333333333,0.0
+behavior,4,claude-haiku-5.5;claude-opus-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano,58,60,60,0,12,0.9666666666666667,0.0
+behavior,4,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,58,60,60,0,12,0.9666666666666667,0.0
+behavior,4,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;claude-sonnet-5.5;gpt-5-nano;qwen3-vl-8b-instruct,56,60,60,0,12,0.9333333333333333,0.0
+behavior,4,claude-haiku-5.5;claude-sonnet-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,59,60,60,0,12,0.9833333333333333,0.0
+behavior,4,claude-haiku-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-haiku-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini,60,60,60,0,12,1.0,0.0
+behavior,4,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano,58,60,60,0,12,0.9666666666666667,0.0
+behavior,4,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,58,60,60,0,12,0.9666666666666667,0.0
+behavior,4,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano,60,60,60,0,12,1.0,0.0
+behavior,4,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano;qwen3-vl-8b-instruct,56,60,60,0,12,0.9333333333333333,0.0
+behavior,4,claude-opus-5.5;claude-sonnet-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,60,60,60,0,12,1.0,0.0
+behavior,4,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,59,60,60,0,12,0.9833333333333333,0.0
+behavior,4,claude-opus-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-opus-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-opus-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-opus-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-opus-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,60,60,60,0,12,1.0,0.0
+behavior,4,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,59,60,60,0,12,0.9833333333333333,0.0
+behavior,4,claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,4,gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,59,60,60,0,12,0.9833333333333333,0.0
+behavior,4,gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,60,60,60,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano,41,45,45,0,12,0.9111111111111111,0.0
+behavior,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,41,45,45,0,12,0.9111111111111111,0.0
+behavior,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano;qwen3-vl-8b-instruct,41,45,45,0,12,0.9111111111111111,0.0
+behavior,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,41,45,45,0,12,0.9111111111111111,0.0
+behavior,5,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-opus-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,41,45,45,0,12,0.9111111111111111,0.0
+behavior,5,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-haiku-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,45,45,45,0,12,1.0,0.0
+behavior,5,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,41,45,45,0,12,0.9111111111111111,0.0
+behavior,5,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-opus-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,5,gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,30,30,30,0,12,1.0,0.0
+behavior,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,26,30,30,0,12,0.8666666666666667,0.0
+behavior,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior,6,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior,7,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,15,15,15,0,12,1.0,0.0
+behavior,7,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,15,15,15,0,12,1.0,0.0
+behavior,7,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,15,15,15,0,12,1.0,0.0
+behavior,7,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,15,15,15,0,12,1.0,0.0
+behavior,7,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,15,15,15,0,12,1.0,0.0
+behavior,7,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,15,15,15,0,12,1.0,0.0
+behavior,7,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,15,15,15,0,12,1.0,0.0
+behavior,7,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,15,15,15,0,12,1.0,0.0
+behavior: rhythm,1,claude-haiku-5.5,94,105,105,0,12,0.8952380952380953,0.0
+behavior: rhythm,1,claude-opus-5.5,99,105,105,0,12,0.9428571428571428,0.0
+behavior: rhythm,1,claude-sonnet-5.5,100,105,105,0,12,0.9523809523809523,0.0
+behavior: rhythm,1,gemini-2.5-flash-lite,88,105,105,0,12,0.8380952380952381,0.0
+behavior: rhythm,1,gpt-4o-mini,92,105,105,0,12,0.8761904761904762,0.0
+behavior: rhythm,1,gpt-5-nano,84,105,105,0,12,0.8,0.0
+behavior: rhythm,1,mistral-small-3.2-24b-instruct,91,105,105,0,12,0.8666666666666667,0.0
+behavior: rhythm,1,qwen3-vl-8b-instruct,84,105,105,0,12,0.8,0.0
+behavior: rhythm,2,claude-haiku-5.5;claude-opus-5.5,84,90,90,0,12,0.9333333333333333,0.0
+behavior: rhythm,2,claude-haiku-5.5;claude-sonnet-5.5,84,90,90,0,12,0.9333333333333333,0.0
+behavior: rhythm,2,claude-haiku-5.5;gemini-2.5-flash-lite,79,90,90,0,12,0.8777777777777778,0.0
+behavior: rhythm,2,claude-haiku-5.5;gpt-4o-mini,81,90,90,0,12,0.9,0.0
+behavior: rhythm,2,claude-haiku-5.5;gpt-5-nano,79,90,90,0,12,0.8777777777777778,0.0
+behavior: rhythm,2,claude-haiku-5.5;mistral-small-3.2-24b-instruct,79,90,90,0,12,0.8777777777777778,0.0
+behavior: rhythm,2,claude-haiku-5.5;qwen3-vl-8b-instruct,77,90,90,0,12,0.8555555555555555,0.0
+behavior: rhythm,2,claude-opus-5.5;claude-sonnet-5.5,89,90,90,0,12,0.9888888888888889,0.0
+behavior: rhythm,2,claude-opus-5.5;gemini-2.5-flash-lite,81,90,90,0,12,0.9,0.0
+behavior: rhythm,2,claude-opus-5.5;gpt-4o-mini,83,90,90,0,12,0.9222222222222223,0.0
+behavior: rhythm,2,claude-opus-5.5;gpt-5-nano,80,90,90,0,12,0.8888888888888888,0.0
+behavior: rhythm,2,claude-opus-5.5;mistral-small-3.2-24b-instruct,82,90,90,0,12,0.9111111111111111,0.0
+behavior: rhythm,2,claude-opus-5.5;qwen3-vl-8b-instruct,79,90,90,0,12,0.8777777777777778,0.0
+behavior: rhythm,2,claude-sonnet-5.5;gemini-2.5-flash-lite,82,90,90,0,12,0.9111111111111111,0.0
+behavior: rhythm,2,claude-sonnet-5.5;gpt-4o-mini,84,90,90,0,12,0.9333333333333333,0.0
+behavior: rhythm,2,claude-sonnet-5.5;gpt-5-nano,82,90,90,0,12,0.9111111111111111,0.0
+behavior: rhythm,2,claude-sonnet-5.5;mistral-small-3.2-24b-instruct,83,90,90,0,12,0.9222222222222223,0.0
+behavior: rhythm,2,claude-sonnet-5.5;qwen3-vl-8b-instruct,80,90,90,0,12,0.8888888888888888,0.0
+behavior: rhythm,2,gemini-2.5-flash-lite;gpt-4o-mini,77,90,90,0,12,0.8555555555555555,0.0
+behavior: rhythm,2,gemini-2.5-flash-lite;gpt-5-nano,71,90,90,0,12,0.7888888888888889,0.0
+behavior: rhythm,2,gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,75,90,90,0,12,0.8333333333333334,0.0
+behavior: rhythm,2,gemini-2.5-flash-lite;qwen3-vl-8b-instruct,70,90,90,0,12,0.7777777777777778,0.0
+behavior: rhythm,2,gpt-4o-mini;gpt-5-nano,76,90,90,0,12,0.8444444444444444,0.0
+behavior: rhythm,2,gpt-4o-mini;mistral-small-3.2-24b-instruct,77,90,90,0,12,0.8555555555555555,0.0
+behavior: rhythm,2,gpt-4o-mini;qwen3-vl-8b-instruct,76,90,90,0,12,0.8444444444444444,0.0
+behavior: rhythm,2,gpt-5-nano;mistral-small-3.2-24b-instruct,74,90,90,0,12,0.8222222222222222,0.0
+behavior: rhythm,2,gpt-5-nano;qwen3-vl-8b-instruct,69,90,90,0,12,0.7666666666666667,0.0
+behavior: rhythm,2,mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,74,90,90,0,12,0.8222222222222222,0.0
+behavior: rhythm,3,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5,73,75,75,0,12,0.9733333333333334,0.0
+behavior: rhythm,3,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite,68,75,75,0,12,0.9066666666666666,0.0
+behavior: rhythm,3,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini,70,75,75,0,12,0.9333333333333333,0.0
+behavior: rhythm,3,claude-haiku-5.5;claude-opus-5.5;gpt-5-nano,68,75,75,0,12,0.9066666666666666,0.0
+behavior: rhythm,3,claude-haiku-5.5;claude-opus-5.5;mistral-small-3.2-24b-instruct,68,75,75,0,12,0.9066666666666666,0.0
+behavior: rhythm,3,claude-haiku-5.5;claude-opus-5.5;qwen3-vl-8b-instruct,68,75,75,0,12,0.9066666666666666,0.0
+behavior: rhythm,3,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite,69,75,75,0,12,0.92,0.0
+behavior: rhythm,3,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini,71,75,75,0,12,0.9466666666666667,0.0
+behavior: rhythm,3,claude-haiku-5.5;claude-sonnet-5.5;gpt-5-nano,69,75,75,0,12,0.92,0.0
+behavior: rhythm,3,claude-haiku-5.5;claude-sonnet-5.5;mistral-small-3.2-24b-instruct,69,75,75,0,12,0.92,0.0
+behavior: rhythm,3,claude-haiku-5.5;claude-sonnet-5.5;qwen3-vl-8b-instruct,69,75,75,0,12,0.92,0.0
+behavior: rhythm,3,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini,66,75,75,0,12,0.88,0.0
+behavior: rhythm,3,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-5-nano,64,75,75,0,12,0.8533333333333334,0.0
+behavior: rhythm,3,claude-haiku-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,64,75,75,0,12,0.8533333333333334,0.0
+behavior: rhythm,3,claude-haiku-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,63,75,75,0,12,0.84,0.0
+behavior: rhythm,3,claude-haiku-5.5;gpt-4o-mini;gpt-5-nano,66,75,75,0,12,0.88,0.0
+behavior: rhythm,3,claude-haiku-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,66,75,75,0,12,0.88,0.0
+behavior: rhythm,3,claude-haiku-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,66,75,75,0,12,0.88,0.0
+behavior: rhythm,3,claude-haiku-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,64,75,75,0,12,0.8533333333333334,0.0
+behavior: rhythm,3,claude-haiku-5.5;gpt-5-nano;qwen3-vl-8b-instruct,60,75,75,0,12,0.8,0.0
+behavior: rhythm,3,claude-haiku-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,64,75,75,0,12,0.8533333333333334,0.0
+behavior: rhythm,3,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite,72,75,75,0,12,0.96,0.0
+behavior: rhythm,3,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini,74,75,75,0,12,0.9866666666666667,0.0
+behavior: rhythm,3,claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano,71,75,75,0,12,0.9466666666666667,0.0
+behavior: rhythm,3,claude-opus-5.5;claude-sonnet-5.5;mistral-small-3.2-24b-instruct,74,75,75,0,12,0.9866666666666667,0.0
+behavior: rhythm,3,claude-opus-5.5;claude-sonnet-5.5;qwen3-vl-8b-instruct,71,75,75,0,12,0.9466666666666667,0.0
+behavior: rhythm,3,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini,68,75,75,0,12,0.9066666666666666,0.0
+behavior: rhythm,3,claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano,64,75,75,0,12,0.8533333333333334,0.0
+behavior: rhythm,3,claude-opus-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,66,75,75,0,12,0.88,0.0
+behavior: rhythm,3,claude-opus-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,64,75,75,0,12,0.8533333333333334,0.0
+behavior: rhythm,3,claude-opus-5.5;gpt-4o-mini;gpt-5-nano,67,75,75,0,12,0.8933333333333333,0.0
+behavior: rhythm,3,claude-opus-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,68,75,75,0,12,0.9066666666666666,0.0
+behavior: rhythm,3,claude-opus-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,66,75,75,0,12,0.88,0.0
+behavior: rhythm,3,claude-opus-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,66,75,75,0,12,0.88,0.0
+behavior: rhythm,3,claude-opus-5.5;gpt-5-nano;qwen3-vl-8b-instruct,64,75,75,0,12,0.8533333333333334,0.0
+behavior: rhythm,3,claude-opus-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,64,75,75,0,12,0.8533333333333334,0.0
+behavior: rhythm,3,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini,69,75,75,0,12,0.92,0.0
+behavior: rhythm,3,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano,66,75,75,0,12,0.88,0.0
+behavior: rhythm,3,claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,67,75,75,0,12,0.8933333333333333,0.0
+behavior: rhythm,3,claude-sonnet-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,65,75,75,0,12,0.8666666666666667,0.0
+behavior: rhythm,3,claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano,69,75,75,0,12,0.92,0.0
+behavior: rhythm,3,claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,69,75,75,0,12,0.92,0.0
+behavior: rhythm,3,claude-sonnet-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,68,75,75,0,12,0.9066666666666666,0.0
+behavior: rhythm,3,claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,67,75,75,0,12,0.8933333333333333,0.0
+behavior: rhythm,3,claude-sonnet-5.5;gpt-5-nano;qwen3-vl-8b-instruct,65,75,75,0,12,0.8666666666666667,0.0
+behavior: rhythm,3,claude-sonnet-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,66,75,75,0,12,0.88,0.0
+behavior: rhythm,3,gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,61,75,75,0,12,0.8133333333333334,0.0
+behavior: rhythm,3,gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,62,75,75,0,12,0.8266666666666667,0.0
+behavior: rhythm,3,gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,61,75,75,0,12,0.8133333333333334,0.0
+behavior: rhythm,3,gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,60,75,75,0,12,0.8,0.0
+behavior: rhythm,3,gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,54,75,75,0,12,0.72,0.0
+behavior: rhythm,3,gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,59,75,75,0,12,0.7866666666666666,0.0
+behavior: rhythm,3,gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,62,75,75,0,12,0.8266666666666667,0.0
+behavior: rhythm,3,gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,59,75,75,0,12,0.7866666666666666,0.0
+behavior: rhythm,3,gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,62,75,75,0,12,0.8266666666666667,0.0
+behavior: rhythm,3,gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,58,75,75,0,12,0.7733333333333333,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite,58,60,60,0,12,0.9666666666666667,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini,60,60,60,0,12,1.0,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano,58,60,60,0,12,0.9666666666666667,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;mistral-small-3.2-24b-instruct,58,60,60,0,12,0.9666666666666667,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;qwen3-vl-8b-instruct,58,60,60,0,12,0.9666666666666667,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini,55,60,60,0,12,0.9166666666666666,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano,53,60,60,0,12,0.8833333333333333,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,53,60,60,0,12,0.8833333333333333,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,53,60,60,0,12,0.8833333333333333,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;gpt-5-nano,55,60,60,0,12,0.9166666666666666,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,55,60,60,0,12,0.9166666666666666,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,55,60,60,0,12,0.9166666666666666,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-opus-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,53,60,60,0,12,0.8833333333333333,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-opus-5.5;gpt-5-nano;qwen3-vl-8b-instruct,53,60,60,0,12,0.8833333333333333,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-opus-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,53,60,60,0,12,0.8833333333333333,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini,56,60,60,0,12,0.9333333333333333,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano,54,60,60,0,12,0.9,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,54,60,60,0,12,0.9,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,54,60,60,0,12,0.9,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano,56,60,60,0,12,0.9333333333333333,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,56,60,60,0,12,0.9333333333333333,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,56,60,60,0,12,0.9333333333333333,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,54,60,60,0,12,0.9,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-sonnet-5.5;gpt-5-nano;qwen3-vl-8b-instruct,54,60,60,0,12,0.9,0.0
+behavior: rhythm,4,claude-haiku-5.5;claude-sonnet-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,54,60,60,0,12,0.9,0.0
+behavior: rhythm,4,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,51,60,60,0,12,0.85,0.0
+behavior: rhythm,4,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,51,60,60,0,12,0.85,0.0
+behavior: rhythm,4,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,51,60,60,0,12,0.85,0.0
+behavior: rhythm,4,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,49,60,60,0,12,0.8166666666666667,0.0
+behavior: rhythm,4,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,47,60,60,0,12,0.7833333333333333,0.0
+behavior: rhythm,4,claude-haiku-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,49,60,60,0,12,0.8166666666666667,0.0
+behavior: rhythm,4,claude-haiku-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,51,60,60,0,12,0.85,0.0
+behavior: rhythm,4,claude-haiku-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,51,60,60,0,12,0.85,0.0
+behavior: rhythm,4,claude-haiku-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,51,60,60,0,12,0.85,0.0
+behavior: rhythm,4,claude-haiku-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,49,60,60,0,12,0.8166666666666667,0.0
+behavior: rhythm,4,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini,58,60,60,0,12,0.9666666666666667,0.0
+behavior: rhythm,4,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano,56,60,60,0,12,0.9333333333333333,0.0
+behavior: rhythm,4,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,57,60,60,0,12,0.95,0.0
+behavior: rhythm,4,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,56,60,60,0,12,0.9333333333333333,0.0
+behavior: rhythm,4,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano,58,60,60,0,12,0.9666666666666667,0.0
+behavior: rhythm,4,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,59,60,60,0,12,0.9833333333333333,0.0
+behavior: rhythm,4,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,58,60,60,0,12,0.9666666666666667,0.0
+behavior: rhythm,4,claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,56,60,60,0,12,0.9333333333333333,0.0
+behavior: rhythm,4,claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano;qwen3-vl-8b-instruct,56,60,60,0,12,0.9333333333333333,0.0
+behavior: rhythm,4,claude-opus-5.5;claude-sonnet-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,56,60,60,0,12,0.9333333333333333,0.0
+behavior: rhythm,4,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,51,60,60,0,12,0.85,0.0
+behavior: rhythm,4,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,53,60,60,0,12,0.8833333333333333,0.0
+behavior: rhythm,4,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,51,60,60,0,12,0.85,0.0
+behavior: rhythm,4,claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,49,60,60,0,12,0.8166666666666667,0.0
+behavior: rhythm,4,claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,49,60,60,0,12,0.8166666666666667,0.0
+behavior: rhythm,4,claude-opus-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,49,60,60,0,12,0.8166666666666667,0.0
+behavior: rhythm,4,claude-opus-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,53,60,60,0,12,0.8833333333333333,0.0
+behavior: rhythm,4,claude-opus-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,51,60,60,0,12,0.85,0.0
+behavior: rhythm,4,claude-opus-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,51,60,60,0,12,0.85,0.0
+behavior: rhythm,4,claude-opus-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,49,60,60,0,12,0.8166666666666667,0.0
+behavior: rhythm,4,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,54,60,60,0,12,0.9,0.0
+behavior: rhythm,4,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,54,60,60,0,12,0.9,0.0
+behavior: rhythm,4,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,52,60,60,0,12,0.8666666666666667,0.0
+behavior: rhythm,4,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,52,60,60,0,12,0.8666666666666667,0.0
+behavior: rhythm,4,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,50,60,60,0,12,0.8333333333333334,0.0
+behavior: rhythm,4,claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,50,60,60,0,12,0.8333333333333334,0.0
+behavior: rhythm,4,claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,54,60,60,0,12,0.9,0.0
+behavior: rhythm,4,claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,52,60,60,0,12,0.8666666666666667,0.0
+behavior: rhythm,4,claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,54,60,60,0,12,0.9,0.0
+behavior: rhythm,4,claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,50,60,60,0,12,0.8333333333333334,0.0
+behavior: rhythm,4,gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,47,60,60,0,12,0.7833333333333333,0.0
+behavior: rhythm,4,gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,45,60,60,0,12,0.75,0.0
+behavior: rhythm,4,gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,47,60,60,0,12,0.7833333333333333,0.0
+behavior: rhythm,4,gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,44,60,60,0,12,0.7333333333333333,0.0
+behavior: rhythm,4,gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,47,60,60,0,12,0.7833333333333333,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini,45,45,45,0,12,1.0,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano,43,45,45,0,12,0.9555555555555556,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,43,45,45,0,12,0.9555555555555556,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,43,45,45,0,12,0.9555555555555556,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano,45,45,45,0,12,1.0,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,45,45,45,0,12,1.0,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,45,45,45,0,12,1.0,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,43,45,45,0,12,0.9555555555555556,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano;qwen3-vl-8b-instruct,43,45,45,0,12,0.9555555555555556,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,43,45,45,0,12,0.9555555555555556,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,40,45,45,0,12,0.8888888888888888,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,40,45,45,0,12,0.8888888888888888,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,40,45,45,0,12,0.8888888888888888,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,38,45,45,0,12,0.8444444444444444,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,38,45,45,0,12,0.8444444444444444,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,38,45,45,0,12,0.8444444444444444,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,40,45,45,0,12,0.8888888888888888,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,40,45,45,0,12,0.8888888888888888,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,40,45,45,0,12,0.8888888888888888,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-opus-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,38,45,45,0,12,0.8444444444444444,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,41,45,45,0,12,0.9111111111111111,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,41,45,45,0,12,0.9111111111111111,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,41,45,45,0,12,0.9111111111111111,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,39,45,45,0,12,0.8666666666666667,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,39,45,45,0,12,0.8666666666666667,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,39,45,45,0,12,0.8666666666666667,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,41,45,45,0,12,0.9111111111111111,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,41,45,45,0,12,0.9111111111111111,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,41,45,45,0,12,0.9111111111111111,0.0
+behavior: rhythm,5,claude-haiku-5.5;claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,39,45,45,0,12,0.8666666666666667,0.0
+behavior: rhythm,5,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,36,45,45,0,12,0.8,0.0
+behavior: rhythm,5,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,36,45,45,0,12,0.8,0.0
+behavior: rhythm,5,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,36,45,45,0,12,0.8,0.0
+behavior: rhythm,5,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,34,45,45,0,12,0.7555555555555555,0.0
+behavior: rhythm,5,claude-haiku-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,36,45,45,0,12,0.8,0.0
+behavior: rhythm,5,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,43,45,45,0,12,0.9555555555555556,0.0
+behavior: rhythm,5,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,43,45,45,0,12,0.9555555555555556,0.0
+behavior: rhythm,5,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,43,45,45,0,12,0.9555555555555556,0.0
+behavior: rhythm,5,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,41,45,45,0,12,0.9111111111111111,0.0
+behavior: rhythm,5,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,41,45,45,0,12,0.9111111111111111,0.0
+behavior: rhythm,5,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,41,45,45,0,12,0.9111111111111111,0.0
+behavior: rhythm,5,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,43,45,45,0,12,0.9555555555555556,0.0
+behavior: rhythm,5,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,43,45,45,0,12,0.9555555555555556,0.0
+behavior: rhythm,5,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,43,45,45,0,12,0.9555555555555556,0.0
+behavior: rhythm,5,claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,41,45,45,0,12,0.9111111111111111,0.0
+behavior: rhythm,5,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,37,45,45,0,12,0.8222222222222222,0.0
+behavior: rhythm,5,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,36,45,45,0,12,0.8,0.0
+behavior: rhythm,5,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,36,45,45,0,12,0.8,0.0
+behavior: rhythm,5,claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,34,45,45,0,12,0.7555555555555555,0.0
+behavior: rhythm,5,claude-opus-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,36,45,45,0,12,0.8,0.0
+behavior: rhythm,5,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,39,45,45,0,12,0.8666666666666667,0.0
+behavior: rhythm,5,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,37,45,45,0,12,0.8222222222222222,0.0
+behavior: rhythm,5,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,38,45,45,0,12,0.8444444444444444,0.0
+behavior: rhythm,5,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,35,45,45,0,12,0.7777777777777778,0.0
+behavior: rhythm,5,claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,37,45,45,0,12,0.8222222222222222,0.0
+behavior: rhythm,5,gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,32,45,45,0,12,0.7111111111111111,0.0
+behavior: rhythm,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,30,30,30,0,12,1.0,0.0
+behavior: rhythm,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,30,30,30,0,12,1.0,0.0
+behavior: rhythm,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior: rhythm,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,28,30,30,0,12,0.9333333333333333,0.0
+behavior: rhythm,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,28,30,30,0,12,0.9333333333333333,0.0
+behavior: rhythm,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,28,30,30,0,12,0.9333333333333333,0.0
+behavior: rhythm,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,30,30,30,0,12,1.0,0.0
+behavior: rhythm,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior: rhythm,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+behavior: rhythm,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,28,30,30,0,12,0.9333333333333333,0.0
+behavior: rhythm,6,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,25,30,30,0,12,0.8333333333333334,0.0
+behavior: rhythm,6,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,25,30,30,0,12,0.8333333333333334,0.0
+behavior: rhythm,6,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,25,30,30,0,12,0.8333333333333334,0.0
+behavior: rhythm,6,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,23,30,30,0,12,0.7666666666666667,0.0
+behavior: rhythm,6,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,25,30,30,0,12,0.8333333333333334,0.0
+behavior: rhythm,6,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,26,30,30,0,12,0.8666666666666667,0.0
+behavior: rhythm,6,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,26,30,30,0,12,0.8666666666666667,0.0
+behavior: rhythm,6,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,26,30,30,0,12,0.8666666666666667,0.0
+behavior: rhythm,6,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,24,30,30,0,12,0.8,0.0
+behavior: rhythm,6,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,26,30,30,0,12,0.8666666666666667,0.0
+behavior: rhythm,6,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,21,30,30,0,12,0.7,0.0
+behavior: rhythm,6,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,28,30,30,0,12,0.9333333333333333,0.0
+behavior: rhythm,6,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,28,30,30,0,12,0.9333333333333333,0.0
+behavior: rhythm,6,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,28,30,30,0,12,0.9333333333333333,0.0
+behavior: rhythm,6,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,26,30,30,0,12,0.8666666666666667,0.0
+behavior: rhythm,6,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,28,30,30,0,12,0.9333333333333333,0.0
+behavior: rhythm,6,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,21,30,30,0,12,0.7,0.0
+behavior: rhythm,6,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,22,30,30,0,12,0.7333333333333333,0.0
+behavior: rhythm,7,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,15,15,15,0,12,1.0,0.0
+behavior: rhythm,7,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,15,15,15,0,12,1.0,0.0
+behavior: rhythm,7,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,15,15,15,0,12,1.0,0.0
+behavior: rhythm,7,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,13,15,15,0,12,0.8666666666666667,0.0
+behavior: rhythm,7,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,15,15,15,0,12,1.0,0.0
+behavior: rhythm,7,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,10,15,15,0,12,0.6666666666666666,0.0
+behavior: rhythm,7,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,11,15,15,0,12,0.7333333333333333,0.0
+behavior: rhythm,7,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,13,15,15,0,12,0.8666666666666667,0.0
+captcha,1,claude-haiku-5.5,69,70,105,0,12,0.9857142857142858,0.0
+captcha,1,claude-opus-5.5,56,69,105,0,12,0.8115942028985508,0.0
+captcha,1,claude-sonnet-5.5,56,69,105,0,12,0.8115942028985508,0.0
+captcha,1,gemini-2.5-flash-lite,72,73,105,0,12,0.9863013698630136,0.0
+captcha,1,gpt-4o-mini,8,82,105,0,12,0.0975609756097561,0.0
+captcha,1,gpt-5-nano,71,71,105,0,12,1.0,0.0
+captcha,1,mistral-small-3.2-24b-instruct,70,73,105,0,12,0.958904109589041,0.0
+captcha,1,qwen3-vl-8b-instruct,75,81,105,0,12,0.9259259259259259,0.0
+captcha,2,claude-haiku-5.5;claude-opus-5.5,54,55,90,0,12,0.9818181818181818,0.0
+captcha,2,claude-haiku-5.5;claude-sonnet-5.5,55,55,90,0,12,1.0,0.0
+captcha,2,claude-haiku-5.5;gemini-2.5-flash-lite,59,59,90,0,12,1.0,0.0
+captcha,2,claude-haiku-5.5;gpt-4o-mini,68,68,90,0,12,1.0,0.0
+captcha,2,claude-haiku-5.5;gpt-5-nano,57,57,90,0,12,1.0,0.0
+captcha,2,claude-haiku-5.5;mistral-small-3.2-24b-instruct,59,59,90,0,12,1.0,0.0
+captcha,2,claude-haiku-5.5;qwen3-vl-8b-instruct,66,67,90,0,12,0.9850746268656716,0.0
+captcha,2,claude-opus-5.5;claude-sonnet-5.5,41,54,90,0,12,0.7592592592592593,0.0
+captcha,2,claude-opus-5.5;gemini-2.5-flash-lite,58,58,90,0,12,1.0,0.0
+captcha,2,claude-opus-5.5;gpt-4o-mini,66,67,90,0,12,0.9850746268656716,0.0
+captcha,2,claude-opus-5.5;gpt-5-nano,56,56,90,0,12,1.0,0.0
+captcha,2,claude-opus-5.5;mistral-small-3.2-24b-instruct,58,58,90,0,12,1.0,0.0
+captcha,2,claude-opus-5.5;qwen3-vl-8b-instruct,53,66,90,0,12,0.803030303030303,0.0
+captcha,2,claude-sonnet-5.5;gemini-2.5-flash-lite,58,58,90,0,12,1.0,0.0
+captcha,2,claude-sonnet-5.5;gpt-4o-mini,66,67,90,0,12,0.9850746268656716,0.0
+captcha,2,claude-sonnet-5.5;gpt-5-nano,56,56,90,0,12,1.0,0.0
+captcha,2,claude-sonnet-5.5;mistral-small-3.2-24b-instruct,58,58,90,0,12,1.0,0.0
+captcha,2,claude-sonnet-5.5;qwen3-vl-8b-instruct,53,66,90,0,12,0.803030303030303,0.0
+captcha,2,gemini-2.5-flash-lite;gpt-4o-mini,71,71,90,0,12,1.0,0.0
+captcha,2,gemini-2.5-flash-lite;gpt-5-nano,60,60,90,0,12,1.0,0.0
+captcha,2,gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,62,62,90,0,12,1.0,0.0
+captcha,2,gemini-2.5-flash-lite;qwen3-vl-8b-instruct,69,70,90,0,12,0.9857142857142858,0.0
+captcha,2,gpt-4o-mini;gpt-5-nano,69,69,90,0,12,1.0,0.0
+captcha,2,gpt-4o-mini;mistral-small-3.2-24b-instruct,67,71,90,0,12,0.9436619718309859,0.0
+captcha,2,gpt-4o-mini;qwen3-vl-8b-instruct,79,79,90,0,12,1.0,0.0
+captcha,2,gpt-5-nano;mistral-small-3.2-24b-instruct,60,60,90,0,12,1.0,0.0
+captcha,2,gpt-5-nano;qwen3-vl-8b-instruct,68,68,90,0,12,1.0,0.0
+captcha,2,mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,70,70,90,0,12,1.0,0.0
+captcha,3,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5,40,40,75,0,12,1.0,0.0
+captcha,3,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite,44,44,75,0,12,1.0,0.0
+captcha,3,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini,53,53,75,0,12,1.0,0.0
+captcha,3,claude-haiku-5.5;claude-opus-5.5;gpt-5-nano,42,42,75,0,12,1.0,0.0
+captcha,3,claude-haiku-5.5;claude-opus-5.5;mistral-small-3.2-24b-instruct,44,44,75,0,12,1.0,0.0
+captcha,3,claude-haiku-5.5;claude-opus-5.5;qwen3-vl-8b-instruct,51,52,75,0,12,0.9807692307692307,0.0
+captcha,3,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite,44,44,75,0,12,1.0,0.0
+captcha,3,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini,53,53,75,0,12,1.0,0.0
+captcha,3,claude-haiku-5.5;claude-sonnet-5.5;gpt-5-nano,42,42,75,0,12,1.0,0.0
+captcha,3,claude-haiku-5.5;claude-sonnet-5.5;mistral-small-3.2-24b-instruct,44,44,75,0,12,1.0,0.0
+captcha,3,claude-haiku-5.5;claude-sonnet-5.5;qwen3-vl-8b-instruct,52,52,75,0,12,1.0,0.0
+captcha,3,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini,57,57,75,0,12,1.0,0.0
+captcha,3,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-5-nano,46,46,75,0,12,1.0,0.0
+captcha,3,claude-haiku-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,48,48,75,0,12,1.0,0.0
+captcha,3,claude-haiku-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,56,56,75,0,12,1.0,0.0
+captcha,3,claude-haiku-5.5;gpt-4o-mini;gpt-5-nano,55,55,75,0,12,1.0,0.0
+captcha,3,claude-haiku-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,57,57,75,0,12,1.0,0.0
+captcha,3,claude-haiku-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,65,65,75,0,12,1.0,0.0
+captcha,3,claude-haiku-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,46,46,75,0,12,1.0,0.0
+captcha,3,claude-haiku-5.5;gpt-5-nano;qwen3-vl-8b-instruct,54,54,75,0,12,1.0,0.0
+captcha,3,claude-haiku-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,56,56,75,0,12,1.0,0.0
+captcha,3,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite,43,43,75,0,12,1.0,0.0
+captcha,3,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini,52,52,75,0,12,1.0,0.0
+captcha,3,claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano,41,41,75,0,12,1.0,0.0
+captcha,3,claude-opus-5.5;claude-sonnet-5.5;mistral-small-3.2-24b-instruct,43,43,75,0,12,1.0,0.0
+captcha,3,claude-opus-5.5;claude-sonnet-5.5;qwen3-vl-8b-instruct,39,51,75,0,12,0.7647058823529411,0.0
+captcha,3,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini,56,56,75,0,12,1.0,0.0
+captcha,3,claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano,45,45,75,0,12,1.0,0.0
+captcha,3,claude-opus-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,47,47,75,0,12,1.0,0.0
+captcha,3,claude-opus-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,55,55,75,0,12,1.0,0.0
+captcha,3,claude-opus-5.5;gpt-4o-mini;gpt-5-nano,54,54,75,0,12,1.0,0.0
+captcha,3,claude-opus-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,56,56,75,0,12,1.0,0.0
+captcha,3,claude-opus-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,64,64,75,0,12,1.0,0.0
+captcha,3,claude-opus-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,45,45,75,0,12,1.0,0.0
+captcha,3,claude-opus-5.5;gpt-5-nano;qwen3-vl-8b-instruct,53,53,75,0,12,1.0,0.0
+captcha,3,claude-opus-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,55,55,75,0,12,1.0,0.0
+captcha,3,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini,56,56,75,0,12,1.0,0.0
+captcha,3,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano,45,45,75,0,12,1.0,0.0
+captcha,3,claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,47,47,75,0,12,1.0,0.0
+captcha,3,claude-sonnet-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,55,55,75,0,12,1.0,0.0
+captcha,3,claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano,54,54,75,0,12,1.0,0.0
+captcha,3,claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,56,56,75,0,12,1.0,0.0
+captcha,3,claude-sonnet-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,64,64,75,0,12,1.0,0.0
+captcha,3,claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,45,45,75,0,12,1.0,0.0
+captcha,3,claude-sonnet-5.5;gpt-5-nano;qwen3-vl-8b-instruct,53,53,75,0,12,1.0,0.0
+captcha,3,claude-sonnet-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,55,55,75,0,12,1.0,0.0
+captcha,3,gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,58,58,75,0,12,1.0,0.0
+captcha,3,gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,60,60,75,0,12,1.0,0.0
+captcha,3,gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,68,68,75,0,12,1.0,0.0
+captcha,3,gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,49,49,75,0,12,1.0,0.0
+captcha,3,gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,57,57,75,0,12,1.0,0.0
+captcha,3,gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,59,59,75,0,12,1.0,0.0
+captcha,3,gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,58,58,75,0,12,1.0,0.0
+captcha,3,gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,66,66,75,0,12,1.0,0.0
+captcha,3,gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,68,68,75,0,12,1.0,0.0
+captcha,3,gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,57,57,75,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite,29,29,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini,38,38,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano,27,27,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;mistral-small-3.2-24b-instruct,29,29,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;qwen3-vl-8b-instruct,37,37,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini,42,42,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano,31,31,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,33,33,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,41,41,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;gpt-5-nano,40,40,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,42,42,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,50,50,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-opus-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,31,31,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-opus-5.5;gpt-5-nano;qwen3-vl-8b-instruct,39,39,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-opus-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,41,41,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini,42,42,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano,31,31,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,33,33,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,41,41,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano,40,40,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,42,42,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,50,50,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,31,31,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-sonnet-5.5;gpt-5-nano;qwen3-vl-8b-instruct,39,39,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;claude-sonnet-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,41,41,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,44,44,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,46,46,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,54,54,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,35,35,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,43,43,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,45,45,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,44,44,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,52,52,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,54,54,60,0,12,1.0,0.0
+captcha,4,claude-haiku-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,43,43,60,0,12,1.0,0.0
+captcha,4,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini,41,41,60,0,12,1.0,0.0
+captcha,4,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano,30,30,60,0,12,1.0,0.0
+captcha,4,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,32,32,60,0,12,1.0,0.0
+captcha,4,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,40,40,60,0,12,1.0,0.0
+captcha,4,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano,39,39,60,0,12,1.0,0.0
+captcha,4,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,41,41,60,0,12,1.0,0.0
+captcha,4,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,49,49,60,0,12,1.0,0.0
+captcha,4,claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,30,30,60,0,12,1.0,0.0
+captcha,4,claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano;qwen3-vl-8b-instruct,38,38,60,0,12,1.0,0.0
+captcha,4,claude-opus-5.5;claude-sonnet-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,40,40,60,0,12,1.0,0.0
+captcha,4,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,43,43,60,0,12,1.0,0.0
+captcha,4,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,45,45,60,0,12,1.0,0.0
+captcha,4,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,53,53,60,0,12,1.0,0.0
+captcha,4,claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,34,34,60,0,12,1.0,0.0
+captcha,4,claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,42,42,60,0,12,1.0,0.0
+captcha,4,claude-opus-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,44,44,60,0,12,1.0,0.0
+captcha,4,claude-opus-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,43,43,60,0,12,1.0,0.0
+captcha,4,claude-opus-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,51,51,60,0,12,1.0,0.0
+captcha,4,claude-opus-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,53,53,60,0,12,1.0,0.0
+captcha,4,claude-opus-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,42,42,60,0,12,1.0,0.0
+captcha,4,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,43,43,60,0,12,1.0,0.0
+captcha,4,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,45,45,60,0,12,1.0,0.0
+captcha,4,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,53,53,60,0,12,1.0,0.0
+captcha,4,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,34,34,60,0,12,1.0,0.0
+captcha,4,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,42,42,60,0,12,1.0,0.0
+captcha,4,claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,44,44,60,0,12,1.0,0.0
+captcha,4,claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,43,43,60,0,12,1.0,0.0
+captcha,4,claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,51,51,60,0,12,1.0,0.0
+captcha,4,claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,53,53,60,0,12,1.0,0.0
+captcha,4,claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,42,42,60,0,12,1.0,0.0
+captcha,4,gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,47,47,60,0,12,1.0,0.0
+captcha,4,gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,55,55,60,0,12,1.0,0.0
+captcha,4,gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,57,57,60,0,12,1.0,0.0
+captcha,4,gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,46,46,60,0,12,1.0,0.0
+captcha,4,gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,55,55,60,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini,27,27,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano,16,16,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct,18,18,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;qwen3-vl-8b-instruct,26,26,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano,25,25,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct,27,27,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;qwen3-vl-8b-instruct,35,35,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct,16,16,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano;qwen3-vl-8b-instruct,24,24,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,26,26,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,29,29,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,31,31,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,39,39,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,20,20,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,28,28,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,30,30,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,29,29,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,37,37,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,39,39,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-opus-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,28,28,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,29,29,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,31,31,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,39,39,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,20,20,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,28,28,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,30,30,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,29,29,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,37,37,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,39,39,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,28,28,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,33,33,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,41,41,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,43,43,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,32,32,45,0,12,1.0,0.0
+captcha,5,claude-haiku-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,41,41,45,0,12,1.0,0.0
+captcha,5,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,28,28,45,0,12,1.0,0.0
+captcha,5,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,30,30,45,0,12,1.0,0.0
+captcha,5,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,38,38,45,0,12,1.0,0.0
+captcha,5,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,19,19,45,0,12,1.0,0.0
+captcha,5,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,27,27,45,0,12,1.0,0.0
+captcha,5,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,29,29,45,0,12,1.0,0.0
+captcha,5,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,28,28,45,0,12,1.0,0.0
+captcha,5,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,36,36,45,0,12,1.0,0.0
+captcha,5,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,38,38,45,0,12,1.0,0.0
+captcha,5,claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,27,27,45,0,12,1.0,0.0
+captcha,5,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,32,32,45,0,12,1.0,0.0
+captcha,5,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,40,40,45,0,12,1.0,0.0
+captcha,5,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,42,42,45,0,12,1.0,0.0
+captcha,5,claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,31,31,45,0,12,1.0,0.0
+captcha,5,claude-opus-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,40,40,45,0,12,1.0,0.0
+captcha,5,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,32,32,45,0,12,1.0,0.0
+captcha,5,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,40,40,45,0,12,1.0,0.0
+captcha,5,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,42,42,45,0,12,1.0,0.0
+captcha,5,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,31,31,45,0,12,1.0,0.0
+captcha,5,claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,40,40,45,0,12,1.0,0.0
+captcha,5,gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,44,44,45,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano,14,14,30,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct,16,16,30,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;qwen3-vl-8b-instruct,24,24,30,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct,5,5,30,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;qwen3-vl-8b-instruct,13,13,30,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,15,15,30,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,14,14,30,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,22,22,30,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,24,24,30,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,13,13,30,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,18,18,30,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,26,26,30,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,28,28,30,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,17,17,30,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;claude-opus-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,26,26,30,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,18,18,30,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,26,26,30,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,28,28,30,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,17,17,30,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,26,26,30,0,12,1.0,0.0
+captcha,6,claude-haiku-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,30,30,30,0,12,1.0,0.0
+captcha,6,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,17,17,30,0,12,1.0,0.0
+captcha,6,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,25,25,30,0,12,1.0,0.0
+captcha,6,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,27,27,30,0,12,1.0,0.0
+captcha,6,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,16,16,30,0,12,1.0,0.0
+captcha,6,claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,25,25,30,0,12,1.0,0.0
+captcha,6,claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,29,29,30,0,12,1.0,0.0
+captcha,6,claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,29,29,30,0,12,1.0,0.0
+captcha,7,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct,3,3,15,0,12,1.0,0.0
+captcha,7,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;qwen3-vl-8b-instruct,11,11,15,0,12,1.0,0.0
+captcha,7,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,13,13,15,0,12,1.0,0.0
+captcha,7,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,2,2,15,0,12,1.0,0.0
+captcha,7,claude-haiku-5.5;claude-opus-5.5;claude-sonnet-5.5;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,11,11,15,0,12,1.0,0.0
+captcha,7,claude-haiku-5.5;claude-opus-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,15,15,15,0,12,1.0,0.0
+captcha,7,claude-haiku-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,15,15,15,0,12,1.0,0.0
+captcha,7,claude-opus-5.5;claude-sonnet-5.5;gemini-2.5-flash-lite;gpt-4o-mini;gpt-5-nano;mistral-small-3.2-24b-instruct;qwen3-vl-8b-instruct,14,14,15,0,12,1.0,0.0

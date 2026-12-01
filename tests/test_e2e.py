@@ -127,12 +127,12 @@ def wait_for_events(path, last_type, timeout=5.0):
     """Wait until the file has an event of last_type and its size stays the same."""
     end, size = time.time() + timeout, -1
     while time.time() < end:
-        text = path.read_text() if path.exists() else ""
+        text = path.read_text(encoding="utf-8") if path.exists() else ""
         if f'"type": "{last_type}"' in text and len(text) == size:
             break
         size = len(text)
         time.sleep(0.3)
-    return [json.loads(line) for line in path.read_text().splitlines()]
+    return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
 
 
 def test_traps_are_hidden_from_people(shop, page):

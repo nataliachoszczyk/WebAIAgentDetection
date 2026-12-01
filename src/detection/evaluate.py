@@ -54,7 +54,7 @@ def predict(detectors, sessions, labels):
 
 
 def who(label):
-    return {"human": "people", "agent": "agents", "bot": "bot"}[label]
+    return {"human": "people", "agent": "agents", "bot": "bot", "screen_reader": "screen reader"}[label]
 
 
 def rate_table(pred, by=()):
@@ -89,7 +89,7 @@ def fitted_details(detectors, sessions, labels):
     return features, pd.DataFrame(weights)
 
 
-TRAPS = json.loads((Path(__file__).parents[1] / "shop" / "traps" / "traps.json").read_text())
+TRAPS = json.loads((Path(__file__).parents[1] / "shop" / "traps" / "traps.json").read_text(encoding="utf-8"))
 
 
 def _seen(session, trap):

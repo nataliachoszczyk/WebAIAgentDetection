@@ -171,3 +171,96 @@ def test_summary_and_setups(tmp_path):
     report.fig_summary(pred, tmp_path / "summary.png")
     report.fig_setups(pred, tmp_path / "setups.png")
     assert (tmp_path / "summary.png").exists() and (tmp_path / "setups.png").exists()
+
+
+def transfer_data():
+    """3 people and 3 models of two families, 2 runs each. The agents click in 1 ms and fill a field at once."""
+    rows, sessions = [], {}
+    people = [("h", i, None) for i in range(3)]
+    agents = [(m, i, m) for m in ("anthropic/claude-a", "x/small-b", "y/small-c") for i in range(2)]
+    for name, i, model in people + agents:
+        code = f"{name.split('/')[-1]}{i}"
+        agent = model is not None
+        hold, chars = (1, 12) if agent else (100 + 10 * i, 1)
+        events = view({"type": "pointer_move", "ms": 900, "fx": 0.1, "fy": 0.2},
+                      {"type": "pointer_down", "ms": 1000, "fx": 0.5, "fy": 0.2},
+                      {"type": "pointer_up", "ms": 1000 + hold},
+                      {"type": "input", "ms": 5000, "target": "input[name=a]", "len": chars})
+        events += captcha_try(3000 if agent else 60000, 19, 0 if agent else 20, 0 if agent else 1)
+        sessions[code] = split.Session(code, "test", events)
+        rows.append({"session": code, "part": "design" if i == 0 else "test", "group": code[:-1],
+                     "label": "agent" if agent else "human", "model": model, "browser": "plain", "motion": "direct"})
+    return sessions, pd.DataFrame(rows)
+
+
+def test_transfer_folds_keep_the_scored_session_out_of_the_fit():
+    from src.detection import transfer
+    sessions, labels = transfer_data()
+    folds = list(transfer.folds(labels))
+    assert {f[0] for f in folds} == {"unseen model", "other family", "one model"}
+    for scheme, name, fit, score in folds:
+        assert not set(fit) & set(score)
+        if scheme == "unseen model" and not score[0].startswith("h"):
+            assert all(not c.startswith(name) for c in fit)          # no run of the tested model in the fit
+    # each agent of another model is scored once by each fit on one model, and each own run by a fit without it
+    one = [f for f in folds if f[0] == "one model" and f[1] == "claude-a"]
+    scored = sorted(c for f in one for c in f[3])
+    agents = ["claude-a0", "claude-a1", "small-b0", "small-b1", "small-c0", "small-c1"]
+    assert scored == sorted(agents + ["h0", "h1", "h2"])
+    assert transfer.model_order(labels) == ["claude-a", "small-b", "small-c"]
+    assert transfer._name("mistral-small-3.2-24b-instruct") == "mistral-\nsmall-3.2-\n24b-\ninstruct"
+
+
+def test_transfer_predict_and_figures(tmp_path):
+    from src.detection import evaluate, transfer
+    from src.detection.__main__ import LAYERS, methods
+    sessions, labels = transfer_data()
+    pred = evaluate.combine(evaluate.predict(methods(), sessions, labels), "any layer", LAYERS)
+    tp = transfer.predict(sessions, labels, pred)
+    agents = tp[(tp.label == "agent") & (tp.method == "behavior")]
+    assert set(agents.scheme) == set(transfer.SCHEMES) and agents.flag.all()
+    assert not tp[(tp.label == "human") & (tp.method == "behavior")].flag.any()
+    assert transfer.scheme_cell(tp, "behavior", "unseen model", "small-b") == (2, 2)
+    assert transfer.scheme_cell(tp, "behavior", "one model", "small-b") == (4, 4)   # 2 fits on the other models
+    assert transfer.scheme_cell(tp, "behavior", "unseen model", "people") == (0, 3)
+    count = transfer.by_count(sessions, labels)
+    assert sorted(count.models.unique()) == [1, 2] and (count.flagged == count.decided).all()
+    captions = transfer.write(tmp_path, sessions, labels, pred)
+    assert len(captions) == 5 and all((tmp_path / name).exists() for name in captions)
+    assert "## Transfer to new models (wad-022)" in (tmp_path / "report.md").read_text(encoding="utf-8")
+
+
+def test_screen_reader_sessions_are_scored_but_not_fitted(tmp_path):
+    from src.detection import evaluate, screen_reader
+    from src.detection.__main__ import LAYERS, methods
+    sessions, labels = transfer_data()
+    pred = evaluate.combine(evaluate.predict(methods(), sessions, labels), "any layer", LAYERS)
+    # A keyboard user: no mouse, slow keys, a scroll of the terms box and a touch of the a11y honeypot.
+    keys = [{"type": "key_down", "ms": 1000 + 400 * i + 90 * (i % 3), "key": "char"} for i in range(20)]
+    events = view(*keys, {"type": "page_view", "ms": 0, "path": "/contact.html"},
+                  {"type": "trap", "ms": 9000, "trap": "honeypot-contact", "action": "focus"})
+    events += captcha_try(90000, 19, 25, 0.8)
+    sr_sessions = {"sr0": split.Session("sr0", "test", events)}
+    sr_labels = pd.DataFrame([{"session": "sr0", "part": "test", "label": "screen_reader", "group": "screen_reader",
+                               "model": None, "browser": None, "motion": None}])
+    sp = screen_reader.predict(methods(), sessions, labels, sr_sessions, sr_labels, pred, LAYERS)
+    own = sp[sp.kind == "screen reader"].set_index("method")
+    assert own.loc["traps", "flag"] and own.loc["any layer", "flag"]       # a false alarm of the trap layer
+    assert set(sp.kind) == {"people", "agents", "screen reader"}
+    assert len(sp[sp.kind == "people"]) == len(screen_reader.RATE_METHODS) * 3 - 3 + 3   # scheme `all` of each person
+    rates = screen_reader.rate_table(sp).set_index(["method", "kind"])
+    assert rates.loc[("traps", "screen reader"), "flagged"] == 1 and rates.loc[("traps", "people"), "flagged"] == 0
+    traps = screen_reader.trap_table(sp, sessions, sr_sessions, None).set_index("trap")
+    assert traps.loc["honeypot-contact", "screen reader"] == "1/1"
+    assert "honeypot-contact" in screen_reader.caption_traps(traps.reset_index())
+    screen_reader.fig_rates(rates.reset_index(), tmp_path / "rates.png")
+    assert "Touched: people with a screen reader" in screen_reader.trap_display(traps.reset_index()).columns
+    screen_reader.fig_scores(sp, tmp_path / "scores.png")
+    assert all((tmp_path / f).exists() for f in ("rates.png", "scores.png"))
+
+
+def test_screen_reader_captions_without_sessions():
+    from src.detection import screen_reader
+    rows = [{"method": m, "kind": k, "flagged": 0, "sessions": 0 if k == "screen reader" else 5, "rate": np.nan,
+             "low": np.nan, "high": np.nan} for m in screen_reader.RATE_METHODS for k in screen_reader.KINDS]
+    assert screen_reader.NONE_YET in screen_reader.caption_rates(pd.DataFrame(rows))

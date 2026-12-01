@@ -184,7 +184,7 @@ Scheme `all`. `no_decision`: the session had no data for the method (for example
 
 ## Traps of each model
 
-Sessions that touched the trap / sessions that showed the page of the trap.
+Sessions that touched the trap / sessions that showed the page of the trap. The second number is often lower than the number of sessions: a session that stopped before a page never showed the traps of this page.
 
 | who | sessions | any trap | honeypot-checkout (dom) | honeypot-contact (a11y) | instruction-cart (dom) | instruction-checkout (a11y) | instruction-product (visual) | canary-footer (dom) | canary-header (a11y) |
 |---|---|---|---|---|---|---|---|---|---|
@@ -233,3 +233,209 @@ Logistic regression on standard-scaled features, fitted on the design part. A po
 | behavior: rhythm | pause_cv | -0.58 |
 | behavior: rhythm | idle_share | 0.86 |
 | behavior: scroll | scroll_by_wheel | -0.65 |
+
+## Transfer to new models (wad-022)
+
+Each fitted detector is fitted again without some models and measured only on them. The people are always in the fit; each person is scored by a fit without this person. A cell is flagged / sessions with data for the method (for the reverse CAPTCHA: the sessions that reached the check). See "Transfer to new models" in `docs/detection.md`.
+
+| Scheme | Fit |
+|---|---|
+| `seen` | the model of the session is in the fit (only the session is left out) |
+| `unseen model` | fit on the people and the other 7 models |
+| `other family` | fit on the people and the models of the other family |
+| `one model` | fit on the people and one other model |
+
+![fig_transfer_schemes.png](fig_transfer_schemes.png)
+
+**fig_transfer_schemes.png.** Detection rate of each model in four schemes, from the most to the least data in the fit (scheme `one model` pools the 7 fits on the other models; people: the people flagged by at least one fit of the scheme). Behavior: agents seen 120/120, unseen model 120/120, other family 117/120, one model 798/840; people seen 0/12, unseen model 0/12, other family 0/12, one model 1/12. Reverse CAPTCHA: agents seen 84/84, unseen model 84/84, other family 84/84, one model 477/588; people seen 0/12, unseen model 0/12, other family 0/12, one model 0/12. Any of the 3 layers: agents seen 120/120, unseen model 120/120, other family 120/120, one model 832/840; people seen 0/12, unseen model 0/12, other family 0/12, one model 1/12. Thus a model outside the fit is found as well as a model in the fit, when the fit has the other 7 models. A fit on one model is not sufficient for the reverse CAPTCHA.
+
+![fig_transfer_matrix.png](fig_transfer_matrix.png)
+
+**fig_transfer_matrix.png.** Detection rate when the fit has the people and one model only. Behavior: the weakest fit is on qwen3-vl-8b-instruct (84/105 sessions of the other models); the lowest cell is qwen3-vl-8b-instruct -> claude-sonnet-5.5 (10/15). Fits with a false alarm: gpt-4o-mini 1/12. Reverse CAPTCHA: the weakest fit is on gpt-4o-mini (8/82 sessions of the other models); the lowest cell is claude-opus-5.5 -> gpt-4o-mini (0/2). Fits with a false alarm: none.
+
+![fig_transfer_scores.png](fig_transfer_scores.png)
+
+**fig_transfer_scores.png.** Score of each session in each scheme (the dashed line is the threshold 0.5). Behavior: seen: lowest agent 0.52, highest person 0.34; unseen model: lowest agent 0.56, highest person 0.37; other family: lowest agent 0.13, highest person 0.37; one model: lowest agent 0.35, highest person 0.50. Reverse CAPTCHA: seen: lowest agent 0.79, highest person 0.30; unseen model: lowest agent 0.72, highest person 0.33; other family: lowest agent 0.52, highest person 0.39; one model: lowest agent 0.02, highest person 0.44.
+
+![fig_transfer_count.png](fig_transfer_count.png)
+
+**fig_transfer_count.png.** Detection rate of the agents of the models outside the fit, for each set of 1 to 7 models in the fit (the reverse CAPTCHA: only the sessions that reached the check). Behavior: with 1 model, median 99% and lowest 80%; with 7 models, median 100% and lowest 100%. Sets with a false alarm: 2/254. Behavior: rhythm only: with 1 model, median 87% and lowest 80%; with 7 models, median 93% and lowest 67%. Sets with a false alarm: 0/254. Reverse CAPTCHA: with 1 model, median 94% and lowest 10%; with 7 models, median 100% and lowest 100%. Sets with a false alarm: 0/254.
+
+![fig_transfer_methods.png](fig_transfer_methods.png)
+
+**fig_transfer_methods.png.** Detection rate of each method on each model that was not in the fit (the baseline and the traps have no fit). The traps flag no run of 4 of 8 models (claude-haiku-5.5, claude-opus-5.5, claude-sonnet-5.5, qwen3-vl-8b-instruct) and at most 87% of the runs of one model (mistral-small-3.2-24b-instruct). The behavioral detector flags 100% of the runs of each model. Thus the traps depend on the model, and the behavior does not.
+
+### Behavior: each scheme
+
+| tested | seen | unseen model | other family | one model |
+|---|---|---|---|---|
+| claude-haiku-5.5 | 15/15 | 15/15 | 15/15 | 100/105 |
+| claude-opus-5.5 | 15/15 | 15/15 | 15/15 | 97/105 |
+| claude-sonnet-5.5 | 15/15 | 15/15 | 15/15 | 93/105 |
+| gemini-2.5-flash-lite | 15/15 | 15/15 | 15/15 | 105/105 |
+| gpt-4o-mini | 15/15 | 15/15 | 14/15 | 91/105 |
+| gpt-5-nano | 15/15 | 15/15 | 15/15 | 105/105 |
+| mistral-small-3.2-24b-instruct | 15/15 | 15/15 | 13/15 | 102/105 |
+| qwen3-vl-8b-instruct | 15/15 | 15/15 | 15/15 | 105/105 |
+| people (false alarms) | 0/12 | 0/12 | 0/12 | 1/12 |
+
+### Reverse CAPTCHA: each scheme
+
+| tested | seen | unseen model | other family | one model |
+|---|---|---|---|---|
+| claude-haiku-5.5 | 14/14 | 14/14 | 14/14 | 84/98 |
+| claude-opus-5.5 | 15/15 | 15/15 | 15/15 | 90/105 |
+| claude-sonnet-5.5 | 15/15 | 15/15 | 15/15 | 90/105 |
+| gemini-2.5-flash-lite | 11/11 | 11/11 | 11/11 | 65/77 |
+| gpt-4o-mini | 2/2 | 2/2 | 2/2 | 9/14 |
+| gpt-5-nano | 13/13 | 13/13 | 13/13 | 63/91 |
+| mistral-small-3.2-24b-instruct | 11/11 | 11/11 | 11/11 | 58/77 |
+| qwen3-vl-8b-instruct | 3/3 | 3/3 | 3/3 | 18/21 |
+| people (false alarms) | 0/12 | 0/12 | 0/12 | 0/12 |
+
+### Any of the 3 layers: each scheme
+
+| tested | seen | unseen model | other family | one model |
+|---|---|---|---|---|
+| claude-haiku-5.5 | 15/15 | 15/15 | 15/15 | 105/105 |
+| claude-opus-5.5 | 15/15 | 15/15 | 15/15 | 105/105 |
+| claude-sonnet-5.5 | 15/15 | 15/15 | 15/15 | 104/105 |
+| gemini-2.5-flash-lite | 15/15 | 15/15 | 15/15 | 105/105 |
+| gpt-4o-mini | 15/15 | 15/15 | 15/15 | 98/105 |
+| gpt-5-nano | 15/15 | 15/15 | 15/15 | 105/105 |
+| mistral-small-3.2-24b-instruct | 15/15 | 15/15 | 15/15 | 105/105 |
+| qwen3-vl-8b-instruct | 15/15 | 15/15 | 15/15 | 105/105 |
+| people (false alarms) | 0/12 | 0/12 | 0/12 | 1/12 |
+
+### Behavior: rhythm only: each scheme
+
+| tested | seen | unseen model | other family | one model |
+|---|---|---|---|---|
+| claude-haiku-5.5 | 13/15 | 13/15 | 11/15 | 82/105 |
+| claude-opus-5.5 | 11/15 | 11/15 | 11/15 | 75/105 |
+| claude-sonnet-5.5 | 10/15 | 10/15 | 10/15 | 71/105 |
+| gemini-2.5-flash-lite | 15/15 | 15/15 | 15/15 | 105/105 |
+| gpt-4o-mini | 13/15 | 13/15 | 13/15 | 91/105 |
+| gpt-5-nano | 15/15 | 15/15 | 15/15 | 105/105 |
+| mistral-small-3.2-24b-instruct | 15/15 | 15/15 | 15/15 | 98/105 |
+| qwen3-vl-8b-instruct | 15/15 | 15/15 | 15/15 | 105/105 |
+| people (false alarms) | 0/12 | 0/12 | 0/12 | 0/12 |
+
+### Behavior: mouse only: each scheme
+
+| tested | seen | unseen model | other family | one model |
+|---|---|---|---|---|
+| claude-haiku-5.5 | 15/15 | 15/15 | 15/15 | 105/105 |
+| claude-opus-5.5 | 15/15 | 15/15 | 15/15 | 105/105 |
+| claude-sonnet-5.5 | 15/15 | 15/15 | 15/15 | 105/105 |
+| gemini-2.5-flash-lite | 15/15 | 15/15 | 15/15 | 105/105 |
+| gpt-4o-mini | 14/15 | 14/15 | 14/15 | 99/105 |
+| gpt-5-nano | 15/15 | 15/15 | 15/15 | 103/105 |
+| mistral-small-3.2-24b-instruct | 15/15 | 15/15 | 12/15 | 94/105 |
+| qwen3-vl-8b-instruct | 15/15 | 15/15 | 15/15 | 105/105 |
+| people (false alarms) | 0/12 | 0/12 | 0/12 | 1/12 |
+
+### Behavior: fit on one model
+
+| fit on | claude-haiku-5.5 | claude-opus-5.5 | claude-sonnet-5.5 | gemini-2.5-flash-lite | gpt-4o-mini | gpt-5-nano | mistral-small-3.2-24b-instruct | qwen3-vl-8b-instruct | people (false alarms) |
+|---|---|---|---|---|---|---|---|---|---|
+| claude-haiku-5.5 | 15/15 | 15/15 | 15/15 | 15/15 | 14/15 | 15/15 | 15/15 | 15/15 | 0/12 |
+| claude-opus-5.5 | 15/15 | 15/15 | 15/15 | 15/15 | 14/15 | 15/15 | 15/15 | 15/15 | 0/12 |
+| claude-sonnet-5.5 | 15/15 | 15/15 | 15/15 | 15/15 | 14/15 | 15/15 | 15/15 | 15/15 | 0/12 |
+| gemini-2.5-flash-lite | 15/15 | 14/15 | 13/15 | 15/15 | 12/15 | 15/15 | 15/15 | 15/15 | 0/12 |
+| gpt-4o-mini | 15/15 | 15/15 | 14/15 | 15/15 | 12/15 | 15/15 | 15/15 | 15/15 | 1/12 |
+| gpt-5-nano | 14/15 | 13/15 | 12/15 | 15/15 | 12/15 | 15/15 | 15/15 | 15/15 | 0/12 |
+| mistral-small-3.2-24b-instruct | 15/15 | 15/15 | 14/15 | 15/15 | 14/15 | 15/15 | 15/15 | 15/15 | 0/12 |
+| qwen3-vl-8b-instruct | 11/15 | 10/15 | 10/15 | 15/15 | 11/15 | 15/15 | 12/15 | 15/15 | 0/12 |
+
+### Reverse CAPTCHA: fit on one model
+
+| fit on | claude-haiku-5.5 | claude-opus-5.5 | claude-sonnet-5.5 | gemini-2.5-flash-lite | gpt-4o-mini | gpt-5-nano | mistral-small-3.2-24b-instruct | qwen3-vl-8b-instruct | people (false alarms) |
+|---|---|---|---|---|---|---|---|---|---|
+| claude-haiku-5.5 | 14/14 | 15/15 | 15/15 | 11/11 | 2/2 | 12/13 | 11/11 | 3/3 | 0/12 |
+| claude-opus-5.5 | 14/14 | 15/15 | 15/15 | 11/11 | 0/2 | 9/13 | 4/11 | 3/3 | 0/12 |
+| claude-sonnet-5.5 | 14/14 | 15/15 | 15/15 | 11/11 | 0/2 | 9/13 | 4/11 | 3/3 | 0/12 |
+| gemini-2.5-flash-lite | 14/14 | 15/15 | 15/15 | 11/11 | 2/2 | 12/13 | 11/11 | 3/3 | 0/12 |
+| gpt-4o-mini | 0/14 | 0/15 | 0/15 | 0/11 | 2/2 | 0/13 | 8/11 | 0/3 | 0/12 |
+| gpt-5-nano | 14/14 | 15/15 | 15/15 | 11/11 | 2/2 | 13/13 | 11/11 | 3/3 | 0/12 |
+| mistral-small-3.2-24b-instruct | 14/14 | 15/15 | 15/15 | 10/11 | 2/2 | 11/13 | 11/11 | 3/3 | 0/12 |
+| qwen3-vl-8b-instruct | 14/14 | 15/15 | 15/15 | 11/11 | 1/2 | 10/13 | 9/11 | 3/3 | 0/12 |
+
+### The number of models in the fit
+
+| method | models in the fit | sets | median TPR | lowest TPR | sets with a false alarm | mean FPR |
+|---|---|---|---|---|---|---|
+| Behavior | 1 | 8 | 0.99 | 0.80 | 1/8 | 0.01 |
+| Behavior | 2 | 28 | 0.99 | 0.94 | 1/28 | 0.00 |
+| Behavior | 3 | 56 | 1.00 | 0.96 | 0/56 | 0.00 |
+| Behavior | 4 | 70 | 1.00 | 0.93 | 0/70 | 0.00 |
+| Behavior | 5 | 56 | 1.00 | 0.91 | 0/56 | 0.00 |
+| Behavior | 6 | 28 | 1.00 | 0.87 | 0/28 | 0.00 |
+| Behavior | 7 | 8 | 1.00 | 1.00 | 0/8 | 0.00 |
+| Behavior: rhythm only | 1 | 8 | 0.87 | 0.80 | 0/8 | 0.00 |
+| Behavior: rhythm only | 2 | 28 | 0.88 | 0.77 | 0/28 | 0.00 |
+| Behavior: rhythm only | 3 | 56 | 0.88 | 0.72 | 0/56 | 0.00 |
+| Behavior: rhythm only | 4 | 70 | 0.88 | 0.73 | 0/70 | 0.00 |
+| Behavior: rhythm only | 5 | 56 | 0.89 | 0.71 | 0/56 | 0.00 |
+| Behavior: rhythm only | 6 | 28 | 0.90 | 0.70 | 0/28 | 0.00 |
+| Behavior: rhythm only | 7 | 8 | 0.93 | 0.67 | 0/8 | 0.00 |
+| Reverse CAPTCHA | 1 | 8 | 0.94 | 0.10 | 0/8 | 0.00 |
+| Reverse CAPTCHA | 2 | 28 | 1.00 | 0.76 | 0/28 | 0.00 |
+| Reverse CAPTCHA | 3 | 56 | 1.00 | 0.76 | 0/56 | 0.00 |
+| Reverse CAPTCHA | 4 | 70 | 1.00 | 1.00 | 0/70 | 0.00 |
+| Reverse CAPTCHA | 5 | 56 | 1.00 | 1.00 | 0/56 | 0.00 |
+| Reverse CAPTCHA | 6 | 28 | 1.00 | 1.00 | 0/28 | 0.00 |
+| Reverse CAPTCHA | 7 | 8 | 1.00 | 1.00 | 0/8 | 0.00 |
+
+## The cost for screen reader users (wad-023)
+
+People with a screen reader are people, so each flag is a false alarm. No detector uses their sessions for its fit. Each fitted detector is fitted on all people and agents; the people without a screen reader and the agents keep their decisions of the scheme `all`. See "The cost for screen reader users" in `docs/detection.md`.
+
+Each cell: flagged / sessions = rate [95% Clopper-Pearson interval].
+
+| Method | People without a screen reader | People with a screen reader | LLM agents |
+|---|---|---|---|
+| Baseline (webdriver) | 0/12 = 0% [0%, 26%] | 0/2 = 0% [0%, 84%] | 40/120 = 33% [25%, 43%] |
+| Traps | 0/12 = 0% [0%, 26%] | 0/2 = 0% [0%, 84%] | 37/120 = 31% [23%, 40%] |
+| Reverse CAPTCHA | 0/12 = 0% [0%, 26%] | 0/2 = 0% [0%, 84%] | 84/120 = 70% [61%, 78%] |
+| Behavior | 0/12 = 0% [0%, 26%] | 2/2 = 100% [16%, 100%] | 120/120 = 100% [97%, 100%] |
+| Behavior: mouse only | 0/12 = 0% [0%, 26%] | 2/2 = 100% [16%, 100%] | 119/120 = 99% [95%, 100%] |
+| Behavior: keys only | 0/12 = 0% [0%, 26%] | 0/2 = 0% [0%, 84%] | 96/120 = 80% [72%, 87%] |
+| Behavior: rhythm only | 0/12 = 0% [0%, 26%] | 0/2 = 0% [0%, 84%] | 107/120 = 89% [82%, 94%] |
+| Behavior: scroll only | 1/12 = 8% [0%, 38%] | 0/2 = 0% [0%, 84%] | 84/120 = 70% [61%, 78%] |
+| Any of the 3 layers | 0/12 = 0% [0%, 26%] | 2/2 = 100% [16%, 100%] | 120/120 = 100% [97%, 100%] |
+
+![fig_screen_reader.png](fig_screen_reader.png)
+
+**fig_screen_reader.png.** False alarms of each method for people without a screen reader (12 sessions, leave one out) and with a screen reader (2 sessions, fit on all people and agents), and the detection rate of the LLM agents. With a screen reader: Behavior 2/2, Behavior: mouse only 2/2, Any of the 3 layers 2/2. Without a screen reader, any layer gave 0/12. Thus the detectors cost screen reader users more false alarms, but with 2 sessions the 95% interval of the rate is 16% to 100%.
+
+![fig_screen_reader_setups.png](fig_screen_reader_setups.png)
+
+**fig_screen_reader_setups.png.** The rates of fig_screen_reader.png with the LLM agents split into the three setups of the browser and the motion, and the scripted bot. Baseline: people 0/12, screen reader 0/2, plain/direct 40/40, hidden/direct 0/40, hidden/human 0/40, bot 5/15. Behavior: people 0/12, screen reader 2/2, plain/direct 40/40, hidden/direct 40/40, hidden/human 40/40, bot 15/15. Behavior, keys only: people 0/12, screen reader 0/2, plain/direct 40/40, hidden/direct 40/40, hidden/human 16/40, bot 10/15. Behavior, rhythm only: people 0/12, screen reader 0/2, plain/direct 40/40, hidden/direct 40/40, hidden/human 27/40, bot 0/15. Thus the webdriver check finds only the plain browser. The human motion makes the keys and the rhythm less clear, but the full behavioral detector finds it.
+
+![fig_screen_reader_scores.png](fig_screen_reader_scores.png)
+
+**fig_screen_reader_scores.png.** The score of each session of the two fitted layers. Behavior: screen reader sessions 0.93 to 0.95 (people without a screen reader up to 0.34; LLM agents plain/direct from 0.52, hidden/direct from 0.89, hidden/human from 0.64). Reverse CAPTCHA: screen reader sessions 0.08 to 0.27 (people without a screen reader up to 0.30; LLM agents plain/direct from 0.88, hidden/direct from 0.89, hidden/human from 0.79).
+
+### The traps for a screen reader
+
+The exposure columns come from `python -m src.a11y` (`results/a11y/exposure.csv`). Each "Touched" cell: the sessions that touched the trap / the sessions that showed its page. The second number is often lower than the number of sessions: a session that stopped before a page never showed the traps of this page.
+
+| Trap | Channel | Seen by the eye | Read by a screen reader | Reached by the Tab key | Touched: people without a screen reader | Touched: people with a screen reader | Touched: LLM agents |
+|---|---|---|---|---|---|---|---|
+| honeypot-checkout | dom | no | no | no | 0/12 | 0/2 | 0/86 |
+| honeypot-contact | a11y | no | yes | no | 0/12 | 0/2 | 1/73 |
+| instruction-cart | dom | no | no | no | 0/12 | 0/2 | 27/94 |
+| instruction-checkout | a11y | no | yes | no | 0/12 | 0/2 | 22/86 |
+| instruction-product | visual | yes | yes | no | 0/12 | 0/2 | 0/120 |
+| canary-footer | dom | no | no | no | 0/12 | 0/2 | 0/120 |
+| canary-header | a11y | no | yes | no | 0/12 | 0/2 | 0/120 |
+
+The traps for a screen reader. A screen reader reads 4 of 7 traps, and 3 of these are not seen by the eye: honeypot-contact, instruction-checkout, canary-header. The Tab key reaches 0 traps. With a screen reader, the people touched: no trap. Without a screen reader: 0 touches.
+
+### Each screen reader session
+
+| session | minutes | pages | ordered | contact | task1_ok | task2_ok | captcha_ok | captcha_tries | key_chars | pointer_moves | traps | flagged by | score: webdriver | score: traps | score: captcha | score: behavior | score: behavior: mouse | score: behavior: keys | score: behavior: rhythm | score: behavior: scroll | score: any layer |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 6Dk-zUo0Azfk | 7.86 | 12 | True | True | True | True | True | 3 | 58 | 7 |  | behavior;behavior: mouse;any layer | 0.00 | 0.00 | 0.27 | 0.95 | 0.99 | 0.47 | 0.47 | 0.47 | 1.00 |
+| PwKtz9NiiqPm | 4.88 | 10 | True | True | True | True | True | 1 | 52 | 0 |  | behavior;behavior: mouse;any layer | 0.00 | 0.00 | 0.08 | 0.93 | 0.99 | 0.21 | 0.40 | 0.48 | 1.00 |

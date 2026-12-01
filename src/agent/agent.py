@@ -117,7 +117,7 @@ def run_episode(model, link, log_path, browser="plain", motion="direct", max_ste
     history = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": TASK}]
     web = Browser(browser, motion, seed)
     guard = LoopGuard()
-    with log_path.open("w") as log:
+    with log_path.open("w", encoding="utf-8") as log:
         def write(record):
             log.write(json.dumps(record, ensure_ascii=False) + "\n")
             log.flush()
